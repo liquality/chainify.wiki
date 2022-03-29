@@ -1,1 +1,1 @@
-Query different blockchains with account management using a single and simple interface.
+
