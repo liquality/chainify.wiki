@@ -58,7 +58,7 @@
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L14)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:14](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L14)
 
 ## Properties
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L11)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L11)
 
 ___
 
@@ -135,7 +135,7 @@ client/dist/lib/Chain.d.ts:13
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:107](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L107)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:107](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L107)
 
 ___
 
@@ -160,7 +160,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L20)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L20)
 
 ___
 
@@ -185,7 +185,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:66](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L66)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:66](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L66)
 
 ___
 
@@ -203,7 +203,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:88](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L88)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:88](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L88)
 
 ___
 
@@ -243,7 +243,7 @@ The fee details - [FeeDetails](../wiki/@liquality.types.FeeDetails)
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:114](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L114)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:114](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L114)
 
 ___
 
@@ -307,7 +307,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:92](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L92)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:92](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L92)
 
 ___
 
@@ -333,7 +333,7 @@ the transaction hash
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:132](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L132)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:132](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L132)
 
 ___
 
@@ -358,7 +358,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:136](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L136)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:136](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L136)
 
 ___
 

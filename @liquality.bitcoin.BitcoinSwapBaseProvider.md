@@ -67,7 +67,7 @@
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:22](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L22)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:22](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L22)
 
 ## Properties
 
@@ -77,7 +77,7 @@
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L20)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L20)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L19)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L19)
 
 ___
 
@@ -119,7 +119,7 @@ client/dist/lib/Swap.d.ts:4
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:355](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L355)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:355](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L355)
 
 ___
 
@@ -148,7 +148,7 @@ Claim the swap
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:53](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L53)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:53](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L53)
 
 ___
 
@@ -173,7 +173,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:410](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L410)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:410](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L410)
 
 ___
 
@@ -195,7 +195,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:397](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L397)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:397](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L397)
 
 ___
 
@@ -222,7 +222,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:325](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L325)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:325](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L325)
 
 ___
 
@@ -250,7 +250,7 @@ Find swap claim transaction from parameters
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:90](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L90)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:90](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L90)
 
 ___
 
@@ -277,7 +277,7 @@ Find swap transaction from parameters
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:67](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L67)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:67](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L67)
 
 ___
 
@@ -305,7 +305,7 @@ Refund the swap
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:111](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L111)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:111](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L111)
 
 ___
 
@@ -327,7 +327,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:423](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L423)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:423](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L423)
 
 ___
 
@@ -373,7 +373,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:390](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L390)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:390](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L390)
 
 ___
 
@@ -393,7 +393,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:124](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L124)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:124](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L124)
 
 ___
 
@@ -419,7 +419,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:169](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L169)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:169](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L169)
 
 ___
 
@@ -446,7 +446,7 @@ Get secret from claim transaction hash.
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:74](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L74)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:74](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L74)
 
 ___
 
@@ -491,7 +491,7 @@ Initiate a swap
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:41](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L41)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:41](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L41)
 
 ___
 
@@ -519,7 +519,7 @@ Refund the swap
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:61](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L61)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:61](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L61)
 
 ___
 
@@ -568,7 +568,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:359](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L359)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:359](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L359)
 
 ___
 
@@ -592,7 +592,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:33](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L33)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:33](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L33)
 
 ___
 

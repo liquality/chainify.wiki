@@ -34,7 +34,7 @@
 
 #### Defined in
 
-[utils/lib/math.ts:3](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/math.ts#L3)
+[utils/lib/math.ts:3](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/utils/lib/math.ts#L3)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[utils/lib/math.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/math.ts#L15)
+[utils/lib/math.ts:15](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/utils/lib/math.ts#L15)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[utils/lib/math.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/math.ts#L19)
+[utils/lib/math.ts:19](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/utils/lib/math.ts#L19)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[utils/lib/math.ts:31](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/math.ts#L31)
+[utils/lib/math.ts:31](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/utils/lib/math.ts#L31)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[utils/lib/math.ts:27](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/math.ts#L27)
+[utils/lib/math.ts:27](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/utils/lib/math.ts#L27)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[utils/lib/math.ts:23](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/math.ts#L23)
+[utils/lib/math.ts:23](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/utils/lib/math.ts#L23)
 
 ___
 
@@ -160,7 +160,7 @@ ___
 
 #### Defined in
 
-[utils/lib/math.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/math.ts#L11)
+[utils/lib/math.ts:11](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/utils/lib/math.ts#L11)
 
 ___
 
@@ -181,4 +181,4 @@ ___
 
 #### Defined in
 
-[utils/lib/math.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/math.ts#L7)
+[utils/lib/math.ts:7](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/utils/lib/math.ts#L7)

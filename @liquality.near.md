@@ -33,4 +33,4 @@
 
 #### Defined in
 
-[near/lib/networks.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/networks.ts#L21)
+[near/lib/networks.ts:21](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/networks.ts#L21)

@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[terra/lib/types/fcd.ts:33](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/types/fcd.ts#L33)
+[terra/lib/types/fcd.ts:33](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/types/fcd.ts#L33)
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-[terra/lib/types/fcd.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/types/fcd.ts#L34)
+[terra/lib/types/fcd.ts:34](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/types/fcd.ts#L34)

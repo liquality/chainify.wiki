@@ -88,7 +88,7 @@ client/dist/lib/Swap.d.ts:4
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:87](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L87)
+[terra/lib/swap/TerraSwapBaseProvider.ts:87](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L87)
 
 ___
 
@@ -117,7 +117,7 @@ Claim the swap
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:42](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L42)
+[terra/lib/swap/TerraSwapBaseProvider.ts:42](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L42)
 
 ___
 
@@ -142,7 +142,7 @@ ___
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:73](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L73)
+[terra/lib/swap/TerraSwapBaseProvider.ts:73](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L73)
 
 ___
 
@@ -170,7 +170,7 @@ Find swap claim transaction from parameters
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:97](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L97)
+[terra/lib/swap/TerraSwapBaseProvider.ts:97](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L97)
 
 ___
 
@@ -197,7 +197,7 @@ Find swap transaction from parameters
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:95](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L95)
+[terra/lib/swap/TerraSwapBaseProvider.ts:95](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L95)
 
 ___
 
@@ -225,7 +225,7 @@ Refund the swap
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:103](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L103)
+[terra/lib/swap/TerraSwapBaseProvider.ts:103](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L103)
 
 ___
 
@@ -278,7 +278,7 @@ Get secret from claim transaction hash.
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:68](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L68)
+[terra/lib/swap/TerraSwapBaseProvider.ts:68](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L68)
 
 ___
 
@@ -323,7 +323,7 @@ Initiate a swap
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L11)
+[terra/lib/swap/TerraSwapBaseProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L11)
 
 ___
 
@@ -351,7 +351,7 @@ Refund the swap
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:59](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L59)
+[terra/lib/swap/TerraSwapBaseProvider.ts:59](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L59)
 
 ___
 
@@ -400,7 +400,7 @@ ___
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:91](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L91)
+[terra/lib/swap/TerraSwapBaseProvider.ts:91](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L91)
 
 ___
 

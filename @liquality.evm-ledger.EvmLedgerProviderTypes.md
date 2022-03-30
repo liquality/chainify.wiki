@@ -29,4 +29,4 @@
 
 #### Defined in
 
-[evm-ledger/lib/types.ts:4](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/types.ts#L4)
+[evm-ledger/lib/types.ts:4](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm-ledger/lib/types.ts#L4)

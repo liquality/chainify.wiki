@@ -37,7 +37,7 @@
 
 #### Defined in
 
-[types/lib/Address.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Address.ts#L7)
+[types/lib/Address.ts:7](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Address.ts#L7)
 
 ## Properties
 
@@ -47,7 +47,7 @@
 
 #### Defined in
 
-[types/lib/Address.ts:2](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Address.ts#L2)
+[types/lib/Address.ts:2](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Address.ts#L2)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[types/lib/Address.ts:3](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Address.ts#L3)
+[types/lib/Address.ts:3](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Address.ts#L3)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[types/lib/Address.ts:5](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Address.ts#L5)
+[types/lib/Address.ts:5](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Address.ts#L5)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[types/lib/Address.ts:4](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Address.ts#L4)
+[types/lib/Address.ts:4](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Address.ts#L4)
 
 ## Methods
 
@@ -91,4 +91,4 @@ ___
 
 #### Defined in
 
-[types/lib/Address.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Address.ts#L13)
+[types/lib/Address.ts:13](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Address.ts#L13)

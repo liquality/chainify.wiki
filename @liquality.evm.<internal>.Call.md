@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[evm/lib/chain/EvmMulticallProvider.ts:9](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmMulticallProvider.ts#L9)
+[evm/lib/chain/EvmMulticallProvider.ts:9](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmMulticallProvider.ts#L9)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[evm/lib/chain/EvmMulticallProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmMulticallProvider.ts#L10)
+[evm/lib/chain/EvmMulticallProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmMulticallProvider.ts#L10)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[evm/lib/chain/EvmMulticallProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmMulticallProvider.ts#L11)
+[evm/lib/chain/EvmMulticallProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmMulticallProvider.ts#L11)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[evm/lib/chain/EvmMulticallProvider.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmMulticallProvider.ts#L8)
+[evm/lib/chain/EvmMulticallProvider.ts:8](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmMulticallProvider.ts#L8)

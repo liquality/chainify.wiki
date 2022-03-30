@@ -275,7 +275,7 @@ ___
 
 #### Defined in
 
-[evm/lib/nft/EvmNftProvider.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/nft/EvmNftProvider.ts#L12)
+[evm/lib/nft/EvmNftProvider.ts:12](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/nft/EvmNftProvider.ts#L12)
 
 ___
 
@@ -292,7 +292,7 @@ ___
 
 #### Defined in
 
-[evm/lib/nft/EvmNftProvider.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/nft/EvmNftProvider.ts#L13)
+[evm/lib/nft/EvmNftProvider.ts:13](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/nft/EvmNftProvider.ts#L13)
 
 ___
 

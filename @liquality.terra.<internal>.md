@@ -56,7 +56,7 @@
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:92](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L92)
+[terra/lib/chain/TerraChainProvider.ts:92](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/chain/TerraChainProvider.ts#L92)
 
 ___
 

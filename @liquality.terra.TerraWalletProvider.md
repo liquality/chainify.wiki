@@ -58,7 +58,7 @@
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L32)
+[terra/lib/wallet/TerraWalletProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L32)
 
 ## Properties
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:24](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L24)
+[terra/lib/wallet/TerraWalletProvider.ts:24](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L24)
 
 ## Methods
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:131](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L131)
+[terra/lib/wallet/TerraWalletProvider.ts:131](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L131)
 
 ___
 
@@ -123,7 +123,7 @@ for NEAR, the secretKey
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:45](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L45)
+[terra/lib/wallet/TerraWalletProvider.ts:45](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L45)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:54](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L54)
+[terra/lib/wallet/TerraWalletProvider.ts:54](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L54)
 
 ___
 
@@ -161,7 +161,7 @@ Get addresses/accounts of the user.
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:58](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L58)
+[terra/lib/wallet/TerraWalletProvider.ts:58](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L58)
 
 ___
 
@@ -185,7 +185,7 @@ ___
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:126](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L126)
+[terra/lib/wallet/TerraWalletProvider.ts:126](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L126)
 
 ___
 
@@ -223,7 +223,7 @@ Retrieve the network connected to by the wallet
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:89](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L89)
+[terra/lib/wallet/TerraWalletProvider.ts:89](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L89)
 
 ___
 
@@ -241,7 +241,7 @@ ___
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:113](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L113)
+[terra/lib/wallet/TerraWalletProvider.ts:113](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L113)
 
 ___
 
@@ -261,7 +261,7 @@ Get unused address/account of the user.
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:79](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L79)
+[terra/lib/wallet/TerraWalletProvider.ts:79](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L79)
 
 ___
 
@@ -281,7 +281,7 @@ Get used addresses/accounts of the user.
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:75](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L75)
+[terra/lib/wallet/TerraWalletProvider.ts:75](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L75)
 
 ___
 
@@ -301,7 +301,7 @@ Retrieve the availability status of the wallet
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:49](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L49)
+[terra/lib/wallet/TerraWalletProvider.ts:49](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L49)
 
 ___
 
@@ -327,7 +327,7 @@ Create, sign & broad a transaction with multiple outputs.
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:118](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L118)
+[terra/lib/wallet/TerraWalletProvider.ts:118](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L118)
 
 ___
 
@@ -354,7 +354,7 @@ Create, sign & broadcast a sweep transaction.
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:107](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L107)
+[terra/lib/wallet/TerraWalletProvider.ts:107](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L107)
 
 ___
 
@@ -380,7 +380,7 @@ Create, sign & broadcast a transaction.
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:93](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L93)
+[terra/lib/wallet/TerraWalletProvider.ts:93](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L93)
 
 ___
 
@@ -430,7 +430,7 @@ Sign a message.
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:84](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L84)
+[terra/lib/wallet/TerraWalletProvider.ts:84](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L84)
 
 ___
 
@@ -457,4 +457,4 @@ Update the fee of a transaction.
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:122](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L122)
+[terra/lib/wallet/TerraWalletProvider.ts:122](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/wallet/TerraWalletProvider.ts#L122)

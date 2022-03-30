@@ -47,7 +47,7 @@
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L17)
+[hw-ledger/lib/LedgerProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/hw-ledger/lib/LedgerProvider.ts#L17)
 
 ## Properties
 
@@ -57,7 +57,7 @@
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L15)
+[hw-ledger/lib/LedgerProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/hw-ledger/lib/LedgerProvider.ts#L15)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L14)
+[hw-ledger/lib/LedgerProvider.ts:14](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/hw-ledger/lib/LedgerProvider.ts#L14)
 
 ## Methods
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:91](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L91)
+[hw-ledger/lib/LedgerProvider.ts:91](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/hw-ledger/lib/LedgerProvider.ts#L91)
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:77](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L77)
+[hw-ledger/lib/LedgerProvider.ts:77](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/hw-ledger/lib/LedgerProvider.ts#L77)
 
 ___
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:46](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L46)
+[hw-ledger/lib/LedgerProvider.ts:46](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/hw-ledger/lib/LedgerProvider.ts#L46)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:51](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L51)
+[hw-ledger/lib/LedgerProvider.ts:51](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/hw-ledger/lib/LedgerProvider.ts#L51)
 
 ___
 
@@ -151,4 +151,4 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:27](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L27)
+[hw-ledger/lib/LedgerProvider.ts:27](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/hw-ledger/lib/LedgerProvider.ts#L27)

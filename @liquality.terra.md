@@ -34,4 +34,4 @@
 
 #### Defined in
 
-[terra/lib/networks.ts:25](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/networks.ts#L25)
+[terra/lib/networks.ts:25](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/networks.ts#L25)

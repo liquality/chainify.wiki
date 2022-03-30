@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L15)
+[near/lib/types.ts:15](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L15)
 
 ___
 

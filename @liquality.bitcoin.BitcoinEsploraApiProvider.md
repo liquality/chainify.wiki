@@ -57,7 +57,7 @@
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L12)
+[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:12](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L12)
 
 ## Properties
 
@@ -123,7 +123,7 @@ client/dist/lib/Chain.d.ts:13
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:63](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L63)
+[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:63](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L63)
 
 ___
 
@@ -147,7 +147,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:18](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L18)
+[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:18](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L18)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:47](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L47)
+[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:47](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L47)
 
 ___
 
@@ -189,7 +189,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:54](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L54)
+[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:54](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L54)
 
 ___
 
@@ -229,7 +229,7 @@ The fee details - [FeeDetails](../wiki/@liquality.types.FeeDetails)
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:70](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L70)
+[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:70](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L70)
 
 ___
 
@@ -293,7 +293,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:59](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L59)
+[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:59](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L59)
 
 ___
 
@@ -319,7 +319,7 @@ the transaction hash
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:88](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L88)
+[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:88](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L88)
 
 ___
 
@@ -344,7 +344,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:92](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L92)
+[bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts:92](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraApiProvider.ts#L92)
 
 ___
 

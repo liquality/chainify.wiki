@@ -64,7 +64,7 @@
 
 #### Defined in
 
-[client/lib/Wallet.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L17)
+[client/lib/Wallet.ts:17](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L17)
 
 ## Properties
 
@@ -74,7 +74,7 @@
 
 #### Defined in
 
-[client/lib/Wallet.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L15)
+[client/lib/Wallet.ts:15](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L15)
 
 ## Methods
 
@@ -92,7 +92,7 @@ WalletProvider.canUpdateFee
 
 #### Defined in
 
-[client/lib/Wallet.ts:57](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L57)
+[client/lib/Wallet.ts:57](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L57)
 
 ___
 
@@ -115,7 +115,7 @@ for NEAR, the secretKey
 
 #### Defined in
 
-[client/lib/Wallet.ts:53](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L53)
+[client/lib/Wallet.ts:53](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L53)
 
 ___
 
@@ -129,7 +129,7 @@ ___
 
 #### Defined in
 
-[client/lib/Wallet.ts:33](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L33)
+[client/lib/Wallet.ts:33](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L33)
 
 ___
 
@@ -157,7 +157,7 @@ Get addresses/accounts of the user.
 
 #### Defined in
 
-[client/lib/Wallet.ts:39](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L39)
+[client/lib/Wallet.ts:39](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L39)
 
 ___
 
@@ -177,7 +177,7 @@ ___
 
 #### Defined in
 
-[client/lib/Wallet.ts:51](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L51)
+[client/lib/Wallet.ts:51](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L51)
 
 ___
 
@@ -191,7 +191,7 @@ ___
 
 #### Defined in
 
-[client/lib/Wallet.ts:25](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L25)
+[client/lib/Wallet.ts:25](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L25)
 
 ___
 
@@ -211,7 +211,7 @@ Retrieve the network connected to by the wallet
 
 #### Defined in
 
-[client/lib/Wallet.ts:29](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L29)
+[client/lib/Wallet.ts:29](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L29)
 
 ___
 
@@ -225,7 +225,7 @@ ___
 
 #### Defined in
 
-[client/lib/Wallet.ts:31](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L31)
+[client/lib/Wallet.ts:31](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L31)
 
 ___
 
@@ -252,7 +252,7 @@ Get unused address/account of the user.
 
 #### Defined in
 
-[client/lib/Wallet.ts:35](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L35)
+[client/lib/Wallet.ts:35](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L35)
 
 ___
 
@@ -278,7 +278,7 @@ Get used addresses/accounts of the user.
 
 #### Defined in
 
-[client/lib/Wallet.ts:37](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L37)
+[client/lib/Wallet.ts:37](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L37)
 
 ___
 
@@ -298,7 +298,7 @@ Retrieve the availability status of the wallet
 
 #### Defined in
 
-[client/lib/Wallet.ts:55](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L55)
+[client/lib/Wallet.ts:55](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L55)
 
 ___
 
@@ -324,7 +324,7 @@ Create, sign & broad a transaction with multiple outputs.
 
 #### Defined in
 
-[client/lib/Wallet.ts:45](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L45)
+[client/lib/Wallet.ts:45](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L45)
 
 ___
 
@@ -352,7 +352,7 @@ Create, sign & broadcast a sweep transaction.
 
 #### Defined in
 
-[client/lib/Wallet.ts:47](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L47)
+[client/lib/Wallet.ts:47](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L47)
 
 ___
 
@@ -378,7 +378,7 @@ Create, sign & broadcast a transaction.
 
 #### Defined in
 
-[client/lib/Wallet.ts:43](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L43)
+[client/lib/Wallet.ts:43](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L43)
 
 ___
 
@@ -398,7 +398,7 @@ ___
 
 #### Defined in
 
-[client/lib/Wallet.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L21)
+[client/lib/Wallet.ts:21](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L21)
 
 ___
 
@@ -425,7 +425,7 @@ Sign a message.
 
 #### Defined in
 
-[client/lib/Wallet.ts:41](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L41)
+[client/lib/Wallet.ts:41](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L41)
 
 ___
 
@@ -452,4 +452,4 @@ Update the fee of a transaction.
 
 #### Defined in
 
-[client/lib/Wallet.ts:49](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Wallet.ts#L49)
+[client/lib/Wallet.ts:49](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Wallet.ts#L49)

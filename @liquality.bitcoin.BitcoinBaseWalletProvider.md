@@ -95,7 +95,7 @@
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:39](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L39)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:39](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L39)
 
 ## Properties
 
@@ -105,7 +105,7 @@
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L36)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:36](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L36)
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L34)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:34](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L34)
 
 ___
 
@@ -125,7 +125,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:37](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L37)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:37](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L37)
 
 ___
 
@@ -135,7 +135,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:35](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L35)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:35](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L35)
 
 ___
 
@@ -170,7 +170,7 @@ client/dist/lib/Wallet.d.ts:4
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:211](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L211)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:211](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L211)
 
 ___
 
@@ -191,7 +191,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:157](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L157)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:157](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L157)
 
 ___
 
@@ -205,7 +205,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:54](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L54)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:54](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L54)
 
 ___
 
@@ -226,7 +226,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:60](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L60)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:60](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L60)
 
 ___
 
@@ -248,7 +248,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:55](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L55)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:55](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L55)
 
 ___
 
@@ -310,7 +310,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:163](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L163)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:163](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L163)
 
 ___
 
@@ -348,7 +348,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:464](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L464)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:464](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L464)
 
 ___
 
@@ -376,7 +376,7 @@ Get addresses/accounts of the user.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:86](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L86)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:86](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L86)
 
 ___
 
@@ -452,7 +452,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:70](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L70)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:70](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L70)
 
 ___
 
@@ -472,7 +472,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:192](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L192)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:192](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L192)
 
 ___
 
@@ -496,7 +496,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:317](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L317)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:317](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L317)
 
 ___
 
@@ -516,7 +516,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:468](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L468)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:468](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L468)
 
 ___
 
@@ -555,7 +555,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:300](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L300)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:300](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L300)
 
 ___
 
@@ -576,7 +576,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:145](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L145)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:145](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L145)
 
 ___
 
@@ -603,7 +603,7 @@ Get unused address/account of the user.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:74](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L74)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:74](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L74)
 
 ___
 
@@ -629,7 +629,7 @@ Get used addresses/accounts of the user.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:80](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L80)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:80](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L80)
 
 ___
 
@@ -649,7 +649,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:178](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L178)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:178](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L178)
 
 ___
 
@@ -695,7 +695,7 @@ Create, sign & broad a transaction with multiple outputs.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:111](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L111)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:111](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L111)
 
 ___
 
@@ -715,7 +715,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:441](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L441)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:441](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L441)
 
 ___
 
@@ -743,7 +743,7 @@ Create, sign & broadcast a sweep transaction.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:115](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L115)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:115](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L115)
 
 ___
 
@@ -769,7 +769,7 @@ Create, sign & broadcast a transaction.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:107](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L107)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:107](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L107)
 
 ___
 
@@ -817,7 +817,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:62](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L62)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:62](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L62)
 
 ___
 
@@ -865,7 +865,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:61](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L61)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:61](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L61)
 
 ___
 
@@ -892,7 +892,7 @@ Update the fee of a transaction.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:121](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L121)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:121](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L121)
 
 ___
 
@@ -912,4 +912,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:280](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L280)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:280](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L280)

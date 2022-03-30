@@ -27,7 +27,7 @@ FinalExecutionOutcome.status
 
 #### Defined in
 
-[near/lib/types.ts:51](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L51)
+[near/lib/types.ts:51](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L51)
 
 ___
 
@@ -41,4 +41,4 @@ FinalExecutionOutcome.transaction
 
 #### Defined in
 
-[near/lib/types.ts:50](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L50)
+[near/lib/types.ts:50](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L50)

@@ -70,7 +70,7 @@ const chainProvider = new EvmChainProvider(EvmNetworks.ganache, provider, null);
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L34)
+[evm/lib/chain/EvmChainProvider.ts:34](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmChainProvider.ts#L34)
 
 ## Properties
 
@@ -94,7 +94,7 @@ ___
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:25](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L25)
+[evm/lib/chain/EvmChainProvider.ts:25](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmChainProvider.ts#L25)
 
 ___
 
@@ -149,7 +149,7 @@ client/dist/lib/Chain.d.ts:13
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:106](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L106)
+[evm/lib/chain/EvmChainProvider.ts:106](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmChainProvider.ts#L106)
 
 ___
 
@@ -179,7 +179,7 @@ and `transactions` array with type [EthersTransactionResponse](https://docs.ethe
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:52](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L52)
+[evm/lib/chain/EvmChainProvider.ts:52](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmChainProvider.ts#L52)
 
 ___
 
@@ -209,7 +209,7 @@ and `transactions` array with type [EthersTransactionResponse](https://docs.ethe
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:67](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L67)
+[evm/lib/chain/EvmChainProvider.ts:67](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmChainProvider.ts#L67)
 
 ___
 
@@ -229,7 +229,7 @@ resolves with the latest block number
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:80](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L80)
+[evm/lib/chain/EvmChainProvider.ts:80](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmChainProvider.ts#L80)
 
 ___
 
@@ -269,7 +269,7 @@ If the `feeProvider` is not defined, it fetches the fees from [getFeeData](https
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:123](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L123)
+[evm/lib/chain/EvmChainProvider.ts:123](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmChainProvider.ts#L123)
 
 ___
 
@@ -336,7 +336,7 @@ of [EthersTransactionResponse](https://docs.ethers.io/v5/api/providers/types/#pr
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:89](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L89)
+[evm/lib/chain/EvmChainProvider.ts:89](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmChainProvider.ts#L89)
 
 ___
 
@@ -362,7 +362,7 @@ the hash of the transaction
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:115](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L115)
+[evm/lib/chain/EvmChainProvider.ts:115](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmChainProvider.ts#L115)
 
 ___
 
@@ -389,7 +389,7 @@ ___
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:140](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L140)
+[evm/lib/chain/EvmChainProvider.ts:140](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/chain/EvmChainProvider.ts#L140)
 
 ___
 

@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:31](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L31)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:31](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L31)
 
 ___
 

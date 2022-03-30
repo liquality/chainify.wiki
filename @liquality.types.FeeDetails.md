@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[types/lib/Fees.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Fees.ts#L21)
+[types/lib/Fees.ts:21](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Fees.ts#L21)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[types/lib/Fees.ts:22](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Fees.ts#L22)
+[types/lib/Fees.ts:22](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Fees.ts#L22)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[types/lib/Fees.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Fees.ts#L20)
+[types/lib/Fees.ts:20](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Fees.ts#L20)

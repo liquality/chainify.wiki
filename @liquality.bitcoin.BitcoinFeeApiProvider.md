@@ -44,7 +44,7 @@
 
 #### Defined in
 
-[bitcoin/lib/fee/BitcoinFeeApiProvider.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/fee/BitcoinFeeApiProvider.ts#L7)
+[bitcoin/lib/fee/BitcoinFeeApiProvider.ts:7](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/fee/BitcoinFeeApiProvider.ts#L7)
 
 ## Properties
 
@@ -80,4 +80,4 @@ client/dist/lib/Fee.d.ts:3
 
 #### Defined in
 
-[bitcoin/lib/fee/BitcoinFeeApiProvider.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/fee/BitcoinFeeApiProvider.ts#L12)
+[bitcoin/lib/fee/BitcoinFeeApiProvider.ts:12](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/fee/BitcoinFeeApiProvider.ts#L12)

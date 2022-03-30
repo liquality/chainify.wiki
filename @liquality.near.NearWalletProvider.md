@@ -57,7 +57,7 @@
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L28)
+[near/lib/wallet/NearWalletProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L28)
 
 ## Properties
 
@@ -89,7 +89,7 @@ client/dist/lib/Wallet.d.ts:4
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:158](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L158)
+[near/lib/wallet/NearWalletProvider.ts:158](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L158)
 
 ___
 
@@ -112,7 +112,7 @@ for NEAR, the secretKey
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:150](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L150)
+[near/lib/wallet/NearWalletProvider.ts:150](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L150)
 
 ___
 
@@ -130,7 +130,7 @@ ___
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:44](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L44)
+[near/lib/wallet/NearWalletProvider.ts:44](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L44)
 
 ___
 
@@ -157,7 +157,7 @@ Get addresses/accounts of the user.
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:75](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L75)
+[near/lib/wallet/NearWalletProvider.ts:75](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L75)
 
 ___
 
@@ -181,7 +181,7 @@ ___
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:145](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L145)
+[near/lib/wallet/NearWalletProvider.ts:145](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L145)
 
 ___
 
@@ -219,7 +219,7 @@ Retrieve the network connected to by the wallet
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:166](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L166)
+[near/lib/wallet/NearWalletProvider.ts:166](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L166)
 
 ___
 
@@ -237,7 +237,7 @@ ___
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:40](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L40)
+[near/lib/wallet/NearWalletProvider.ts:40](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L40)
 
 ___
 
@@ -257,7 +257,7 @@ Get unused address/account of the user.
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:67](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L67)
+[near/lib/wallet/NearWalletProvider.ts:67](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L67)
 
 ___
 
@@ -283,7 +283,7 @@ Get used addresses/accounts of the user.
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:71](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L71)
+[near/lib/wallet/NearWalletProvider.ts:71](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L71)
 
 ___
 
@@ -303,7 +303,7 @@ Retrieve the availability status of the wallet
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:154](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L154)
+[near/lib/wallet/NearWalletProvider.ts:154](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L154)
 
 ___
 
@@ -329,7 +329,7 @@ Create, sign & broad a transaction with multiple outputs.
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:129](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L129)
+[near/lib/wallet/NearWalletProvider.ts:129](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L129)
 
 ___
 
@@ -356,7 +356,7 @@ Create, sign & broadcast a sweep transaction.
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:138](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L138)
+[near/lib/wallet/NearWalletProvider.ts:138](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L138)
 
 ___
 
@@ -382,7 +382,7 @@ Create, sign & broadcast a transaction.
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:111](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L111)
+[near/lib/wallet/NearWalletProvider.ts:111](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L111)
 
 ___
 
@@ -432,7 +432,7 @@ Sign a message.
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:99](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L99)
+[near/lib/wallet/NearWalletProvider.ts:99](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L99)
 
 ___
 
@@ -458,4 +458,4 @@ Update the fee of a transaction.
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:162](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L162)
+[near/lib/wallet/NearWalletProvider.ts:162](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/wallet/NearWalletProvider.ts#L162)

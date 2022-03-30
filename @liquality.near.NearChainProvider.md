@@ -57,7 +57,7 @@
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L8)
+[near/lib/chain/NearChainProvider.ts:8](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/chain/NearChainProvider.ts#L8)
 
 ## Properties
 
@@ -120,7 +120,7 @@ client/dist/lib/Chain.d.ts:13
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:73](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L73)
+[near/lib/chain/NearChainProvider.ts:73](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/chain/NearChainProvider.ts#L73)
 
 ___
 
@@ -145,7 +145,7 @@ ___
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:41](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L41)
+[near/lib/chain/NearChainProvider.ts:41](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/chain/NearChainProvider.ts#L41)
 
 ___
 
@@ -170,7 +170,7 @@ ___
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:16](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L16)
+[near/lib/chain/NearChainProvider.ts:16](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/chain/NearChainProvider.ts#L16)
 
 ___
 
@@ -195,7 +195,7 @@ ___
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L20)
+[near/lib/chain/NearChainProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/chain/NearChainProvider.ts#L20)
 
 ___
 
@@ -213,7 +213,7 @@ ___
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:27](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L27)
+[near/lib/chain/NearChainProvider.ts:27](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/chain/NearChainProvider.ts#L27)
 
 ___
 
@@ -253,7 +253,7 @@ The fee details - [FeeDetails](../wiki/@liquality.types.FeeDetails)
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:59](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L59)
+[near/lib/chain/NearChainProvider.ts:59](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/chain/NearChainProvider.ts#L59)
 
 ___
 
@@ -317,7 +317,7 @@ ___
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L32)
+[near/lib/chain/NearChainProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/chain/NearChainProvider.ts#L32)
 
 ___
 
@@ -343,7 +343,7 @@ the transaction hash
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:65](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L65)
+[near/lib/chain/NearChainProvider.ts:65](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/chain/NearChainProvider.ts#L65)
 
 ___
 
@@ -368,7 +368,7 @@ ___
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:69](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L69)
+[near/lib/chain/NearChainProvider.ts:69](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/chain/NearChainProvider.ts#L69)
 
 ___
 

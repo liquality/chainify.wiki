@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[client/lib/Client.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Client.ts#L10)
+[client/lib/Client.ts:10](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Client.ts#L10)
 
 ## Accessors
 
@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[client/lib/Client.ts:16](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Client.ts#L16)
+[client/lib/Client.ts:16](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Client.ts#L16)
 
 • `set` **chain**(`chain`): `void`
 
@@ -76,7 +76,7 @@
 
 #### Defined in
 
-[client/lib/Client.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Client.ts#L20)
+[client/lib/Client.ts:20](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Client.ts#L20)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[client/lib/Client.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Client.ts#L32)
+[client/lib/Client.ts:32](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Client.ts#L32)
 
 • `set` **swap**(`swap`): `void`
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[client/lib/Client.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Client.ts#L36)
+[client/lib/Client.ts:36](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Client.ts#L36)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[client/lib/Client.ts:24](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Client.ts#L24)
+[client/lib/Client.ts:24](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Client.ts#L24)
 
 • `set` **wallet**(`wallet`): `void`
 
@@ -136,4 +136,4 @@ ___
 
 #### Defined in
 
-[client/lib/Client.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Client.ts#L28)
+[client/lib/Client.ts:28](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Client.ts#L28)

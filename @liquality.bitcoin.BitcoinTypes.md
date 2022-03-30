@@ -48,7 +48,7 @@
 
 #### Defined in
 
-[bitcoin/lib/types.ts:87](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/types.ts#L87)
+[bitcoin/lib/types.ts:87](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/types.ts#L87)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/types.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/types.ts#L13)
+[bitcoin/lib/swap/types.ts:13](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/types.ts#L13)
 
 ___
 
@@ -90,4 +90,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/types.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/types.ts#L11)
+[bitcoin/lib/swap/types.ts:11](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/swap/types.ts#L11)

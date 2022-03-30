@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[types/lib/Asset.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L20)
+[types/lib/Asset.ts:20](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Asset.ts#L20)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L19)
+[types/lib/Asset.ts:19](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Asset.ts#L19)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:24](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L24)
+[types/lib/Asset.ts:24](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Asset.ts#L24)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:23](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L23)
+[types/lib/Asset.ts:23](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Asset.ts#L23)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L21)
+[types/lib/Asset.ts:21](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Asset.ts#L21)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:18](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L18)
+[types/lib/Asset.ts:18](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Asset.ts#L18)
 
 ___
 
@@ -82,4 +82,4 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:22](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L22)
+[types/lib/Asset.ts:22](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Asset.ts#L22)

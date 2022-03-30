@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[hw-ledger/lib/types.ts:5](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/types.ts#L5)
+[hw-ledger/lib/types.ts:5](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/hw-ledger/lib/types.ts#L5)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/types.ts:6](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/types.ts#L6)
+[hw-ledger/lib/types.ts:6](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/hw-ledger/lib/types.ts#L6)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/types.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/types.ts#L8)
+[hw-ledger/lib/types.ts:8](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/hw-ledger/lib/types.ts#L8)
 
 ___
 
@@ -55,4 +55,4 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/types.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/types.ts#L7)
+[hw-ledger/lib/types.ts:7](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/hw-ledger/lib/types.ts#L7)

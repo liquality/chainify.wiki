@@ -64,7 +64,7 @@
 
 #### Defined in
 
-[client/lib/Swap.ts:9](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L9)
+[client/lib/Swap.ts:9](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L9)
 
 ## Properties
 
@@ -74,7 +74,7 @@
 
 #### Defined in
 
-[client/lib/Swap.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L7)
+[client/lib/Swap.ts:7](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L7)
 
 ## Methods
 
@@ -88,7 +88,7 @@
 
 #### Defined in
 
-[client/lib/Swap.ts:70](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L70)
+[client/lib/Swap.ts:70](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L70)
 
 ___
 
@@ -117,7 +117,7 @@ Claim the swap
 
 #### Defined in
 
-[client/lib/Swap.ts:62](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L62)
+[client/lib/Swap.ts:62](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L62)
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 #### Defined in
 
-[client/lib/Swap.ts:73](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L73)
+[client/lib/Swap.ts:73](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L73)
 
 ___
 
@@ -166,7 +166,7 @@ Find swap claim transaction from parameters
 
 #### Defined in
 
-[client/lib/Swap.ts:63](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L63)
+[client/lib/Swap.ts:63](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L63)
 
 ___
 
@@ -193,7 +193,7 @@ Find swap transaction from parameters
 
 #### Defined in
 
-[client/lib/Swap.ts:60](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L60)
+[client/lib/Swap.ts:60](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L60)
 
 ___
 
@@ -221,7 +221,7 @@ Refund the swap
 
 #### Defined in
 
-[client/lib/Swap.ts:66](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L66)
+[client/lib/Swap.ts:66](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L66)
 
 ___
 
@@ -247,7 +247,7 @@ Generate a secret.
 
 #### Defined in
 
-[client/lib/Swap.ts:52](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L52)
+[client/lib/Swap.ts:52](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L52)
 
 ___
 
@@ -274,7 +274,7 @@ Get secret from claim transaction hash.
 
 #### Defined in
 
-[client/lib/Swap.ts:68](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L68)
+[client/lib/Swap.ts:68](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L68)
 
 ___
 
@@ -288,7 +288,7 @@ ___
 
 #### Defined in
 
-[client/lib/Swap.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L17)
+[client/lib/Swap.ts:17](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L17)
 
 ___
 
@@ -315,7 +315,7 @@ Initiate a swap
 
 #### Defined in
 
-[client/lib/Swap.ts:59](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L59)
+[client/lib/Swap.ts:59](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L59)
 
 ___
 
@@ -343,7 +343,7 @@ Refund the swap
 
 #### Defined in
 
-[client/lib/Swap.ts:65](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L65)
+[client/lib/Swap.ts:65](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L65)
 
 ___
 
@@ -363,7 +363,7 @@ ___
 
 #### Defined in
 
-[client/lib/Swap.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L13)
+[client/lib/Swap.ts:13](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L13)
 
 ___
 
@@ -384,7 +384,7 @@ ___
 
 #### Defined in
 
-[client/lib/Swap.ts:71](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L71)
+[client/lib/Swap.ts:71](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L71)
 
 ___
 
@@ -404,7 +404,7 @@ ___
 
 #### Defined in
 
-[client/lib/Swap.ts:46](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L46)
+[client/lib/Swap.ts:46](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L46)
 
 ___
 
@@ -431,4 +431,4 @@ Verifies that the given initiation transaction matches the given swap params
 
 #### Defined in
 
-[client/lib/Swap.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L21)
+[client/lib/Swap.ts:21](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Swap.ts#L21)

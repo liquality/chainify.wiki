@@ -55,7 +55,7 @@
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L10)
+[terra/lib/chain/TerraChainProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/chain/TerraChainProvider.ts#L10)
 
 ## Properties
 
@@ -122,7 +122,7 @@ client/dist/lib/Chain.d.ts:13
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:44](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L44)
+[terra/lib/chain/TerraChainProvider.ts:44](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/chain/TerraChainProvider.ts#L44)
 
 ___
 
@@ -147,7 +147,7 @@ ___
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:83](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L83)
+[terra/lib/chain/TerraChainProvider.ts:83](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/chain/TerraChainProvider.ts#L83)
 
 ___
 
@@ -172,7 +172,7 @@ ___
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L15)
+[terra/lib/chain/TerraChainProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/chain/TerraChainProvider.ts#L15)
 
 ___
 
@@ -190,7 +190,7 @@ ___
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L28)
+[terra/lib/chain/TerraChainProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/chain/TerraChainProvider.ts#L28)
 
 ___
 
@@ -230,7 +230,7 @@ The fee details - [FeeDetails](../wiki/@liquality.types.FeeDetails)
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:74](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L74)
+[terra/lib/chain/TerraChainProvider.ts:74](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/chain/TerraChainProvider.ts#L74)
 
 ___
 
@@ -294,7 +294,7 @@ ___
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:33](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L33)
+[terra/lib/chain/TerraChainProvider.ts:33](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/chain/TerraChainProvider.ts#L33)
 
 ___
 
@@ -320,7 +320,7 @@ the transaction hash
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:87](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L87)
+[terra/lib/chain/TerraChainProvider.ts:87](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/chain/TerraChainProvider.ts#L87)
 
 ___
 
@@ -345,7 +345,7 @@ ___
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:78](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L78)
+[terra/lib/chain/TerraChainProvider.ts:78](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/chain/TerraChainProvider.ts#L78)
 
 ___
 

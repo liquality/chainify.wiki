@@ -55,4 +55,4 @@
 
 #### Defined in
 
-[evm/lib/networks.ts:156](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/networks.ts#L156)
+[evm/lib/networks.ts:156](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/networks.ts#L156)

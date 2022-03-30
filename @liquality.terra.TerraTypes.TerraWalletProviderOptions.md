@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[terra/lib/types/index.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/types/index.ts#L7)
+[terra/lib/types/index.ts:7](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/types/index.ts#L7)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[terra/lib/types/index.ts:9](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/types/index.ts#L9)
+[terra/lib/types/index.ts:9](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/types/index.ts#L9)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[terra/lib/types/index.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/types/index.ts#L8)
+[terra/lib/types/index.ts:8](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/types/index.ts#L8)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[terra/lib/types/index.ts:6](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/types/index.ts#L6)
+[terra/lib/types/index.ts:6](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/types/index.ts#L6)

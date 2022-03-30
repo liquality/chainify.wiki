@@ -37,7 +37,7 @@ Account.constructor
 
 #### Defined in
 
-[near/lib/types.ts:76](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L76)
+[near/lib/types.ts:76](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L76)
 
 ## Methods
 
@@ -61,4 +61,4 @@ Account.signAndSendTransaction
 
 #### Defined in
 
-[near/lib/types.ts:79](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L79)
+[near/lib/types.ts:79](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L79)

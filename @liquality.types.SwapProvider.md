@@ -37,7 +37,7 @@
 
 #### Defined in
 
-[types/lib/Swap.ts:44](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L44)
+[types/lib/Swap.ts:44](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Swap.ts#L44)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[types/lib/Swap.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L32)
+[types/lib/Swap.ts:32](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Swap.ts#L32)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[types/lib/Swap.ts:30](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L30)
+[types/lib/Swap.ts:30](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Swap.ts#L30)
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Defined in
 
-[types/lib/Swap.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L34)
+[types/lib/Swap.ts:34](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Swap.ts#L34)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[types/lib/Swap.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L36)
+[types/lib/Swap.ts:36](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Swap.ts#L36)
 
 ___
 
@@ -143,7 +143,7 @@ ___
 
 #### Defined in
 
-[types/lib/Swap.ts:38](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L38)
+[types/lib/Swap.ts:38](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Swap.ts#L38)
 
 ___
 
@@ -164,7 +164,7 @@ ___
 
 #### Defined in
 
-[types/lib/Swap.ts:40](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L40)
+[types/lib/Swap.ts:40](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Swap.ts#L40)
 
 ___
 
@@ -186,7 +186,7 @@ ___
 
 #### Defined in
 
-[types/lib/Swap.ts:46](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L46)
+[types/lib/Swap.ts:46](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Swap.ts#L46)
 
 ___
 
@@ -207,4 +207,4 @@ ___
 
 #### Defined in
 
-[types/lib/Swap.ts:42](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L42)
+[types/lib/Swap.ts:42](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Swap.ts#L42)

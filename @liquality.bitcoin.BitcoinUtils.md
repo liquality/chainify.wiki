@@ -39,7 +39,7 @@
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:30](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L30)
+[bitcoin/lib/utils.ts:30](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/utils.ts#L30)
 
 ## Variables
 
@@ -49,7 +49,7 @@
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L10)
+[bitcoin/lib/utils.ts:10](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/utils.ts#L10)
 
 ## Functions
 
@@ -71,7 +71,7 @@
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L12)
+[bitcoin/lib/utils.ts:12](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/utils.ts#L12)
 
 ___
 
@@ -95,7 +95,7 @@ the compressed pubKey of uncompressed pubKey.
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L21)
+[bitcoin/lib/utils.ts:21](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/utils.ts#L21)
 
 ___
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:74](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L74)
+[bitcoin/lib/utils.ts:74](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/utils.ts#L74)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:194](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L194)
+[bitcoin/lib/utils.ts:194](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/utils.ts#L194)
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:129](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L129)
+[bitcoin/lib/utils.ts:129](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/utils.ts#L129)
 
 ___
 
@@ -191,7 +191,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:45](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L45)
+[bitcoin/lib/utils.ts:45](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/utils.ts#L45)
 
 ___
 
@@ -212,7 +212,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:210](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L210)
+[bitcoin/lib/utils.ts:210](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/utils.ts#L210)
 
 ___
 
@@ -232,4 +232,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:164](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L164)
+[bitcoin/lib/utils.ts:164](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/utils.ts#L164)

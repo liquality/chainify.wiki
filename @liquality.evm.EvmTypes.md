@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[evm/lib/types.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/types.ts#L21)
+[evm/lib/types.ts:21](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/types.ts#L21)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[evm/lib/types.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/types.ts#L10)
+[evm/lib/types.ts:10](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/types.ts#L10)

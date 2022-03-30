@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[terra/lib/types/index.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/types/index.ts#L12)
+[terra/lib/types/index.ts:12](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/types/index.ts#L12)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[terra/lib/types/index.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/types/index.ts#L13)
+[terra/lib/types/index.ts:13](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/terra/lib/types/index.ts#L13)
 
 ___
 

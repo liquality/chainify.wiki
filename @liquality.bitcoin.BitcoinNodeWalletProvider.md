@@ -64,7 +64,7 @@
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:30](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L30)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:30](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L30)
 
 ## Properties
 
@@ -104,7 +104,7 @@ client/dist/lib/Wallet.d.ts:4
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:128](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L128)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:128](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L128)
 
 ___
 
@@ -131,7 +131,7 @@ for NEAR, the secretKey
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:114](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L114)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:114](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L114)
 
 ___
 
@@ -153,7 +153,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:98](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L98)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:98](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L98)
 
 ___
 
@@ -177,7 +177,7 @@ Get addresses/accounts of the user.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:50](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L50)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:50](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L50)
 
 ___
 
@@ -205,7 +205,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:109](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L109)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:109](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L109)
 
 ___
 
@@ -251,7 +251,7 @@ Retrieve the network connected to by the wallet
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:88](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L88)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:88](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L88)
 
 ___
 
@@ -273,7 +273,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:94](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L94)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:94](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L94)
 
 ___
 
@@ -297,7 +297,7 @@ Get unused address/account of the user.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:38](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L38)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:38](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L38)
 
 ___
 
@@ -321,7 +321,7 @@ Get used addresses/accounts of the user.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:42](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L42)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:42](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L42)
 
 ___
 
@@ -345,7 +345,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:181](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L181)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:181](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L181)
 
 ___
 
@@ -369,7 +369,7 @@ Retrieve the availability status of the wallet
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:119](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L119)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:119](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L119)
 
 ___
 
@@ -399,7 +399,7 @@ Create, sign & broad a transaction with multiple outputs.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:60](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L60)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:60](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L60)
 
 ___
 
@@ -431,7 +431,7 @@ Create, sign & broadcast a sweep transaction.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:74](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L74)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:74](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L74)
 
 ___
 
@@ -461,7 +461,7 @@ Create, sign & broadcast a transaction.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:54](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L54)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:54](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L54)
 
 ___
 
@@ -513,7 +513,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:146](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L146)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:146](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L146)
 
 ___
 
@@ -544,7 +544,7 @@ Sign a message.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:103](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L103)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:103](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L103)
 
 ___
 
@@ -569,7 +569,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:132](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L132)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:132](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L132)
 
 ___
 
@@ -600,4 +600,4 @@ Update the fee of a transaction.
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinNodeWallet.ts:78](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L78)
+[bitcoin/lib/wallet/BitcoinNodeWallet.ts:78](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinNodeWallet.ts#L78)

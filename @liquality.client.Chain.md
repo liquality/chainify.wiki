@@ -68,7 +68,7 @@ Used to fetch chain specific data like blocks, transactions, balances and fees.
 
 #### Defined in
 
-[client/lib/Chain.ts:16](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L16)
+[client/lib/Chain.ts:16](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L16)
 
 ## Properties
 
@@ -78,7 +78,7 @@ Used to fetch chain specific data like blocks, transactions, balances and fees.
 
 #### Defined in
 
-[client/lib/Chain.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L12)
+[client/lib/Chain.ts:12](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L12)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[client/lib/Chain.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L13)
+[client/lib/Chain.ts:13](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L13)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[client/lib/Chain.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L14)
+[client/lib/Chain.ts:14](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L14)
 
 ## Methods
 
@@ -126,7 +126,7 @@ Get the balance for list of accounts and list of assets
 
 #### Defined in
 
-[client/lib/Chain.ts:102](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L102)
+[client/lib/Chain.ts:102](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L102)
 
 ___
 
@@ -158,7 +158,7 @@ Get a block given its hash.
 
 #### Defined in
 
-[client/lib/Chain.ts:72](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L72)
+[client/lib/Chain.ts:72](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L72)
 
 ___
 
@@ -186,7 +186,7 @@ Get a block given its number.
 
 #### Defined in
 
-[client/lib/Chain.ts:81](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L81)
+[client/lib/Chain.ts:81](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L81)
 
 ___
 
@@ -207,7 +207,7 @@ Get current block height of the chain.
 
 #### Defined in
 
-[client/lib/Chain.ts:87](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L87)
+[client/lib/Chain.ts:87](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L87)
 
 ___
 
@@ -223,7 +223,7 @@ Gets the fee provider
 
 #### Defined in
 
-[client/lib/Chain.ts:60](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L60)
+[client/lib/Chain.ts:60](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L60)
 
 ___
 
@@ -241,7 +241,7 @@ The fee details - [FeeDetails](../wiki/@liquality.types.FeeDetails)
 
 #### Defined in
 
-[client/lib/Chain.ts:108](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L108)
+[client/lib/Chain.ts:108](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L108)
 
 ___
 
@@ -257,7 +257,7 @@ Gets the connected network
 
 #### Defined in
 
-[client/lib/Chain.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L32)
+[client/lib/Chain.ts:32](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L32)
 
 ___
 
@@ -273,7 +273,7 @@ Gets the chain specific provider
 
 #### Defined in
 
-[client/lib/Chain.ts:39](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L39)
+[client/lib/Chain.ts:39](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L39)
 
 ___
 
@@ -300,7 +300,7 @@ Get a transaction given its hash.
 
 #### Defined in
 
-[client/lib/Chain.ts:96](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L96)
+[client/lib/Chain.ts:96](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L96)
 
 ___
 
@@ -327,7 +327,7 @@ the transaction hash
 
 #### Defined in
 
-[client/lib/Chain.ts:117](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L117)
+[client/lib/Chain.ts:117](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L117)
 
 ___
 
@@ -353,7 +353,7 @@ Used to send supported RPC requests to the RPC node
 
 #### Defined in
 
-[client/lib/Chain.ts:124](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L124)
+[client/lib/Chain.ts:124](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L124)
 
 ___
 
@@ -375,7 +375,7 @@ Sets the fee provider
 
 #### Defined in
 
-[client/lib/Chain.ts:53](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L53)
+[client/lib/Chain.ts:53](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L53)
 
 ___
 
@@ -397,7 +397,7 @@ Sets the network
 
 #### Defined in
 
-[client/lib/Chain.ts:25](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L25)
+[client/lib/Chain.ts:25](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L25)
 
 ___
 
@@ -419,4 +419,4 @@ Sets the chain specific provider
 
 #### Defined in
 
-[client/lib/Chain.ts:46](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L46)
+[client/lib/Chain.ts:46](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Chain.ts#L46)

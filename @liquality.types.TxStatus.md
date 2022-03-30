@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[types/lib/Transaction.ts:42](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Transaction.ts#L42)
+[types/lib/Transaction.ts:42](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Transaction.ts#L42)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[types/lib/Transaction.ts:41](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Transaction.ts#L41)
+[types/lib/Transaction.ts:41](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Transaction.ts#L41)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[types/lib/Transaction.ts:43](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Transaction.ts#L43)
+[types/lib/Transaction.ts:43](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Transaction.ts#L43)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[types/lib/Transaction.ts:44](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Transaction.ts#L44)
+[types/lib/Transaction.ts:44](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Transaction.ts#L44)

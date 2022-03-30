@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:27](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L27)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:27](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L27)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:26](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L26)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:26](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L26)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L28)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:28](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L28)

@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[types/lib/Network.ts:5](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Network.ts#L5)
+[types/lib/Network.ts:5](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Network.ts#L5)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[types/lib/Network.ts:3](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Network.ts#L3)
+[types/lib/Network.ts:3](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Network.ts#L3)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[types/lib/Network.ts:9](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Network.ts#L9)
+[types/lib/Network.ts:9](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Network.ts#L9)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[types/lib/Network.ts:4](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Network.ts#L4)
+[types/lib/Network.ts:4](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Network.ts#L4)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[types/lib/Network.ts:2](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Network.ts#L2)
+[types/lib/Network.ts:2](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Network.ts#L2)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[types/lib/Network.ts:6](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Network.ts#L6)
+[types/lib/Network.ts:6](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Network.ts#L6)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[types/lib/Network.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Network.ts#L7)
+[types/lib/Network.ts:7](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Network.ts#L7)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[types/lib/Network.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Network.ts#L8)
+[types/lib/Network.ts:8](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Network.ts#L8)

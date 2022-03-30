@@ -34,7 +34,7 @@
 
 #### Defined in
 
-[client/lib/Fee.ts:6](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Fee.ts#L6)
+[client/lib/Fee.ts:6](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Fee.ts#L6)
 
 ## Properties
 
@@ -44,7 +44,7 @@
 
 #### Defined in
 
-[client/lib/Fee.ts:4](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Fee.ts#L4)
+[client/lib/Fee.ts:4](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Fee.ts#L4)
 
 ## Methods
 
@@ -62,4 +62,4 @@
 
 #### Defined in
 
-[client/lib/Fee.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Fee.ts#L10)
+[client/lib/Fee.ts:10](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Fee.ts#L10)

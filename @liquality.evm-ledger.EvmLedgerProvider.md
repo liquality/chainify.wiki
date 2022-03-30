@@ -59,7 +59,7 @@
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:18](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L18)
+[evm-ledger/lib/EvmLedgerProvider.ts:18](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L18)
 
 ## Properties
 
@@ -105,7 +105,7 @@ evm/dist/lib/wallet/EvmBaseWalletProvider.d.ts:6
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:68](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L68)
+[evm-ledger/lib/EvmLedgerProvider.ts:68](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L68)
 
 ___
 
@@ -128,7 +128,7 @@ for NEAR, the secretKey
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:56](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L56)
+[evm-ledger/lib/EvmLedgerProvider.ts:56](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L56)
 
 ___
 
@@ -146,7 +146,7 @@ ___
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:31](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L31)
+[evm-ledger/lib/EvmLedgerProvider.ts:31](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L31)
 
 ___
 
@@ -166,7 +166,7 @@ Get addresses/accounts of the user.
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:44](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L44)
+[evm-ledger/lib/EvmLedgerProvider.ts:44](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L44)
 
 ___
 
@@ -228,7 +228,7 @@ Retrieve the network connected to by the wallet
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:64](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L64)
+[evm-ledger/lib/EvmLedgerProvider.ts:64](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L64)
 
 ___
 
@@ -266,7 +266,7 @@ Get unused address/account of the user.
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L36)
+[evm-ledger/lib/EvmLedgerProvider.ts:36](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L36)
 
 ___
 
@@ -286,7 +286,7 @@ Get used addresses/accounts of the user.
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:40](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L40)
+[evm-ledger/lib/EvmLedgerProvider.ts:40](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L40)
 
 ___
 
@@ -306,7 +306,7 @@ Retrieve the availability status of the wallet
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:60](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L60)
+[evm-ledger/lib/EvmLedgerProvider.ts:60](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L60)
 
 ___
 

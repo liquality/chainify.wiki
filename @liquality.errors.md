@@ -39,7 +39,7 @@
 
 #### Defined in
 
-[errors/lib/index.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L20)
+[errors/lib/index.ts:20](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L20)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L12)
+[errors/lib/index.ts:12](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L12)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:27](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L27)
+[errors/lib/index.ts:27](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L27)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:25](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L25)
+[errors/lib/index.ts:25](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L25)
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L21)
+[errors/lib/index.ts:21](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L21)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:26](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L26)
+[errors/lib/index.ts:26](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L26)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L11)
+[errors/lib/index.ts:11](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L11)
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:16](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L16)
+[errors/lib/index.ts:16](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L16)
 
 ___
 
@@ -119,7 +119,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:24](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L24)
+[errors/lib/index.ts:24](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L24)
 
 ___
 
@@ -129,7 +129,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:29](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L29)
+[errors/lib/index.ts:29](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L29)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:30](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L30)
+[errors/lib/index.ts:30](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L30)
 
 ___
 
@@ -149,7 +149,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L13)
+[errors/lib/index.ts:13](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L13)
 
 ___
 
@@ -159,7 +159,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:23](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L23)
+[errors/lib/index.ts:23](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L23)
 
 ___
 
@@ -169,7 +169,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L17)
+[errors/lib/index.ts:17](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L17)
 
 ___
 
@@ -179,7 +179,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L10)
+[errors/lib/index.ts:10](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L10)
 
 ___
 
@@ -189,7 +189,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L28)
+[errors/lib/index.ts:28](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L28)
 
 ___
 
@@ -199,7 +199,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:9](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L9)
+[errors/lib/index.ts:9](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L9)
 
 ___
 
@@ -209,7 +209,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L19)
+[errors/lib/index.ts:19](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L19)
 
 ___
 
@@ -219,7 +219,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:18](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L18)
+[errors/lib/index.ts:18](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L18)
 
 ___
 
@@ -229,7 +229,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L15)
+[errors/lib/index.ts:15](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L15)
 
 ___
 
@@ -239,7 +239,7 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L14)
+[errors/lib/index.ts:14](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L14)
 
 ___
 
@@ -249,4 +249,4 @@ ___
 
 #### Defined in
 
-[errors/lib/index.ts:22](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/errors/lib/index.ts#L22)
+[errors/lib/index.ts:22](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/errors/lib/index.ts#L22)

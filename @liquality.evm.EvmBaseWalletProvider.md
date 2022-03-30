@@ -74,7 +74,7 @@
 
 #### Defined in
 
-[evm/lib/wallet/EvmBaseWalletProvider.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L13)
+[evm/lib/wallet/EvmBaseWalletProvider.ts:13](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L13)
 
 ## Properties
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[evm/lib/wallet/EvmBaseWalletProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L11)
+[evm/lib/wallet/EvmBaseWalletProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L11)
 
 ## Methods
 
@@ -209,7 +209,7 @@ ___
 
 #### Defined in
 
-[evm/lib/wallet/EvmBaseWalletProvider.ts:109](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L109)
+[evm/lib/wallet/EvmBaseWalletProvider.ts:109](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L109)
 
 ___
 
@@ -247,7 +247,7 @@ Retrieve the network connected to by the wallet
 
 #### Defined in
 
-[evm/lib/wallet/EvmBaseWalletProvider.ts:114](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L114)
+[evm/lib/wallet/EvmBaseWalletProvider.ts:114](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L114)
 
 ___
 
@@ -265,7 +265,7 @@ ___
 
 #### Defined in
 
-[evm/lib/wallet/EvmBaseWalletProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L17)
+[evm/lib/wallet/EvmBaseWalletProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L17)
 
 ___
 
@@ -364,7 +364,7 @@ Create, sign & broad a transaction with multiple outputs.
 
 #### Defined in
 
-[evm/lib/wallet/EvmBaseWalletProvider.ts:54](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L54)
+[evm/lib/wallet/EvmBaseWalletProvider.ts:54](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L54)
 
 ___
 
@@ -392,7 +392,7 @@ Create, sign & broadcast a sweep transaction.
 
 #### Defined in
 
-[evm/lib/wallet/EvmBaseWalletProvider.ts:63](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L63)
+[evm/lib/wallet/EvmBaseWalletProvider.ts:63](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L63)
 
 ___
 
@@ -418,7 +418,7 @@ Create, sign & broadcast a transaction.
 
 #### Defined in
 
-[evm/lib/wallet/EvmBaseWalletProvider.ts:30](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L30)
+[evm/lib/wallet/EvmBaseWalletProvider.ts:30](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L30)
 
 ___
 
@@ -462,7 +462,7 @@ ___
 
 #### Defined in
 
-[evm/lib/wallet/EvmBaseWalletProvider.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L21)
+[evm/lib/wallet/EvmBaseWalletProvider.ts:21](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L21)
 
 ___
 
@@ -489,7 +489,7 @@ Sign a message.
 
 #### Defined in
 
-[evm/lib/wallet/EvmBaseWalletProvider.ts:25](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L25)
+[evm/lib/wallet/EvmBaseWalletProvider.ts:25](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L25)
 
 ___
 
@@ -516,4 +516,4 @@ Update the fee of a transaction.
 
 #### Defined in
 
-[evm/lib/wallet/EvmBaseWalletProvider.ts:69](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L69)
+[evm/lib/wallet/EvmBaseWalletProvider.ts:69](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/wallet/EvmBaseWalletProvider.ts#L69)

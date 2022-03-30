@@ -55,7 +55,7 @@
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L14)
+[near/lib/swap/NearSwapProvider.ts:14](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/swap/NearSwapProvider.ts#L14)
 
 ## Properties
 
@@ -87,7 +87,7 @@ client/dist/lib/Swap.d.ts:4
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:147](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L147)
+[near/lib/swap/NearSwapProvider.ts:147](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/swap/NearSwapProvider.ts#L147)
 
 ___
 
@@ -115,7 +115,7 @@ Claim the swap
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L34)
+[near/lib/swap/NearSwapProvider.ts:34](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/swap/NearSwapProvider.ts#L34)
 
 ___
 
@@ -140,7 +140,7 @@ ___
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:94](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L94)
+[near/lib/swap/NearSwapProvider.ts:94](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/swap/NearSwapProvider.ts#L94)
 
 ___
 
@@ -167,7 +167,7 @@ Find swap claim transaction from parameters
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:48](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L48)
+[near/lib/swap/NearSwapProvider.ts:48](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/swap/NearSwapProvider.ts#L48)
 
 ___
 
@@ -194,7 +194,7 @@ Find swap transaction from parameters
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L28)
+[near/lib/swap/NearSwapProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/swap/NearSwapProvider.ts#L28)
 
 ___
 
@@ -221,7 +221,7 @@ Refund the swap
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:76](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L76)
+[near/lib/swap/NearSwapProvider.ts:76](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/swap/NearSwapProvider.ts#L76)
 
 ___
 
@@ -273,7 +273,7 @@ Get secret from claim transaction hash.
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:86](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L86)
+[near/lib/swap/NearSwapProvider.ts:86](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/swap/NearSwapProvider.ts#L86)
 
 ___
 
@@ -317,7 +317,7 @@ Initiate a swap
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L19)
+[near/lib/swap/NearSwapProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/swap/NearSwapProvider.ts#L19)
 
 ___
 
@@ -344,7 +344,7 @@ Refund the swap
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:65](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L65)
+[near/lib/swap/NearSwapProvider.ts:65](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/swap/NearSwapProvider.ts#L65)
 
 ___
 
@@ -393,7 +393,7 @@ ___
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:151](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L151)
+[near/lib/swap/NearSwapProvider.ts:151](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/swap/NearSwapProvider.ts#L151)
 
 ___
 

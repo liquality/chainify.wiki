@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[near/lib/types.ts:22](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L22)
+[near/lib/types.ts:22](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L22)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:25](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L25)
+[near/lib/types.ts:25](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L25)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:26](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L26)
+[near/lib/types.ts:26](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L26)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L19)
+[near/lib/types.ts:19](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L19)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L20)
+[near/lib/types.ts:20](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L20)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L21)
+[near/lib/types.ts:21](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L21)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:24](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L24)
+[near/lib/types.ts:24](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L24)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:23](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L23)
+[near/lib/types.ts:23](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L23)

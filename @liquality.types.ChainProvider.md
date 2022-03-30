@@ -31,7 +31,7 @@
 
 #### Defined in
 
-[types/lib/Chain.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Chain.ts#L15)
+[types/lib/Chain.ts:15](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Chain.ts#L15)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[types/lib/Chain.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Chain.ts#L7)
+[types/lib/Chain.ts:7](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Chain.ts#L7)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[types/lib/Chain.ts:9](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Chain.ts#L9)
+[types/lib/Chain.ts:9](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Chain.ts#L9)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[types/lib/Chain.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Chain.ts#L11)
+[types/lib/Chain.ts:11](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Chain.ts#L11)
 
 ___
 
@@ -107,4 +107,4 @@ ___
 
 #### Defined in
 
-[types/lib/Chain.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Chain.ts#L13)
+[types/lib/Chain.ts:13](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/types/lib/Chain.ts#L13)

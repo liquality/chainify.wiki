@@ -189,7 +189,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/IBitcoinWallet.ts:6](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/IBitcoinWallet.ts#L6)
+[bitcoin/lib/wallet/IBitcoinWallet.ts:6](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/IBitcoinWallet.ts#L6)
 
 ___
 
@@ -300,7 +300,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/IBitcoinWallet.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/IBitcoinWallet.ts#L12)
+[bitcoin/lib/wallet/IBitcoinWallet.ts:12](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/IBitcoinWallet.ts#L12)
 
 ___
 
@@ -400,7 +400,7 @@ Create, sign & broadcast a transaction.
 
 #### Defined in
 
-[bitcoin/lib/wallet/IBitcoinWallet.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/IBitcoinWallet.ts#L8)
+[bitcoin/lib/wallet/IBitcoinWallet.ts:8](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/IBitcoinWallet.ts#L8)
 
 ___
 
@@ -472,7 +472,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/IBitcoinWallet.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/IBitcoinWallet.ts#L14)
+[bitcoin/lib/wallet/IBitcoinWallet.ts:14](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/IBitcoinWallet.ts#L14)
 
 ___
 
@@ -499,4 +499,4 @@ Update the fee of a transaction.
 
 #### Defined in
 
-[bitcoin/lib/wallet/IBitcoinWallet.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/IBitcoinWallet.ts#L10)
+[bitcoin/lib/wallet/IBitcoinWallet.ts:10](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin/lib/wallet/IBitcoinWallet.ts#L10)

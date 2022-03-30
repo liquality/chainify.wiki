@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[bitcoin-ledger/lib/types.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/types.ts#L7)
+[bitcoin-ledger/lib/types.ts:7](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/types.ts#L7)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[bitcoin-ledger/lib/types.ts:6](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/types.ts#L6)
+[bitcoin-ledger/lib/types.ts:6](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/types.ts#L6)
 
 ___
 

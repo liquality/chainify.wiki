@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[near/lib/types.ts:85](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L85)
+[near/lib/types.ts:85](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L85)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:86](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L86)
+[near/lib/types.ts:86](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/types.ts#L86)

@@ -51,7 +51,7 @@
 
 #### Defined in
 
-[client/lib/Nft.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L7)
+[client/lib/Nft.ts:7](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Nft.ts#L7)
 
 ## Properties
 
@@ -61,7 +61,7 @@
 
 #### Defined in
 
-[client/lib/Nft.ts:5](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L5)
+[client/lib/Nft.ts:5](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Nft.ts#L5)
 
 ## Methods
 
@@ -83,7 +83,7 @@
 
 #### Defined in
 
-[client/lib/Nft.ts:30](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L30)
+[client/lib/Nft.ts:30](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Nft.ts#L30)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[client/lib/Nft.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L32)
+[client/lib/Nft.ts:32](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Nft.ts#L32)
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[client/lib/Nft.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L28)
+[client/lib/Nft.ts:28](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Nft.ts#L28)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[client/lib/Nft.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L36)
+[client/lib/Nft.ts:36](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Nft.ts#L36)
 
 ___
 
@@ -155,7 +155,7 @@ ___
 
 #### Defined in
 
-[client/lib/Nft.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L15)
+[client/lib/Nft.ts:15](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Nft.ts#L15)
 
 ___
 
@@ -176,7 +176,7 @@ ___
 
 #### Defined in
 
-[client/lib/Nft.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L34)
+[client/lib/Nft.ts:34](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Nft.ts#L34)
 
 ___
 
@@ -196,7 +196,7 @@ ___
 
 #### Defined in
 
-[client/lib/Nft.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L11)
+[client/lib/Nft.ts:11](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Nft.ts#L11)
 
 ___
 
@@ -221,4 +221,4 @@ ___
 
 #### Defined in
 
-[client/lib/Nft.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L19)
+[client/lib/Nft.ts:19](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/client/lib/Nft.ts#L19)

@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[near/lib/utils.ts:74](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L74)
+[near/lib/utils.ts:74](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/utils.ts#L74)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[near/lib/utils.ts:65](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L65)
+[near/lib/utils.ts:65](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/utils.ts#L65)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[near/lib/utils.ts:79](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L79)
+[near/lib/utils.ts:79](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/utils.ts#L79)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[near/lib/utils.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L7)
+[near/lib/utils.ts:7](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/utils.ts#L7)
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[near/lib/utils.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L19)
+[near/lib/utils.ts:19](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/utils.ts#L19)
 
 ___
 
@@ -129,7 +129,7 @@ ___
 
 #### Defined in
 
-[near/lib/utils.ts:84](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L84)
+[near/lib/utils.ts:84](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/utils.ts#L84)
 
 ___
 
@@ -151,4 +151,4 @@ ___
 
 #### Defined in
 
-[near/lib/utils.ts:29](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L29)
+[near/lib/utils.ts:29](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/near/lib/utils.ts#L29)

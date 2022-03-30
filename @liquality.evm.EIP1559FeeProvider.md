@@ -43,7 +43,7 @@
 
 #### Defined in
 
-[evm/lib/fee/EIP1559FeeProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/fee/EIP1559FeeProvider.ts#L10)
+[evm/lib/fee/EIP1559FeeProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/fee/EIP1559FeeProvider.ts#L10)
 
 ## Properties
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[evm/lib/fee/EIP1559FeeProvider.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/fee/EIP1559FeeProvider.ts#L8)
+[evm/lib/fee/EIP1559FeeProvider.ts:8](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/fee/EIP1559FeeProvider.ts#L8)
 
 ## Methods
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[evm/lib/fee/EIP1559FeeProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/fee/EIP1559FeeProvider.ts#L28)
+[evm/lib/fee/EIP1559FeeProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/fee/EIP1559FeeProvider.ts#L28)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[evm/lib/fee/EIP1559FeeProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/fee/EIP1559FeeProvider.ts#L15)
+[evm/lib/fee/EIP1559FeeProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/fee/EIP1559FeeProvider.ts#L15)
 
 ___
 
@@ -126,4 +126,4 @@ ___
 
 #### Defined in
 
-[evm/lib/fee/EIP1559FeeProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/fee/EIP1559FeeProvider.ts#L32)
+[evm/lib/fee/EIP1559FeeProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/fee/EIP1559FeeProvider.ts#L32)

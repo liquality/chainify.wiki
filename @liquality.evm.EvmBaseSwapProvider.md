@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L19)
+[evm/lib/swap/EvmBaseSwapProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L19)
 
 ## Properties
 
@@ -70,7 +70,7 @@
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:16](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L16)
+[evm/lib/swap/EvmBaseSwapProvider.ts:16](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L16)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L17)
+[evm/lib/swap/EvmBaseSwapProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L17)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L15)
+[evm/lib/swap/EvmBaseSwapProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L15)
 
 ## Methods
 
@@ -112,7 +112,7 @@ ___
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:136](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L136)
+[evm/lib/swap/EvmBaseSwapProvider.ts:136](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L136)
 
 ___
 
@@ -141,7 +141,7 @@ Claim the swap
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:50](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L50)
+[evm/lib/swap/EvmBaseSwapProvider.ts:50](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L50)
 
 ___
 
@@ -166,7 +166,7 @@ ___
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:93](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L93)
+[evm/lib/swap/EvmBaseSwapProvider.ts:93](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L93)
 
 ___
 
@@ -194,7 +194,7 @@ Find swap claim transaction from parameters
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:160](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L160)
+[evm/lib/swap/EvmBaseSwapProvider.ts:160](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L160)
 
 ___
 
@@ -221,7 +221,7 @@ Find swap transaction from parameters
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:156](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L156)
+[evm/lib/swap/EvmBaseSwapProvider.ts:156](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L156)
 
 ___
 
@@ -249,7 +249,7 @@ Refund the swap
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:158](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L158)
+[evm/lib/swap/EvmBaseSwapProvider.ts:158](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L158)
 
 ___
 
@@ -301,7 +301,7 @@ Get secret from claim transaction hash.
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:119](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L119)
+[evm/lib/swap/EvmBaseSwapProvider.ts:119](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L119)
 
 ___
 
@@ -346,7 +346,7 @@ Initiate a swap
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:29](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L29)
+[evm/lib/swap/EvmBaseSwapProvider.ts:29](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L29)
 
 ___
 
@@ -374,7 +374,7 @@ Refund the swap
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:75](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L75)
+[evm/lib/swap/EvmBaseSwapProvider.ts:75](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L75)
 
 ___
 
@@ -418,7 +418,7 @@ ___
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:144](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L144)
+[evm/lib/swap/EvmBaseSwapProvider.ts:144](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L144)
 
 ___
 
@@ -443,7 +443,7 @@ ___
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:140](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L140)
+[evm/lib/swap/EvmBaseSwapProvider.ts:140](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L140)
 
 ___
 

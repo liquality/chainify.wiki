@@ -79,7 +79,7 @@
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L17)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L17)
 
 ## Properties
 
@@ -217,7 +217,7 @@ ___
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:241](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L241)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:241](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L241)
 
 ___
 
@@ -242,7 +242,7 @@ ___
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:237](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L237)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:237](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L237)
 
 ___
 
@@ -268,7 +268,7 @@ ___
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:255](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L255)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:255](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L255)
 
 ___
 
@@ -286,7 +286,7 @@ ___
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:58](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L58)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:58](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L58)
 
 ___
 
@@ -309,7 +309,7 @@ for NEAR, the secretKey
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:50](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L50)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:50](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L50)
 
 ___
 
@@ -352,7 +352,7 @@ ___
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:40](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L40)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:40](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L40)
 
 ___
 
@@ -428,7 +428,7 @@ ___
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:45](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L45)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:45](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L45)
 
 ___
 
@@ -466,7 +466,7 @@ Retrieve the network connected to by the wallet
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L32)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L32)
 
 ___
 
@@ -578,7 +578,7 @@ ___
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L36)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:36](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L36)
 
 ___
 
@@ -725,7 +725,7 @@ Retrieve the availability status of the wallet
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:54](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L54)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:54](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L54)
 
 ___
 
@@ -881,7 +881,7 @@ ___
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:187](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L187)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:187](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L187)
 
 ___
 
@@ -908,7 +908,7 @@ Sign a message.
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:24](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L24)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:24](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L24)
 
 ___
 
@@ -933,7 +933,7 @@ ___
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:62](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L62)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:62](https://github.com/liquality/chainabstractionlayer/blob/51034fd3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L62)
 
 ___
 
