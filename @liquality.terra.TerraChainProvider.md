@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)<`LCDClient`\>
+- [`Chain`](../wiki/@liquality.terra.%3Cinternal%3E.Chain)<`LCDClient`\>
 
   ↳ **`TerraChainProvider`**
 
@@ -51,7 +51,7 @@
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[constructor](../wiki/@liquality.terra.%3Cinternal%3E.default#constructor)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[constructor](../wiki/@liquality.terra.%3Cinternal%3E.Chain#constructor)
 
 #### Defined in
 
@@ -61,11 +61,11 @@
 
 ### feeProvider
 
-• `Protected` **feeProvider**: [`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)
+• `Protected` **feeProvider**: [`Fee`](../wiki/@liquality.terra.%3Cinternal%3E.Fee)
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[feeProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#feeprovider)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[feeProvider](../wiki/@liquality.terra.%3Cinternal%3E.Chain#feeprovider)
 
 #### Defined in
 
@@ -79,7 +79,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[network](../wiki/@liquality.terra.%3Cinternal%3E.default#network)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[network](../wiki/@liquality.terra.%3Cinternal%3E.Chain#network)
 
 #### Defined in
 
@@ -93,7 +93,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[provider](../wiki/@liquality.terra.%3Cinternal%3E.default#provider)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[provider](../wiki/@liquality.terra.%3Cinternal%3E.Chain#provider)
 
 #### Defined in
 
@@ -118,7 +118,7 @@ client/dist/lib/Chain.d.ts:13
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getBalance](../wiki/@liquality.terra.%3Cinternal%3E.default#getbalance)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[getBalance](../wiki/@liquality.terra.%3Cinternal%3E.Chain#getbalance)
 
 #### Defined in
 
@@ -143,7 +143,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getBlockByHash](../wiki/@liquality.terra.%3Cinternal%3E.default#getblockbyhash)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[getBlockByHash](../wiki/@liquality.terra.%3Cinternal%3E.Chain#getblockbyhash)
 
 #### Defined in
 
@@ -168,7 +168,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getBlockByNumber](../wiki/@liquality.terra.%3Cinternal%3E.default#getblockbynumber)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[getBlockByNumber](../wiki/@liquality.terra.%3Cinternal%3E.Chain#getblockbynumber)
 
 #### Defined in
 
@@ -186,7 +186,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getBlockHeight](../wiki/@liquality.terra.%3Cinternal%3E.default#getblockheight)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[getBlockHeight](../wiki/@liquality.terra.%3Cinternal%3E.Chain#getblockheight)
 
 #### Defined in
 
@@ -196,17 +196,17 @@ ___
 
 ### getFeeProvider
 
-▸ **getFeeProvider**(): `Promise`<[`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)\>
+▸ **getFeeProvider**(): `Promise`<[`Fee`](../wiki/@liquality.terra.%3Cinternal%3E.Fee)\>
 
 Gets the fee provider
 
 #### Returns
 
-`Promise`<[`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)\>
+`Promise`<[`Fee`](../wiki/@liquality.terra.%3Cinternal%3E.Fee)\>
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getFeeProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#getfeeprovider)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[getFeeProvider](../wiki/@liquality.terra.%3Cinternal%3E.Chain#getfeeprovider)
 
 #### Defined in
 
@@ -226,7 +226,7 @@ The fee details - [FeeDetails](../wiki/@liquality.types.FeeDetails)
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getFees](../wiki/@liquality.terra.%3Cinternal%3E.default#getfees)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[getFees](../wiki/@liquality.terra.%3Cinternal%3E.Chain#getfees)
 
 #### Defined in
 
@@ -246,7 +246,7 @@ Gets the connected network
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getNetwork](../wiki/@liquality.terra.%3Cinternal%3E.default#getnetwork)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[getNetwork](../wiki/@liquality.terra.%3Cinternal%3E.Chain#getnetwork)
 
 #### Defined in
 
@@ -266,7 +266,7 @@ Gets the chain specific provider
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#getprovider)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[getProvider](../wiki/@liquality.terra.%3Cinternal%3E.Chain#getprovider)
 
 #### Defined in
 
@@ -290,7 +290,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getTransactionByHash](../wiki/@liquality.terra.%3Cinternal%3E.default#gettransactionbyhash)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[getTransactionByHash](../wiki/@liquality.terra.%3Cinternal%3E.Chain#gettransactionbyhash)
 
 #### Defined in
 
@@ -316,7 +316,7 @@ the transaction hash
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[sendRawTransaction](../wiki/@liquality.terra.%3Cinternal%3E.default#sendrawtransaction)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[sendRawTransaction](../wiki/@liquality.terra.%3Cinternal%3E.Chain#sendrawtransaction)
 
 #### Defined in
 
@@ -341,7 +341,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[sendRpcRequest](../wiki/@liquality.terra.%3Cinternal%3E.default#sendrpcrequest)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[sendRpcRequest](../wiki/@liquality.terra.%3Cinternal%3E.Chain#sendrpcrequest)
 
 #### Defined in
 
@@ -359,7 +359,7 @@ Sets the fee provider
 
 | Name | Type |
 | :------ | :------ |
-| `feeProvider` | [`default`](../wiki/@liquality.terra.%3Cinternal%3E.default) |
+| `feeProvider` | [`Fee`](../wiki/@liquality.terra.%3Cinternal%3E.Fee) |
 
 #### Returns
 
@@ -367,7 +367,7 @@ Sets the fee provider
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[setFeeProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#setfeeprovider)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[setFeeProvider](../wiki/@liquality.terra.%3Cinternal%3E.Chain#setfeeprovider)
 
 #### Defined in
 
@@ -393,7 +393,7 @@ Sets the network
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[setNetwork](../wiki/@liquality.terra.%3Cinternal%3E.default#setnetwork)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[setNetwork](../wiki/@liquality.terra.%3Cinternal%3E.Chain#setnetwork)
 
 #### Defined in
 
@@ -419,7 +419,7 @@ Sets the chain specific provider
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[setProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#setprovider)
+[Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain).[setProvider](../wiki/@liquality.terra.%3Cinternal%3E.Chain#setprovider)
 
 #### Defined in
 

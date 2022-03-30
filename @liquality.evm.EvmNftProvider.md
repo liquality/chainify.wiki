@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)<`BaseProvider`, `Signer`\>
+- [`Nft`](../wiki/@liquality.evm.%3Cinternal%3E.Nft)<`BaseProvider`, `Signer`\>
 
   ↳ **`EvmNftProvider`**
 
@@ -44,7 +44,7 @@
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[constructor](../wiki/@liquality.evm.%3Cinternal%3E.default#constructor)
+[Nft](../wiki/@liquality.evm.%3Cinternal%3E.Nft).[constructor](../wiki/@liquality.evm.%3Cinternal%3E.Nft#constructor)
 
 #### Defined in
 
@@ -54,11 +54,11 @@
 
 ### walletProvider
 
-• `Protected` **walletProvider**: [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)<`BaseProvider`, `Signer`\>
+• `Protected` **walletProvider**: [`Wallet`](../wiki/@liquality.evm.%3Cinternal%3E.Wallet)<`BaseProvider`, `Signer`\>
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[walletProvider](../wiki/@liquality.evm.%3Cinternal%3E.default#walletprovider)
+[Nft](../wiki/@liquality.evm.%3Cinternal%3E.Nft).[walletProvider](../wiki/@liquality.evm.%3Cinternal%3E.Nft#walletprovider)
 
 #### Defined in
 
@@ -85,7 +85,7 @@ client/dist/lib/Nft.d.ts:4
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[approve](../wiki/@liquality.evm.%3Cinternal%3E.default#approve)
+[Nft](../wiki/@liquality.evm.%3Cinternal%3E.Nft).[approve](../wiki/@liquality.evm.%3Cinternal%3E.Nft#approve)
 
 #### Defined in
 
@@ -112,7 +112,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[approveAll](../wiki/@liquality.evm.%3Cinternal%3E.default#approveall)
+[Nft](../wiki/@liquality.evm.%3Cinternal%3E.Nft).[approveAll](../wiki/@liquality.evm.%3Cinternal%3E.Nft#approveall)
 
 #### Defined in
 
@@ -138,7 +138,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[balanceOf](../wiki/@liquality.evm.%3Cinternal%3E.default#balanceof)
+[Nft](../wiki/@liquality.evm.%3Cinternal%3E.Nft).[balanceOf](../wiki/@liquality.evm.%3Cinternal%3E.Nft#balanceof)
 
 #### Defined in
 
@@ -156,7 +156,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[fetch](../wiki/@liquality.evm.%3Cinternal%3E.default#fetch)
+[Nft](../wiki/@liquality.evm.%3Cinternal%3E.Nft).[fetch](../wiki/@liquality.evm.%3Cinternal%3E.Nft#fetch)
 
 #### Defined in
 
@@ -166,15 +166,15 @@ ___
 
 ### getWallet
 
-▸ **getWallet**(): [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)<`BaseProvider`, `Signer`\>
+▸ **getWallet**(): [`Wallet`](../wiki/@liquality.evm.%3Cinternal%3E.Wallet)<`BaseProvider`, `Signer`\>
 
 #### Returns
 
-[`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)<`BaseProvider`, `Signer`\>
+[`Wallet`](../wiki/@liquality.evm.%3Cinternal%3E.Wallet)<`BaseProvider`, `Signer`\>
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getWallet](../wiki/@liquality.evm.%3Cinternal%3E.default#getwallet)
+[Nft](../wiki/@liquality.evm.%3Cinternal%3E.Nft).[getWallet](../wiki/@liquality.evm.%3Cinternal%3E.Nft#getwallet)
 
 #### Defined in
 
@@ -199,7 +199,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[isApprovedForAll](../wiki/@liquality.evm.%3Cinternal%3E.default#isapprovedforall)
+[Nft](../wiki/@liquality.evm.%3Cinternal%3E.Nft).[isApprovedForAll](../wiki/@liquality.evm.%3Cinternal%3E.Nft#isapprovedforall)
 
 #### Defined in
 
@@ -215,7 +215,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `wallet` | [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)<`BaseProvider`, `Signer`\> |
+| `wallet` | [`Wallet`](../wiki/@liquality.evm.%3Cinternal%3E.Wallet)<`BaseProvider`, `Signer`\> |
 
 #### Returns
 
@@ -223,7 +223,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[setWallet](../wiki/@liquality.evm.%3Cinternal%3E.default#setwallet)
+[Nft](../wiki/@liquality.evm.%3Cinternal%3E.Nft).[setWallet](../wiki/@liquality.evm.%3Cinternal%3E.Nft#setwallet)
 
 #### Defined in
 
@@ -252,7 +252,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[transfer](../wiki/@liquality.evm.%3Cinternal%3E.default#transfer)
+[Nft](../wiki/@liquality.evm.%3Cinternal%3E.Nft).[transfer](../wiki/@liquality.evm.%3Cinternal%3E.Nft#transfer)
 
 #### Defined in
 

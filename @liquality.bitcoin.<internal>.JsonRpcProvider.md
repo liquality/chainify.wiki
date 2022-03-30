@@ -1,23 +1,23 @@
-# Class: default
+# Class: JsonRpcProvider
 
-[@liquality/bitcoin](../wiki/@liquality.bitcoin).[<internal>](../wiki/@liquality.bitcoin.%3Cinternal%3E).default
+[@liquality/bitcoin](../wiki/@liquality.bitcoin).[<internal>](../wiki/@liquality.bitcoin.%3Cinternal%3E).JsonRpcProvider
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#constructor)
+- [constructor](../wiki/@liquality.bitcoin.%3Cinternal%3E.JsonRpcProvider#constructor)
 
 ### Methods
 
-- [send](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#send)
-- [defaultUrl](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#defaulturl)
+- [send](../wiki/@liquality.bitcoin.%3Cinternal%3E.JsonRpcProvider#send)
+- [defaultUrl](../wiki/@liquality.bitcoin.%3Cinternal%3E.JsonRpcProvider#defaulturl)
 
 ## Constructors
 
 ### constructor
 
-• **new default**(`url?`, `username?`, `password?`)
+• **new JsonRpcProvider**(`url?`, `username?`, `password?`)
 
 #### Parameters
 

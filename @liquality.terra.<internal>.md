@@ -13,11 +13,11 @@
 
 - [APIRequester](../wiki/@liquality.terra.%3Cinternal%3E.APIRequester)
 - [Address](../wiki/@liquality.terra.%3Cinternal%3E.Address)
-- [default](../wiki/@liquality.terra.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.terra.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.terra.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.terra.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.terra.%3Cinternal%3E.default)
+- [Chain](../wiki/@liquality.terra.%3Cinternal%3E.Chain)
+- [Fee](../wiki/@liquality.terra.%3Cinternal%3E.Fee)
+- [HttpClient](../wiki/@liquality.terra.%3Cinternal%3E.HttpClient)
+- [Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap)
+- [Wallet](../wiki/@liquality.terra.%3Cinternal%3E.Wallet)
 
 ### Interfaces
 

@@ -75,7 +75,7 @@
 | Name | Type |
 | :------ | :------ |
 | `options` | [`BitcoinHDWalletProviderOptions`](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinHDWalletProviderOptions) |
-| `chainProvider` | [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\> |
+| `chainProvider` | [`Chain`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Chain)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\> |
 
 #### Overrides
 
@@ -145,7 +145,7 @@ ___
 
 ### chainProvider
 
-• `Protected` **chainProvider**: [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`any`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
+• `Protected` **chainProvider**: [`Chain`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Chain)<`any`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
 
 #### Implementation of
 
@@ -462,11 +462,11 @@ ___
 
 ### getChainProvider
 
-▸ **getChainProvider**(): [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`any`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
+▸ **getChainProvider**(): [`Chain`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Chain)<`any`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
 
 #### Returns
 
-[`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`any`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
+[`Chain`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Chain)<`any`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
 
 #### Implementation of
 
@@ -909,7 +909,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `chainProvider` | [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`any`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\> |
+| `chainProvider` | [`Chain`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Chain)<`any`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\> |
 
 #### Returns
 

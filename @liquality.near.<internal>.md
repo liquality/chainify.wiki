@@ -12,11 +12,11 @@
 ### Classes
 
 - [Address](../wiki/@liquality.near.%3Cinternal%3E.Address)
-- [default](../wiki/@liquality.near.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.near.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.near.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.near.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.near.%3Cinternal%3E.default)
+- [Chain](../wiki/@liquality.near.%3Cinternal%3E.Chain)
+- [Fee](../wiki/@liquality.near.%3Cinternal%3E.Fee)
+- [HttpClient](../wiki/@liquality.near.%3Cinternal%3E.HttpClient)
+- [Swap](../wiki/@liquality.near.%3Cinternal%3E.Swap)
+- [Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet)
 
 ### Interfaces
 

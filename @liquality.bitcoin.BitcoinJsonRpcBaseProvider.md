@@ -63,7 +63,7 @@ ___
 
 ### jsonRpc
 
-• **jsonRpc**: [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
+• **jsonRpc**: [`JsonRpcProvider`](../wiki/@liquality.bitcoin.%3Cinternal%3E.JsonRpcProvider)
 
 #### Defined in
 

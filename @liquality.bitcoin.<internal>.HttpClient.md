@@ -1,23 +1,23 @@
-# Class: default
+# Class: HttpClient
 
-[@liquality/evm](../wiki/@liquality.evm).[<internal>](../wiki/@liquality.evm.%3Cinternal%3E).default
+[@liquality/bitcoin](../wiki/@liquality.bitcoin).[<internal>](../wiki/@liquality.bitcoin.%3Cinternal%3E).HttpClient
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/@liquality.evm.%3Cinternal%3E.default#constructor)
+- [constructor](../wiki/@liquality.bitcoin.%3Cinternal%3E.HttpClient#constructor)
 
 ### Methods
 
-- [nodeGet](../wiki/@liquality.evm.%3Cinternal%3E.default#nodeget)
-- [nodePost](../wiki/@liquality.evm.%3Cinternal%3E.default#nodepost)
+- [nodeGet](../wiki/@liquality.bitcoin.%3Cinternal%3E.HttpClient#nodeget)
+- [nodePost](../wiki/@liquality.bitcoin.%3Cinternal%3E.HttpClient#nodepost)
 
 ## Constructors
 
 ### constructor
 
-• **new default**(`config`)
+• **new HttpClient**(`config`)
 
 #### Parameters
 

@@ -65,7 +65,7 @@ ___
 
 ### httpClient
 
-• **httpClient**: [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
+• **httpClient**: [`HttpClient`](../wiki/@liquality.bitcoin.%3Cinternal%3E.HttpClient)
 
 #### Defined in
 

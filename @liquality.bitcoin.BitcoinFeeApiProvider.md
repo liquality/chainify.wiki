@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
+- [`Fee`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Fee)
 
   ↳ **`BitcoinFeeApiProvider`**
 
@@ -40,7 +40,7 @@
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[constructor](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#constructor)
+[Fee](../wiki/@liquality.bitcoin.%3Cinternal%3E.Fee).[constructor](../wiki/@liquality.bitcoin.%3Cinternal%3E.Fee#constructor)
 
 #### Defined in
 
@@ -54,7 +54,7 @@
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[gasUnits](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#gasunits)
+[Fee](../wiki/@liquality.bitcoin.%3Cinternal%3E.Fee).[gasUnits](../wiki/@liquality.bitcoin.%3Cinternal%3E.Fee#gasunits)
 
 #### Defined in
 
@@ -76,7 +76,7 @@ client/dist/lib/Fee.d.ts:3
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getFees](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getfees)
+[Fee](../wiki/@liquality.bitcoin.%3Cinternal%3E.Fee).[getFees](../wiki/@liquality.bitcoin.%3Cinternal%3E.Fee#getfees)
 
 #### Defined in
 

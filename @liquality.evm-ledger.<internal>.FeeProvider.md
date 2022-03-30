@@ -4,7 +4,7 @@
 
 ## Implemented by
 
-- [`default`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)
+- [`Fee`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Fee)
 
 ## Table of contents
 

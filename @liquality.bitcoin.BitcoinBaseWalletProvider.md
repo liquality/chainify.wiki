@@ -11,7 +11,7 @@
 
 ## Hierarchy
 
-- [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`T`, `S`\>
+- [`Wallet`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet)<`T`, `S`\>
 
   ↳ **`BitcoinBaseWalletProvider`**
 
@@ -87,11 +87,11 @@
 | Name | Type |
 | :------ | :------ |
 | `options` | [`BitcoinWalletProviderOptions`](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinWalletProviderOptions) |
-| `chainProvider` | [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`T`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\> |
+| `chainProvider` | [`Chain`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Chain)<`T`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\> |
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[constructor](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#constructor)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[constructor](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#constructor)
 
 #### Defined in
 
@@ -141,11 +141,11 @@ ___
 
 ### chainProvider
 
-• `Protected` **chainProvider**: [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`T`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
+• `Protected` **chainProvider**: [`Chain`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Chain)<`T`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[chainProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#chainprovider)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[chainProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#chainprovider)
 
 #### Defined in
 
@@ -262,7 +262,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[canUpdateFee](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#canupdatefee)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[canUpdateFee](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#canupdatefee)
 
 #### Defined in
 
@@ -285,7 +285,7 @@ for NEAR, the secretKey
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[exportPrivateKey](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#exportprivatekey)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[exportPrivateKey](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#exportprivatekey)
 
 #### Defined in
 
@@ -324,7 +324,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getAddress](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getaddress)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[getAddress](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#getaddress)
 
 #### Defined in
 
@@ -372,7 +372,7 @@ Get addresses/accounts of the user.
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getAddresses](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getaddresses)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[getAddresses](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#getaddresses)
 
 #### Defined in
 
@@ -396,7 +396,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getBalance](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getbalance)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[getBalance](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#getbalance)
 
 #### Defined in
 
@@ -406,15 +406,15 @@ ___
 
 ### getChainProvider
 
-▸ **getChainProvider**(): [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`T`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
+▸ **getChainProvider**(): [`Chain`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Chain)<`T`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
 
 #### Returns
 
-[`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`T`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
+[`Chain`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Chain)<`T`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getChainProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getchainprovider)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[getChainProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#getchainprovider)
 
 #### Defined in
 
@@ -434,7 +434,7 @@ Retrieve the network connected to by the wallet
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getConnectedNetwork](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getconnectednetwork)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[getConnectedNetwork](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#getconnectednetwork)
 
 #### Defined in
 
@@ -530,7 +530,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getSigner](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getsigner)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[getSigner](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#getsigner)
 
 #### Defined in
 
@@ -599,7 +599,7 @@ Get unused address/account of the user.
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getUnusedAddress](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getunusedaddress)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[getUnusedAddress](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#getunusedaddress)
 
 #### Defined in
 
@@ -625,7 +625,7 @@ Get used addresses/accounts of the user.
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getUsedAddresses](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getusedaddresses)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[getUsedAddresses](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#getusedaddresses)
 
 #### Defined in
 
@@ -665,7 +665,7 @@ Retrieve the availability status of the wallet
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[isWalletAvailable](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#iswalletavailable)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[isWalletAvailable](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#iswalletavailable)
 
 #### Defined in
 
@@ -691,7 +691,7 @@ Create, sign & broad a transaction with multiple outputs.
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[sendBatchTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#sendbatchtransaction)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[sendBatchTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#sendbatchtransaction)
 
 #### Defined in
 
@@ -739,7 +739,7 @@ Create, sign & broadcast a sweep transaction.
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[sendSweepTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#sendsweeptransaction)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[sendSweepTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#sendsweeptransaction)
 
 #### Defined in
 
@@ -765,7 +765,7 @@ Create, sign & broadcast a transaction.
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[sendTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#sendtransaction)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[sendTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#sendtransaction)
 
 #### Defined in
 
@@ -781,7 +781,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `chainProvider` | [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`T`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\> |
+| `chainProvider` | [`Chain`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Chain)<`T`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\> |
 
 #### Returns
 
@@ -789,7 +789,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[setChainProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#setchainprovider)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[setChainProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#setchainprovider)
 
 #### Defined in
 
@@ -840,7 +840,7 @@ Sign a message.
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[signMessage](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#signmessage)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[signMessage](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#signmessage)
 
 #### Defined in
 
@@ -888,7 +888,7 @@ Update the fee of a transaction.
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[updateTransactionFee](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#updatetransactionfee)
+[Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet).[updateTransactionFee](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet#updatetransactionfee)
 
 #### Defined in
 

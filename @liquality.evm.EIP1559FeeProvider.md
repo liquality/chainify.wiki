@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)
+- [`Fee`](../wiki/@liquality.evm.%3Cinternal%3E.Fee)
 
   ↳ **`EIP1559FeeProvider`**
 
@@ -39,7 +39,7 @@
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[constructor](../wiki/@liquality.evm.%3Cinternal%3E.default#constructor)
+[Fee](../wiki/@liquality.evm.%3Cinternal%3E.Fee).[constructor](../wiki/@liquality.evm.%3Cinternal%3E.Fee#constructor)
 
 #### Defined in
 
@@ -53,7 +53,7 @@
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[gasUnits](../wiki/@liquality.evm.%3Cinternal%3E.default#gasunits)
+[Fee](../wiki/@liquality.evm.%3Cinternal%3E.Fee).[gasUnits](../wiki/@liquality.evm.%3Cinternal%3E.Fee#gasunits)
 
 #### Defined in
 
@@ -122,7 +122,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getFees](../wiki/@liquality.evm.%3Cinternal%3E.default#getfees)
+[Fee](../wiki/@liquality.evm.%3Cinternal%3E.Fee).[getFees](../wiki/@liquality.evm.%3Cinternal%3E.Fee#getfees)
 
 #### Defined in
 

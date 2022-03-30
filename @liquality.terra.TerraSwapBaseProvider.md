@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)<`LCDClient`, `MnemonicKey`, [`TerraWalletProvider`](../wiki/@liquality.terra.TerraWalletProvider)\>
+- [`Swap`](../wiki/@liquality.terra.%3Cinternal%3E.Swap)<`LCDClient`, `MnemonicKey`, [`TerraWalletProvider`](../wiki/@liquality.terra.TerraWalletProvider)\>
 
   ↳ **`TerraSwapBaseProvider`**
 
@@ -52,7 +52,7 @@
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[constructor](../wiki/@liquality.terra.%3Cinternal%3E.default#constructor)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[constructor](../wiki/@liquality.terra.%3Cinternal%3E.Swap#constructor)
 
 #### Defined in
 
@@ -66,7 +66,7 @@ client/dist/lib/Swap.d.ts:5
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[walletProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#walletprovider)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[walletProvider](../wiki/@liquality.terra.%3Cinternal%3E.Swap#walletprovider)
 
 #### Defined in
 
@@ -84,7 +84,7 @@ client/dist/lib/Swap.d.ts:4
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[canUpdateFee](../wiki/@liquality.terra.%3Cinternal%3E.default#canupdatefee)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[canUpdateFee](../wiki/@liquality.terra.%3Cinternal%3E.Swap#canupdatefee)
 
 #### Defined in
 
@@ -113,7 +113,7 @@ Claim the swap
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[claimSwap](../wiki/@liquality.terra.%3Cinternal%3E.default#claimswap)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[claimSwap](../wiki/@liquality.terra.%3Cinternal%3E.Swap#claimswap)
 
 #### Defined in
 
@@ -138,7 +138,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[doesTransactionMatchInitiation](../wiki/@liquality.terra.%3Cinternal%3E.default#doestransactionmatchinitiation)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[doesTransactionMatchInitiation](../wiki/@liquality.terra.%3Cinternal%3E.Swap#doestransactionmatchinitiation)
 
 #### Defined in
 
@@ -166,7 +166,7 @@ Find swap claim transaction from parameters
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[findClaimSwapTransaction](../wiki/@liquality.terra.%3Cinternal%3E.default#findclaimswaptransaction)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[findClaimSwapTransaction](../wiki/@liquality.terra.%3Cinternal%3E.Swap#findclaimswaptransaction)
 
 #### Defined in
 
@@ -193,7 +193,7 @@ Find swap transaction from parameters
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[findInitiateSwapTransaction](../wiki/@liquality.terra.%3Cinternal%3E.default#findinitiateswaptransaction)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[findInitiateSwapTransaction](../wiki/@liquality.terra.%3Cinternal%3E.Swap#findinitiateswaptransaction)
 
 #### Defined in
 
@@ -221,7 +221,7 @@ Refund the swap
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[findRefundSwapTransaction](../wiki/@liquality.terra.%3Cinternal%3E.default#findrefundswaptransaction)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[findRefundSwapTransaction](../wiki/@liquality.terra.%3Cinternal%3E.Swap#findrefundswaptransaction)
 
 #### Defined in
 
@@ -247,7 +247,7 @@ Generate a secret.
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[generateSecret](../wiki/@liquality.terra.%3Cinternal%3E.default#generatesecret)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[generateSecret](../wiki/@liquality.terra.%3Cinternal%3E.Swap#generatesecret)
 
 #### Defined in
 
@@ -274,7 +274,7 @@ Get secret from claim transaction hash.
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getSwapSecret](../wiki/@liquality.terra.%3Cinternal%3E.default#getswapsecret)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[getSwapSecret](../wiki/@liquality.terra.%3Cinternal%3E.Swap#getswapsecret)
 
 #### Defined in
 
@@ -292,7 +292,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getWallet](../wiki/@liquality.terra.%3Cinternal%3E.default#getwallet)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[getWallet](../wiki/@liquality.terra.%3Cinternal%3E.Swap#getwallet)
 
 #### Defined in
 
@@ -319,7 +319,7 @@ Initiate a swap
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[initiateSwap](../wiki/@liquality.terra.%3Cinternal%3E.default#initiateswap)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[initiateSwap](../wiki/@liquality.terra.%3Cinternal%3E.Swap#initiateswap)
 
 #### Defined in
 
@@ -347,7 +347,7 @@ Refund the swap
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[refundSwap](../wiki/@liquality.terra.%3Cinternal%3E.default#refundswap)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[refundSwap](../wiki/@liquality.terra.%3Cinternal%3E.Swap#refundswap)
 
 #### Defined in
 
@@ -371,7 +371,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[setWallet](../wiki/@liquality.terra.%3Cinternal%3E.default#setwallet)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[setWallet](../wiki/@liquality.terra.%3Cinternal%3E.Swap#setwallet)
 
 #### Defined in
 
@@ -396,7 +396,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[updateTransactionFee](../wiki/@liquality.terra.%3Cinternal%3E.default#updatetransactionfee)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[updateTransactionFee](../wiki/@liquality.terra.%3Cinternal%3E.Swap#updatetransactionfee)
 
 #### Defined in
 
@@ -420,7 +420,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[validateSwapParams](../wiki/@liquality.terra.%3Cinternal%3E.default#validateswapparams)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[validateSwapParams](../wiki/@liquality.terra.%3Cinternal%3E.Swap#validateswapparams)
 
 #### Defined in
 
@@ -447,7 +447,7 @@ Verifies that the given initiation transaction matches the given swap params
 
 #### Inherited from
 
-[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[verifyInitiateSwapTransaction](../wiki/@liquality.terra.%3Cinternal%3E.default#verifyinitiateswaptransaction)
+[Swap](../wiki/@liquality.terra.%3Cinternal%3E.Swap).[verifyInitiateSwapTransaction](../wiki/@liquality.terra.%3Cinternal%3E.Swap#verifyinitiateswaptransaction)
 
 #### Defined in
 

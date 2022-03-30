@@ -4,7 +4,7 @@
 
 ## Implemented by
 
-- [`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)
+- [`Wallet`](../wiki/@liquality.terra.%3Cinternal%3E.Wallet)
 
 ## Table of contents
 

@@ -1,6 +1,6 @@
-# Class: default
+# Class: Fee
 
-[@liquality/evm-ledger](../wiki/@liquality.evm-ledger).[<internal>](../wiki/@liquality.evm-ledger.%3Cinternal%3E).default
+[@liquality/evm-ledger](../wiki/@liquality.evm-ledger).[<internal>](../wiki/@liquality.evm-ledger.%3Cinternal%3E).Fee
 
 ## Implements
 
@@ -10,21 +10,21 @@
 
 ### Constructors
 
-- [constructor](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default#constructor)
+- [constructor](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Fee#constructor)
 
 ### Properties
 
-- [gasUnits](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default#gasunits)
+- [gasUnits](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Fee#gasunits)
 
 ### Methods
 
-- [getFees](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default#getfees)
+- [getFees](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Fee#getfees)
 
 ## Constructors
 
 ### constructor
 
-• **new default**(`gasUnits?`)
+• **new Fee**(`gasUnits?`)
 
 #### Parameters
 

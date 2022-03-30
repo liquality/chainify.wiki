@@ -4,7 +4,7 @@
 
 ## Implemented by
 
-- [`default`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.default)
+- [`Chain`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Chain)
 
 ## Table of contents
 

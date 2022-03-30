@@ -12,11 +12,11 @@
 ### Classes
 
 - [Address](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Address)
+- [Chain](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Chain)
 - [EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider)
+- [Fee](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Fee)
 - [LedgerProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.LedgerProvider)
-- [default](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)
+- [Wallet](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Wallet)
 
 ### Interfaces
 

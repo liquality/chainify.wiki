@@ -16,12 +16,12 @@
 ### Classes
 
 - [Address](../wiki/@liquality.evm.%3Cinternal%3E.Address)
-- [default](../wiki/@liquality.evm.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.evm.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.evm.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.evm.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.evm.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.evm.%3Cinternal%3E.default)
+- [Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain)
+- [Fee](../wiki/@liquality.evm.%3Cinternal%3E.Fee)
+- [HttpClient](../wiki/@liquality.evm.%3Cinternal%3E.HttpClient)
+- [Nft](../wiki/@liquality.evm.%3Cinternal%3E.Nft)
+- [Swap](../wiki/@liquality.evm.%3Cinternal%3E.Swap)
+- [Wallet](../wiki/@liquality.evm.%3Cinternal%3E.Wallet)
 
 ### Interfaces
 

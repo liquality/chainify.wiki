@@ -4,7 +4,7 @@
 
 ## Implemented by
 
-- [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)
+- [`Fee`](../wiki/@liquality.evm.%3Cinternal%3E.Fee)
 
 ## Table of contents
 

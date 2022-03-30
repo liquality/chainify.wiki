@@ -5,9 +5,18 @@
 Represents a connection to any EVM network.
 Used to fetch chain specific data like blocks, transactions, balances and fees. It uses [ethersjs](https://docs.ethers.io/v5/api)
 
+Example:
+```typescript
+import { providers } from 'ethers';
+import { EvmNetworks, EvmChainProvider } from '@liquality/evm';
+
+const provider = new providers.StaticJsonRpcProvider(EvmNetworks.ganache.rpcUrl);
+const chainProvider = new EvmChainProvider(EvmNetworks.ganache, provider, null);
+```
+
 ## Hierarchy
 
-- [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)<`StaticJsonRpcProvider`\>
+- [`Chain`](../wiki/@liquality.evm.%3Cinternal%3E.Chain)<`StaticJsonRpcProvider`\>
 
   ↳ **`EvmChainProvider`**
 
@@ -53,25 +62,25 @@ Used to fetch chain specific data like blocks, transactions, balances and fees. 
 | :------ | :------ | :------ |
 | `network` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) | See [EvmNetworks](../wiki/@liquality.evm#evmnetworks) |
 | `provider?` | `StaticJsonRpcProvider` | Instance of [StaticJsonRpcProvider](https://docs.ethers.io/v5/api/providers/jsonrpc-provider/#StaticJsonRpcProvider) If not passed, it's created internally based on the `rpcUrl` from the network parameter. |
-| `feeProvider?` | [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default) | Instance of [Fee](../wiki/@liquality.client.Fee). If not passed, it uses [getFeeData](https://docs.ethers.io/v5/api/providers/provider/#Provider-getFeeData) from the ethers provider. |
+| `feeProvider?` | [`Fee`](../wiki/@liquality.evm.%3Cinternal%3E.Fee) | Instance of [Fee](../wiki/@liquality.client.Fee). If not passed, it uses [getFeeData](https://docs.ethers.io/v5/api/providers/provider/#Provider-getFeeData) from the ethers provider. |
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[constructor](../wiki/@liquality.evm.%3Cinternal%3E.default#constructor)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[constructor](../wiki/@liquality.evm.%3Cinternal%3E.Chain#constructor)
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:24](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L24)
+[evm/lib/chain/EvmChainProvider.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L34)
 
 ## Properties
 
 ### feeProvider
 
-• `Protected` **feeProvider**: [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)
+• `Protected` **feeProvider**: [`Fee`](../wiki/@liquality.evm.%3Cinternal%3E.Fee)
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[feeProvider](../wiki/@liquality.evm.%3Cinternal%3E.default#feeprovider)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[feeProvider](../wiki/@liquality.evm.%3Cinternal%3E.Chain#feeprovider)
 
 #### Defined in
 
@@ -85,7 +94,7 @@ ___
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L15)
+[evm/lib/chain/EvmChainProvider.ts:25](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L25)
 
 ___
 
@@ -95,7 +104,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[network](../wiki/@liquality.evm.%3Cinternal%3E.default#network)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[network](../wiki/@liquality.evm.%3Cinternal%3E.Chain#network)
 
 #### Defined in
 
@@ -109,7 +118,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[provider](../wiki/@liquality.evm.%3Cinternal%3E.default#provider)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[provider](../wiki/@liquality.evm.%3Cinternal%3E.Chain#provider)
 
 #### Defined in
 
@@ -123,22 +132,24 @@ client/dist/lib/Chain.d.ts:13
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `addresses` | [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype)[] |
-| `assets` | [`Asset`](../wiki/@liquality.evm.%3Cinternal%3E.Asset)[] |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `addresses` | [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype)[] | currently fetches the balances only for `addresses[0]` |
+| `assets` | [`Asset`](../wiki/@liquality.evm.%3Cinternal%3E.Asset)[] | the list of assets |
 
 #### Returns
 
 `Promise`<`BigNumber`[]\>
 
+- the balances of `assets` in the passed order
+
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getBalance](../wiki/@liquality.evm.%3Cinternal%3E.default#getbalance)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[getBalance](../wiki/@liquality.evm.%3Cinternal%3E.Chain#getbalance)
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:74](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L74)
+[evm/lib/chain/EvmChainProvider.ts:106](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L106)
 
 ___
 
@@ -157,17 +168,18 @@ ___
 
 `Promise`<[`Block`](../wiki/@liquality.evm.%3Cinternal%3E.Block)<`Block` \| `BlockWithTransactions`, `TransactionResponse`\>\>
 
-If `includeTx` is `false` resolves with instance of [Block](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinEsploraTypes#block) with `_raw` object type [EthersBlock](https://docs.ethers.io/v5/api/providers/types/#providers-Block).
+If `includeTx` is `false` the `_raw` object type is [EthersBlock](https://docs.ethers.io/v5/api/providers/types/#providers-Block).
 
-If `includeTx` is `true` resolves with instance of [Block](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinEsploraTypes#block) with `_raw` object type [BlockWithTransactions](https://docs.ethers.io/v5/api/providers/types/#providers-BlockWithTransactions) and `transactions` array with type [EthersTransactionResponse](https://docs.ethers.io/v5/api/providers/types/#providers-TransactionResponse)
+If `includeTx` is `true`  the `_raw` object type [BlockWithTransactions](https://docs.ethers.io/v5/api/providers/types/#providers-BlockWithTransactions)
+and `transactions` array with type [EthersTransactionResponse](https://docs.ethers.io/v5/api/providers/types/#providers-TransactionResponse)
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getBlockByHash](../wiki/@liquality.evm.%3Cinternal%3E.default#getblockbyhash)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[getBlockByHash](../wiki/@liquality.evm.%3Cinternal%3E.Chain#getblockbyhash)
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:41](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L41)
+[evm/lib/chain/EvmChainProvider.ts:52](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L52)
 
 ___
 
@@ -177,22 +189,27 @@ ___
 
 #### Parameters
 
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `blockNumber?` | `number` | `undefined` |
-| `includeTx` | `boolean` | `false` |
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `blockNumber?` | `number` | `undefined` | the number of the block. If not passed, it fetches the latest block |
+| `includeTx` | `boolean` | `false` | - |
 
 #### Returns
 
 `Promise`<[`Block`](../wiki/@liquality.evm.%3Cinternal%3E.Block)<`Block` \| `BlockWithTransactions`, `TransactionResponse`\>\>
 
+If `includeTx` is `false` the `_raw` object type is [EthersBlock](https://docs.ethers.io/v5/api/providers/types/#providers-Block).
+
+If `includeTx` is `true`  the `_raw` object type [BlockWithTransactions](https://docs.ethers.io/v5/api/providers/types/#providers-BlockWithTransactions)
+and `transactions` array with type [EthersTransactionResponse](https://docs.ethers.io/v5/api/providers/types/#providers-TransactionResponse)
+
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getBlockByNumber](../wiki/@liquality.evm.%3Cinternal%3E.default#getblockbynumber)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[getBlockByNumber](../wiki/@liquality.evm.%3Cinternal%3E.Chain#getblockbynumber)
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:48](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L48)
+[evm/lib/chain/EvmChainProvider.ts:67](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L67)
 
 ___
 
@@ -204,29 +221,31 @@ ___
 
 `Promise`<`number`\>
 
+resolves with the latest block number
+
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getBlockHeight](../wiki/@liquality.evm.%3Cinternal%3E.default#getblockheight)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[getBlockHeight](../wiki/@liquality.evm.%3Cinternal%3E.Chain#getblockheight)
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:58](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L58)
+[evm/lib/chain/EvmChainProvider.ts:80](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L80)
 
 ___
 
 ### getFeeProvider
 
-▸ **getFeeProvider**(): `Promise`<[`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)\>
+▸ **getFeeProvider**(): `Promise`<[`Fee`](../wiki/@liquality.evm.%3Cinternal%3E.Fee)\>
 
 Gets the fee provider
 
 #### Returns
 
-`Promise`<[`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)\>
+`Promise`<[`Fee`](../wiki/@liquality.evm.%3Cinternal%3E.Fee)\>
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getFeeProvider](../wiki/@liquality.evm.%3Cinternal%3E.default#getfeeprovider)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[getFeeProvider](../wiki/@liquality.evm.%3Cinternal%3E.Chain#getfeeprovider)
 
 #### Defined in
 
@@ -238,19 +257,19 @@ ___
 
 ▸ **getFees**(): `Promise`<[`FeeDetails`](../wiki/@liquality.evm.%3Cinternal%3E.FeeDetails)\>
 
+If the `feeProvider` is not defined, it fetches the fees from [getFeeData](https://docs.ethers.io/v5/api/providers/provider/#Provider-getFeeData)
+
 #### Returns
 
 `Promise`<[`FeeDetails`](../wiki/@liquality.evm.%3Cinternal%3E.FeeDetails)\>
 
-The fee details - [FeeDetails](../wiki/@liquality.types.FeeDetails)
-
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getFees](../wiki/@liquality.evm.%3Cinternal%3E.default#getfees)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[getFees](../wiki/@liquality.evm.%3Cinternal%3E.Chain#getfees)
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:84](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L84)
+[evm/lib/chain/EvmChainProvider.ts:123](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L123)
 
 ___
 
@@ -266,7 +285,7 @@ Gets the connected network
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getNetwork](../wiki/@liquality.evm.%3Cinternal%3E.default#getnetwork)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[getNetwork](../wiki/@liquality.evm.%3Cinternal%3E.Chain#getnetwork)
 
 #### Defined in
 
@@ -286,7 +305,7 @@ Gets the chain specific provider
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getProvider](../wiki/@liquality.evm.%3Cinternal%3E.default#getprovider)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[getProvider](../wiki/@liquality.evm.%3Cinternal%3E.Chain#getprovider)
 
 #### Defined in
 
@@ -300,21 +319,24 @@ ___
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `txHash` | `string` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `txHash` | `string` | the transaction hash prefixed with `0x` |
 
 #### Returns
 
 `Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
 
+a transaction object with _raw object type
+of [EthersTransactionResponse](https://docs.ethers.io/v5/api/providers/types/#providers-TransactionResponse)
+
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getTransactionByHash](../wiki/@liquality.evm.%3Cinternal%3E.default#gettransactionbyhash)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[getTransactionByHash](../wiki/@liquality.evm.%3Cinternal%3E.Chain#gettransactionbyhash)
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:62](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L62)
+[evm/lib/chain/EvmChainProvider.ts:89](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L89)
 
 ___
 
@@ -324,29 +346,31 @@ ___
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `rawTransaction` | `string` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `rawTransaction` | `string` | the signed transaction |
 
 #### Returns
 
 `Promise`<`string`\>
 
-the transaction hash
+the hash of the transaction
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[sendRawTransaction](../wiki/@liquality.evm.%3Cinternal%3E.default#sendrawtransaction)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[sendRawTransaction](../wiki/@liquality.evm.%3Cinternal%3E.Chain#sendrawtransaction)
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:79](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L79)
+[evm/lib/chain/EvmChainProvider.ts:115](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L115)
 
 ___
 
 ### sendRpcRequest
 
 ▸ **sendRpcRequest**(`method`, `params`): `Promise`<`any`\>
+
+**`throws`** [UnsupportedMethodError](../wiki/@liquality.errors#unsupportedmethoderror) if the ethers provider doesn't support rpc calls
 
 #### Parameters
 
@@ -361,11 +385,11 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[sendRpcRequest](../wiki/@liquality.evm.%3Cinternal%3E.default#sendrpcrequest)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[sendRpcRequest](../wiki/@liquality.evm.%3Cinternal%3E.Chain#sendrpcrequest)
 
 #### Defined in
 
-[evm/lib/chain/EvmChainProvider.ts:98](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L98)
+[evm/lib/chain/EvmChainProvider.ts:140](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/chain/EvmChainProvider.ts#L140)
 
 ___
 
@@ -379,7 +403,7 @@ Sets the fee provider
 
 | Name | Type |
 | :------ | :------ |
-| `feeProvider` | [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default) |
+| `feeProvider` | [`Fee`](../wiki/@liquality.evm.%3Cinternal%3E.Fee) |
 
 #### Returns
 
@@ -387,7 +411,7 @@ Sets the fee provider
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[setFeeProvider](../wiki/@liquality.evm.%3Cinternal%3E.default#setfeeprovider)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[setFeeProvider](../wiki/@liquality.evm.%3Cinternal%3E.Chain#setfeeprovider)
 
 #### Defined in
 
@@ -413,7 +437,7 @@ Sets the network
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[setNetwork](../wiki/@liquality.evm.%3Cinternal%3E.default#setnetwork)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[setNetwork](../wiki/@liquality.evm.%3Cinternal%3E.Chain#setnetwork)
 
 #### Defined in
 
@@ -439,7 +463,7 @@ Sets the chain specific provider
 
 #### Inherited from
 
-[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[setProvider](../wiki/@liquality.evm.%3Cinternal%3E.default#setprovider)
+[Chain](../wiki/@liquality.evm.%3Cinternal%3E.Chain).[setProvider](../wiki/@liquality.evm.%3Cinternal%3E.Chain#setprovider)
 
 #### Defined in
 

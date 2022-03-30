@@ -4,7 +4,7 @@
 
 ## Implemented by
 
-- [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)
+- [`Wallet`](../wiki/@liquality.evm.%3Cinternal%3E.Wallet)
 
 ## Table of contents
 

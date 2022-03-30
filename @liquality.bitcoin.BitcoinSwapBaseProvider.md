@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), ``null``, [`IBitcoinWallet`](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider)\>\>
+- [`Swap`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), ``null``, [`IBitcoinWallet`](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider)\>\>
 
   ↳ **`BitcoinSwapBaseProvider`**
 
@@ -63,7 +63,7 @@
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[constructor](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#constructor)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[constructor](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#constructor)
 
 #### Defined in
 
@@ -97,7 +97,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[walletProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#walletprovider)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[walletProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#walletprovider)
 
 #### Defined in
 
@@ -115,7 +115,7 @@ client/dist/lib/Swap.d.ts:4
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[canUpdateFee](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#canupdatefee)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[canUpdateFee](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#canupdatefee)
 
 #### Defined in
 
@@ -144,7 +144,7 @@ Claim the swap
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[claimSwap](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#claimswap)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[claimSwap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#claimswap)
 
 #### Defined in
 
@@ -169,7 +169,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[doesTransactionMatchInitiation](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#doestransactionmatchinitiation)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[doesTransactionMatchInitiation](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#doestransactionmatchinitiation)
 
 #### Defined in
 
@@ -246,7 +246,7 @@ Find swap claim transaction from parameters
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[findClaimSwapTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#findclaimswaptransaction)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[findClaimSwapTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#findclaimswaptransaction)
 
 #### Defined in
 
@@ -273,7 +273,7 @@ Find swap transaction from parameters
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[findInitiateSwapTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#findinitiateswaptransaction)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[findInitiateSwapTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#findinitiateswaptransaction)
 
 #### Defined in
 
@@ -301,7 +301,7 @@ Refund the swap
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[findRefundSwapTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#findrefundswaptransaction)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[findRefundSwapTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#findrefundswaptransaction)
 
 #### Defined in
 
@@ -349,7 +349,7 @@ Generate a secret.
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[generateSecret](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#generatesecret)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[generateSecret](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#generatesecret)
 
 #### Defined in
 
@@ -442,7 +442,7 @@ Get secret from claim transaction hash.
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getSwapSecret](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getswapsecret)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[getSwapSecret](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#getswapsecret)
 
 #### Defined in
 
@@ -460,7 +460,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getwallet)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[getWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#getwallet)
 
 #### Defined in
 
@@ -487,7 +487,7 @@ Initiate a swap
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[initiateSwap](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#initiateswap)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[initiateSwap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#initiateswap)
 
 #### Defined in
 
@@ -515,7 +515,7 @@ Refund the swap
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[refundSwap](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#refundswap)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[refundSwap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#refundswap)
 
 #### Defined in
 
@@ -539,7 +539,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[setWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#setwallet)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[setWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#setwallet)
 
 #### Defined in
 
@@ -564,7 +564,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[updateTransactionFee](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#updatetransactionfee)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[updateTransactionFee](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#updatetransactionfee)
 
 #### Defined in
 
@@ -588,7 +588,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[validateSwapParams](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#validateswapparams)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[validateSwapParams](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#validateswapparams)
 
 #### Defined in
 
@@ -615,7 +615,7 @@ Verifies that the given initiation transaction matches the given swap params
 
 #### Inherited from
 
-[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[verifyInitiateSwapTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#verifyinitiateswaptransaction)
+[Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap).[verifyInitiateSwapTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap#verifyinitiateswaptransaction)
 
 #### Defined in
 

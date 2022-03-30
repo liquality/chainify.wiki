@@ -51,7 +51,7 @@
 | Name | Type |
 | :------ | :------ |
 | `walletOptions` | [`EvmLedgerCreateOptions`](../wiki/@liquality.evm-ledger.EvmLedgerProviderTypes.EvmLedgerCreateOptions) |
-| `chainProvider?` | [`default`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\> |
+| `chainProvider?` | [`Chain`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Chain)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\> |
 
 #### Overrides
 
@@ -65,7 +65,7 @@
 
 ### chainProvider
 
-• `Protected` **chainProvider**: [`default`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\>
+• `Protected` **chainProvider**: [`Chain`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Chain)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
@@ -196,11 +196,11 @@ ___
 
 ### getChainProvider
 
-▸ **getChainProvider**(): [`default`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\>
+▸ **getChainProvider**(): [`Chain`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Chain)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\>
 
 #### Returns
 
-[`default`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\>
+[`Chain`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Chain)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
@@ -398,7 +398,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `chainProvider` | [`default`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\> |
+| `chainProvider` | [`Chain`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Chain)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\> |
 
 #### Returns
 

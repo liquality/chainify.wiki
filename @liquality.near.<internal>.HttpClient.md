@@ -1,23 +1,23 @@
-# Class: default
+# Class: HttpClient
 
-[@liquality/terra](../wiki/@liquality.terra).[<internal>](../wiki/@liquality.terra.%3Cinternal%3E).default
+[@liquality/near](../wiki/@liquality.near).[<internal>](../wiki/@liquality.near.%3Cinternal%3E).HttpClient
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/@liquality.terra.%3Cinternal%3E.default#constructor)
+- [constructor](../wiki/@liquality.near.%3Cinternal%3E.HttpClient#constructor)
 
 ### Methods
 
-- [nodeGet](../wiki/@liquality.terra.%3Cinternal%3E.default#nodeget)
-- [nodePost](../wiki/@liquality.terra.%3Cinternal%3E.default#nodepost)
+- [nodeGet](../wiki/@liquality.near.%3Cinternal%3E.HttpClient#nodeget)
+- [nodePost](../wiki/@liquality.near.%3Cinternal%3E.HttpClient#nodepost)
 
 ## Constructors
 
 ### constructor
 
-• **new default**(`config`)
+• **new HttpClient**(`config`)
 
 #### Parameters
 

@@ -16,10 +16,10 @@
 - [Address](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)
 - [BitcoinBaseChainProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseChainProvider)
 - [BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider)
+- [Chain](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Chain)
+- [Fee](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Fee)
 - [LedgerProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.LedgerProvider)
-- [default](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.default)
+- [Wallet](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Wallet)
 
 ### Interfaces
 

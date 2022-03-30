@@ -5,7 +5,7 @@
 ## Implemented by
 
 - [`BitcoinFeeApiProvider`](../wiki/@liquality.bitcoin.BitcoinFeeApiProvider)
-- [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
+- [`Fee`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Fee)
 
 ## Table of contents
 

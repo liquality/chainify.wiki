@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`providers.JsonRpcProvider`, `InMemorySigner`\>
+- [`Wallet`](../wiki/@liquality.near.%3Cinternal%3E.Wallet)<`providers.JsonRpcProvider`, `InMemorySigner`\>
 
   ↳ **`NearWalletProvider`**
 
@@ -49,11 +49,11 @@
 | Name | Type |
 | :------ | :------ |
 | `walletOptions` | [`WalletOptions`](../wiki/@liquality.near.%3Cinternal%3E.WalletOptions) |
-| `chainProvider` | [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\> |
+| `chainProvider` | [`Chain`](../wiki/@liquality.near.%3Cinternal%3E.Chain)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\> |
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[constructor](../wiki/@liquality.near.%3Cinternal%3E.default#constructor)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[constructor](../wiki/@liquality.near.%3Cinternal%3E.Wallet#constructor)
 
 #### Defined in
 
@@ -63,11 +63,11 @@
 
 ### chainProvider
 
-• `Protected` **chainProvider**: [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\>
+• `Protected` **chainProvider**: [`Chain`](../wiki/@liquality.near.%3Cinternal%3E.Chain)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[chainProvider](../wiki/@liquality.near.%3Cinternal%3E.default#chainprovider)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[chainProvider](../wiki/@liquality.near.%3Cinternal%3E.Wallet#chainprovider)
 
 #### Defined in
 
@@ -85,7 +85,7 @@ client/dist/lib/Wallet.d.ts:4
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[canUpdateFee](../wiki/@liquality.near.%3Cinternal%3E.default#canupdatefee)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[canUpdateFee](../wiki/@liquality.near.%3Cinternal%3E.Wallet#canupdatefee)
 
 #### Defined in
 
@@ -108,7 +108,7 @@ for NEAR, the secretKey
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[exportPrivateKey](../wiki/@liquality.near.%3Cinternal%3E.default#exportprivatekey)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[exportPrivateKey](../wiki/@liquality.near.%3Cinternal%3E.Wallet#exportprivatekey)
 
 #### Defined in
 
@@ -126,7 +126,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getAddress](../wiki/@liquality.near.%3Cinternal%3E.default#getaddress)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[getAddress](../wiki/@liquality.near.%3Cinternal%3E.Wallet#getaddress)
 
 #### Defined in
 
@@ -153,7 +153,7 @@ Get addresses/accounts of the user.
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getAddresses](../wiki/@liquality.near.%3Cinternal%3E.default#getaddresses)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[getAddresses](../wiki/@liquality.near.%3Cinternal%3E.Wallet#getaddresses)
 
 #### Defined in
 
@@ -177,7 +177,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getBalance](../wiki/@liquality.near.%3Cinternal%3E.default#getbalance)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[getBalance](../wiki/@liquality.near.%3Cinternal%3E.Wallet#getbalance)
 
 #### Defined in
 
@@ -187,15 +187,15 @@ ___
 
 ### getChainProvider
 
-▸ **getChainProvider**(): [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\>
+▸ **getChainProvider**(): [`Chain`](../wiki/@liquality.near.%3Cinternal%3E.Chain)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\>
 
 #### Returns
 
-[`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\>
+[`Chain`](../wiki/@liquality.near.%3Cinternal%3E.Chain)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getChainProvider](../wiki/@liquality.near.%3Cinternal%3E.default#getchainprovider)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[getChainProvider](../wiki/@liquality.near.%3Cinternal%3E.Wallet#getchainprovider)
 
 #### Defined in
 
@@ -215,7 +215,7 @@ Retrieve the network connected to by the wallet
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getConnectedNetwork](../wiki/@liquality.near.%3Cinternal%3E.default#getconnectednetwork)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[getConnectedNetwork](../wiki/@liquality.near.%3Cinternal%3E.Wallet#getconnectednetwork)
 
 #### Defined in
 
@@ -233,7 +233,7 @@ ___
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getSigner](../wiki/@liquality.near.%3Cinternal%3E.default#getsigner)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[getSigner](../wiki/@liquality.near.%3Cinternal%3E.Wallet#getsigner)
 
 #### Defined in
 
@@ -253,7 +253,7 @@ Get unused address/account of the user.
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getUnusedAddress](../wiki/@liquality.near.%3Cinternal%3E.default#getunusedaddress)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[getUnusedAddress](../wiki/@liquality.near.%3Cinternal%3E.Wallet#getunusedaddress)
 
 #### Defined in
 
@@ -279,7 +279,7 @@ Get used addresses/accounts of the user.
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getUsedAddresses](../wiki/@liquality.near.%3Cinternal%3E.default#getusedaddresses)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[getUsedAddresses](../wiki/@liquality.near.%3Cinternal%3E.Wallet#getusedaddresses)
 
 #### Defined in
 
@@ -299,7 +299,7 @@ Retrieve the availability status of the wallet
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[isWalletAvailable](../wiki/@liquality.near.%3Cinternal%3E.default#iswalletavailable)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[isWalletAvailable](../wiki/@liquality.near.%3Cinternal%3E.Wallet#iswalletavailable)
 
 #### Defined in
 
@@ -325,7 +325,7 @@ Create, sign & broad a transaction with multiple outputs.
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[sendBatchTransaction](../wiki/@liquality.near.%3Cinternal%3E.default#sendbatchtransaction)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[sendBatchTransaction](../wiki/@liquality.near.%3Cinternal%3E.Wallet#sendbatchtransaction)
 
 #### Defined in
 
@@ -352,7 +352,7 @@ Create, sign & broadcast a sweep transaction.
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[sendSweepTransaction](../wiki/@liquality.near.%3Cinternal%3E.default#sendsweeptransaction)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[sendSweepTransaction](../wiki/@liquality.near.%3Cinternal%3E.Wallet#sendsweeptransaction)
 
 #### Defined in
 
@@ -378,7 +378,7 @@ Create, sign & broadcast a transaction.
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[sendTransaction](../wiki/@liquality.near.%3Cinternal%3E.default#sendtransaction)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[sendTransaction](../wiki/@liquality.near.%3Cinternal%3E.Wallet#sendtransaction)
 
 #### Defined in
 
@@ -394,7 +394,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `chainProvider` | [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\> |
+| `chainProvider` | [`Chain`](../wiki/@liquality.near.%3Cinternal%3E.Chain)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\> |
 
 #### Returns
 
@@ -402,7 +402,7 @@ ___
 
 #### Inherited from
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[setChainProvider](../wiki/@liquality.near.%3Cinternal%3E.default#setchainprovider)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[setChainProvider](../wiki/@liquality.near.%3Cinternal%3E.Wallet#setchainprovider)
 
 #### Defined in
 
@@ -428,7 +428,7 @@ Sign a message.
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[signMessage](../wiki/@liquality.near.%3Cinternal%3E.default#signmessage)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[signMessage](../wiki/@liquality.near.%3Cinternal%3E.Wallet#signmessage)
 
 #### Defined in
 
@@ -454,7 +454,7 @@ Update the fee of a transaction.
 
 #### Overrides
 
-[default](../wiki/@liquality.near.%3Cinternal%3E.default).[updateTransactionFee](../wiki/@liquality.near.%3Cinternal%3E.default#updatetransactionfee)
+[Wallet](../wiki/@liquality.near.%3Cinternal%3E.Wallet).[updateTransactionFee](../wiki/@liquality.near.%3Cinternal%3E.Wallet#updatetransactionfee)
 
 #### Defined in
 

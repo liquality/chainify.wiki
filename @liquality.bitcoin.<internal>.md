@@ -13,12 +13,12 @@
 ### Classes
 
 - [Address](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)
-- [default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
-- [default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
+- [Chain](../wiki/@liquality.bitcoin.%3Cinternal%3E.Chain)
+- [Fee](../wiki/@liquality.bitcoin.%3Cinternal%3E.Fee)
+- [HttpClient](../wiki/@liquality.bitcoin.%3Cinternal%3E.HttpClient)
+- [JsonRpcProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.JsonRpcProvider)
+- [Swap](../wiki/@liquality.bitcoin.%3Cinternal%3E.Swap)
+- [Wallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Wallet)
 
 ### Interfaces
 
