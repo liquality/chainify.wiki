@@ -51,7 +51,7 @@
 
 #### Defined in
 
-[client/lib/Nft.ts:7](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Nft.ts#L7)
+[client/lib/Nft.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L7)
 
 ## Properties
 
@@ -61,51 +61,51 @@
 
 #### Defined in
 
-[client/lib/Nft.ts:5](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Nft.ts#L5)
+[client/lib/Nft.ts:5](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L5)
 
 ## Methods
 
 ### approve
 
-▸ `Abstract` **approve**(`contract`, `operator`, `tokenID`): `Promise`<`Transaction`<`any`\>\>
+▸ `Abstract` **approve**(`contract`, `operator`, `tokenID`): `Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `contract` | `AddressType` |
-| `operator` | `AddressType` |
+| `contract` | [`AddressType`](../wiki/@liquality.client.%3Cinternal%3E#addresstype) |
+| `operator` | [`AddressType`](../wiki/@liquality.client.%3Cinternal%3E#addresstype) |
 | `tokenID` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Defined in
 
-[client/lib/Nft.ts:30](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Nft.ts#L30)
+[client/lib/Nft.ts:30](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L30)
 
 ___
 
 ### approveAll
 
-▸ `Abstract` **approveAll**(`contract`, `operator`, `state`): `Promise`<`Transaction`<`any`\>\>
+▸ `Abstract` **approveAll**(`contract`, `operator`, `state`): `Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `contract` | `AddressType` |
-| `operator` | `AddressType` |
+| `contract` | [`AddressType`](../wiki/@liquality.client.%3Cinternal%3E#addresstype) |
+| `operator` | [`AddressType`](../wiki/@liquality.client.%3Cinternal%3E#addresstype) |
 | `state` | `boolean` |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Defined in
 
-[client/lib/Nft.ts:32](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Nft.ts#L32)
+[client/lib/Nft.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L32)
 
 ___
 
@@ -117,8 +117,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `contractAddress` | `AddressType` |
-| `owners` | `AddressType`[] |
+| `contractAddress` | [`AddressType`](../wiki/@liquality.client.%3Cinternal%3E#addresstype) |
+| `owners` | [`AddressType`](../wiki/@liquality.client.%3Cinternal%3E#addresstype)[] |
 | `tokenIDs` | `number`[] |
 
 #### Returns
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[client/lib/Nft.ts:28](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Nft.ts#L28)
+[client/lib/Nft.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L28)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[client/lib/Nft.ts:36](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Nft.ts#L36)
+[client/lib/Nft.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L36)
 
 ___
 
@@ -155,7 +155,7 @@ ___
 
 #### Defined in
 
-[client/lib/Nft.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Nft.ts#L15)
+[client/lib/Nft.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L15)
 
 ___
 
@@ -167,8 +167,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `contract` | `AddressType` |
-| `operator` | `AddressType` |
+| `contract` | [`AddressType`](../wiki/@liquality.client.%3Cinternal%3E#addresstype) |
+| `operator` | [`AddressType`](../wiki/@liquality.client.%3Cinternal%3E#addresstype) |
 
 #### Returns
 
@@ -176,7 +176,7 @@ ___
 
 #### Defined in
 
-[client/lib/Nft.ts:34](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Nft.ts#L34)
+[client/lib/Nft.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L34)
 
 ___
 
@@ -196,29 +196,29 @@ ___
 
 #### Defined in
 
-[client/lib/Nft.ts:11](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Nft.ts#L11)
+[client/lib/Nft.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L11)
 
 ___
 
 ### transfer
 
-▸ `Abstract` **transfer**(`contract`, `receiver`, `tokenIDs`, `values?`, `data?`, `fee?`): `Promise`<`Transaction`<`any`\>\>
+▸ `Abstract` **transfer**(`contract`, `receiver`, `tokenIDs`, `values?`, `data?`, `fee?`): `Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `contract` | `AddressType` |
-| `receiver` | `AddressType` |
+| `contract` | [`AddressType`](../wiki/@liquality.client.%3Cinternal%3E#addresstype) |
+| `receiver` | [`AddressType`](../wiki/@liquality.client.%3Cinternal%3E#addresstype) |
 | `tokenIDs` | `number`[] |
 | `values?` | `number`[] |
 | `data?` | `string` |
-| `fee?` | `FeeType` |
+| `fee?` | [`FeeType`](../wiki/@liquality.client.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Defined in
 
-[client/lib/Nft.ts:19](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Nft.ts#L19)
+[client/lib/Nft.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Nft.ts#L19)

@@ -1,0 +1,41 @@
+# Enumeration: AddressSearchType
+
+[@liquality/bitcoin-ledger](../wiki/@liquality.bitcoin-ledger).[<internal>](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E).AddressSearchType
+
+## Table of contents
+
+### Enumeration members
+
+- [CHANGE](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.AddressSearchType#change)
+- [EXTERNAL](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.AddressSearchType#external)
+- [EXTERNAL\_OR\_CHANGE](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.AddressSearchType#external_or_change)
+
+## Enumeration members
+
+### CHANGE
+
+• **CHANGE** = `1`
+
+#### Defined in
+
+bitcoin/dist/lib/wallet/BitcoinBaseWallet.d.ts:11
+
+___
+
+### EXTERNAL
+
+• **EXTERNAL** = `0`
+
+#### Defined in
+
+bitcoin/dist/lib/wallet/BitcoinBaseWallet.d.ts:10
+
+___
+
+### EXTERNAL\_OR\_CHANGE
+
+• **EXTERNAL\_OR\_CHANGE** = `2`
+
+#### Defined in
+
+bitcoin/dist/lib/wallet/BitcoinBaseWallet.d.ts:12

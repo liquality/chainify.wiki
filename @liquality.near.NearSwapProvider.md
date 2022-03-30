@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `default`<`providers.JsonRpcProvider`, `InMemorySigner`\>
+- [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`providers.JsonRpcProvider`, `InMemorySigner`\>
 
   ↳ **`NearSwapProvider`**
 
@@ -47,15 +47,15 @@
 | Name | Type |
 | :------ | :------ |
 | `httpConfig` | `AxiosRequestConfig`<`any`\> |
-| `walletProvider` | `default`<`JsonRpcProvider`, `InMemorySigner`\> |
+| `walletProvider` | [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`JsonRpcProvider`, `InMemorySigner`\> |
 
 #### Overrides
 
-Swap&lt;providers.JsonRpcProvider, InMemorySigner\&gt;.constructor
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[constructor](../wiki/@liquality.near.%3Cinternal%3E.default#constructor)
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:14](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/swap/NearSwapProvider.ts#L14)
+[near/lib/swap/NearSwapProvider.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L14)
 
 ## Properties
 
@@ -65,7 +65,7 @@ Swap&lt;providers.JsonRpcProvider, InMemorySigner\&gt;.constructor
 
 #### Inherited from
 
-Swap.walletProvider
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[walletProvider](../wiki/@liquality.near.%3Cinternal%3E.default#walletprovider)
 
 #### Defined in
 
@@ -83,37 +83,39 @@ client/dist/lib/Swap.d.ts:4
 
 #### Overrides
 
-Swap.canUpdateFee
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[canUpdateFee](../wiki/@liquality.near.%3Cinternal%3E.default#canupdatefee)
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:147](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/swap/NearSwapProvider.ts#L147)
+[near/lib/swap/NearSwapProvider.ts:147](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L147)
 
 ___
 
 ### claimSwap
 
-▸ **claimSwap**(`swapParams`, `initTxHash`, `secret`): `Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+▸ **claimSwap**(`swapParams`, `initTxHash`, `secret`): `Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+
+Claim the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.near.%3Cinternal%3E.SwapParams) |
 | `initTxHash` | `string` |
 | `secret` | `string` |
 
 #### Returns
 
-`Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
 
 #### Overrides
 
-Swap.claimSwap
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[claimSwap](../wiki/@liquality.near.%3Cinternal%3E.default#claimswap)
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:34](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/swap/NearSwapProvider.ts#L34)
+[near/lib/swap/NearSwapProvider.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L34)
 
 ___
 
@@ -125,8 +127,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `transaction` | `Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\> |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.near.%3Cinternal%3E.SwapParams) |
+| `transaction` | [`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\> |
 
 #### Returns
 
@@ -134,92 +136,100 @@ ___
 
 #### Overrides
 
-Swap.doesTransactionMatchInitiation
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[doesTransactionMatchInitiation](../wiki/@liquality.near.%3Cinternal%3E.default#doestransactionmatchinitiation)
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:94](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/swap/NearSwapProvider.ts#L94)
+[near/lib/swap/NearSwapProvider.ts:94](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L94)
 
 ___
 
 ### findClaimSwapTransaction
 
-▸ **findClaimSwapTransaction**(`swapParams`, `initTxHash`): `Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+▸ **findClaimSwapTransaction**(`swapParams`, `initTxHash`): `Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+
+Find swap claim transaction from parameters
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.near.%3Cinternal%3E.SwapParams) |
 | `initTxHash` | `string` |
 
 #### Returns
 
-`Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
 
 #### Overrides
 
-Swap.findClaimSwapTransaction
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[findClaimSwapTransaction](../wiki/@liquality.near.%3Cinternal%3E.default#findclaimswaptransaction)
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:48](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/swap/NearSwapProvider.ts#L48)
+[near/lib/swap/NearSwapProvider.ts:48](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L48)
 
 ___
 
 ### findInitiateSwapTransaction
 
-▸ **findInitiateSwapTransaction**(`swapParams`, `_blockNumber?`): `Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+▸ **findInitiateSwapTransaction**(`swapParams`, `_blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+
+Find swap transaction from parameters
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.near.%3Cinternal%3E.SwapParams) |
 | `_blockNumber?` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
 
 #### Overrides
 
-Swap.findInitiateSwapTransaction
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[findInitiateSwapTransaction](../wiki/@liquality.near.%3Cinternal%3E.default#findinitiateswaptransaction)
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/swap/NearSwapProvider.ts#L28)
+[near/lib/swap/NearSwapProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L28)
 
 ___
 
 ### findRefundSwapTransaction
 
-▸ **findRefundSwapTransaction**(`swapParams`, `initTxHash`): `Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+▸ **findRefundSwapTransaction**(`swapParams`, `initTxHash`): `Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+
+Refund the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.near.%3Cinternal%3E.SwapParams) |
 | `initTxHash` | `string` |
 
 #### Returns
 
-`Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
 
 #### Overrides
 
-Swap.findRefundSwapTransaction
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[findRefundSwapTransaction](../wiki/@liquality.near.%3Cinternal%3E.default#findrefundswaptransaction)
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:76](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/swap/NearSwapProvider.ts#L76)
+[near/lib/swap/NearSwapProvider.ts:76](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L76)
 
 ___
 
 ### generateSecret
 
 ▸ **generateSecret**(`message`): `Promise`<`string`\>
+
+Generate a secret.
 
 #### Parameters
 
@@ -233,7 +243,7 @@ ___
 
 #### Inherited from
 
-Swap.generateSecret
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[generateSecret](../wiki/@liquality.near.%3Cinternal%3E.default#generatesecret)
 
 #### Defined in
 
@@ -244,6 +254,8 @@ ___
 ### getSwapSecret
 
 ▸ **getSwapSecret**(`claimTxHash`): `Promise`<`string`\>
+
+Get secret from claim transaction hash.
 
 #### Parameters
 
@@ -257,11 +269,11 @@ ___
 
 #### Overrides
 
-Swap.getSwapSecret
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getSwapSecret](../wiki/@liquality.near.%3Cinternal%3E.default#getswapsecret)
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:86](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/swap/NearSwapProvider.ts#L86)
+[near/lib/swap/NearSwapProvider.ts:86](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L86)
 
 ___
 
@@ -275,7 +287,7 @@ ___
 
 #### Inherited from
 
-Swap.getWallet
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getWallet](../wiki/@liquality.near.%3Cinternal%3E.default#getwallet)
 
 #### Defined in
 
@@ -285,50 +297,54 @@ ___
 
 ### initiateSwap
 
-▸ **initiateSwap**(`swapParams`): `Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+▸ **initiateSwap**(`swapParams`): `Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+
+Initiate a swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.near.%3Cinternal%3E.SwapParams) |
 
 #### Returns
 
-`Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
 
 #### Overrides
 
-Swap.initiateSwap
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[initiateSwap](../wiki/@liquality.near.%3Cinternal%3E.default#initiateswap)
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/swap/NearSwapProvider.ts#L19)
+[near/lib/swap/NearSwapProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L19)
 
 ___
 
 ### refundSwap
 
-▸ **refundSwap**(`swapParams`, `initTxHash`): `Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+▸ **refundSwap**(`swapParams`, `initTxHash`): `Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+
+Refund the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.near.%3Cinternal%3E.SwapParams) |
 | `initTxHash` | `string` |
 
 #### Returns
 
-`Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
 
 #### Overrides
 
-Swap.refundSwap
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[refundSwap](../wiki/@liquality.near.%3Cinternal%3E.default#refundswap)
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:65](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/swap/NearSwapProvider.ts#L65)
+[near/lib/swap/NearSwapProvider.ts:65](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L65)
 
 ___
 
@@ -348,7 +364,7 @@ ___
 
 #### Inherited from
 
-Swap.setWallet
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[setWallet](../wiki/@liquality.near.%3Cinternal%3E.default#setwallet)
 
 #### Defined in
 
@@ -358,26 +374,26 @@ ___
 
 ### updateTransactionFee
 
-▸ **updateTransactionFee**(`_tx`, `_newFee`): `Promise`<`Transaction`<`any`\>\>
+▸ **updateTransactionFee**(`_tx`, `_newFee`): `Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `_tx` | `string` \| `Transaction`<`any`\> |
-| `_newFee` | `FeeType` |
+| `_tx` | `string` \| [`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<`any`\> |
+| `_newFee` | [`FeeType`](../wiki/@liquality.near.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Overrides
 
-Swap.updateTransactionFee
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[updateTransactionFee](../wiki/@liquality.near.%3Cinternal%3E.default#updatetransactionfee)
 
 #### Defined in
 
-[near/lib/swap/NearSwapProvider.ts:151](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/swap/NearSwapProvider.ts#L151)
+[near/lib/swap/NearSwapProvider.ts:151](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/swap/NearSwapProvider.ts#L151)
 
 ___
 
@@ -389,7 +405,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.near.%3Cinternal%3E.SwapParams) |
 
 #### Returns
 
@@ -397,7 +413,7 @@ ___
 
 #### Inherited from
 
-Swap.validateSwapParams
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[validateSwapParams](../wiki/@liquality.near.%3Cinternal%3E.default#validateswapparams)
 
 #### Defined in
 
@@ -409,12 +425,14 @@ ___
 
 ▸ **verifyInitiateSwapTransaction**(`swapParams`, `initTx`): `Promise`<`boolean`\>
 
+Verifies that the given initiation transaction matches the given swap params
+
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `initTx` | `string` \| `Transaction`<`any`\> |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.near.%3Cinternal%3E.SwapParams) |
+| `initTx` | `string` \| [`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<`any`\> |
 
 #### Returns
 
@@ -422,7 +440,7 @@ ___
 
 #### Inherited from
 
-Swap.verifyInitiateSwapTransaction
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[verifyInitiateSwapTransaction](../wiki/@liquality.near.%3Cinternal%3E.default#verifyinitiateswaptransaction)
 
 #### Defined in
 

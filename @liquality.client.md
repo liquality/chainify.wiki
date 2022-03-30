@@ -4,6 +4,7 @@
 
 ### Namespaces
 
+- [&lt;internal\&gt;](../wiki/@liquality.client.%3Cinternal%3E)
 - [ClientTypes](../wiki/@liquality.client.ClientTypes)
 
 ### Classes

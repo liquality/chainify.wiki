@@ -4,6 +4,7 @@
 
 ### Namespaces
 
+- [&lt;internal\&gt;](../wiki/@liquality.terra.%3Cinternal%3E)
 - [TerraConstants](../wiki/@liquality.terra.TerraConstants)
 - [TerraTypes](../wiki/@liquality.terra.TerraTypes)
 
@@ -33,4 +34,4 @@
 
 #### Defined in
 
-[terra/lib/networks.ts:25](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/networks.ts#L25)
+[terra/lib/networks.ts:25](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/networks.ts#L25)

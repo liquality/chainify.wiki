@@ -55,7 +55,7 @@
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/swap/TerraSwapProvider.ts#L19)
+[terra/lib/swap/TerraSwapProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapProvider.ts#L19)
 
 ## Properties
 
@@ -87,26 +87,28 @@ client/dist/lib/Swap.d.ts:4
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:87](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L87)
+[terra/lib/swap/TerraSwapBaseProvider.ts:87](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L87)
 
 ___
 
 ### claimSwap
 
-▸ **claimSwap**(`swapParams`, `initiationTxHash`, `secret`, `fee?`): `Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+▸ **claimSwap**(`swapParams`, `initiationTxHash`, `secret`, `fee?`): `Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+
+Claim the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.terra.%3Cinternal%3E.SwapParams) |
 | `initiationTxHash` | `string` |
 | `secret` | `string` |
-| `fee?` | `FeeType` |
+| `fee?` | [`FeeType`](../wiki/@liquality.terra.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Inherited from
 
@@ -114,7 +116,7 @@ ___
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:42](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L42)
+[terra/lib/swap/TerraSwapBaseProvider.ts:42](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L42)
 
 ___
 
@@ -126,8 +128,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `initTx` | `Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\> |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.terra.%3Cinternal%3E.SwapParams) |
+| `initTx` | [`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\> |
 
 #### Returns
 
@@ -139,24 +141,26 @@ ___
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:73](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L73)
+[terra/lib/swap/TerraSwapBaseProvider.ts:73](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L73)
 
 ___
 
 ### findClaimSwapTransaction
 
-▸ **findClaimSwapTransaction**(`swapParams`, `initTxHash`): `Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+▸ **findClaimSwapTransaction**(`swapParams`, `initTxHash`): `Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+
+Find swap claim transaction from parameters
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.terra.%3Cinternal%3E.SwapParams) |
 | `initTxHash` | `string` |
 
 #### Returns
 
-`Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Overrides
 
@@ -164,23 +168,25 @@ ___
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapProvider.ts:33](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/swap/TerraSwapProvider.ts#L33)
+[terra/lib/swap/TerraSwapProvider.ts:33](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapProvider.ts#L33)
 
 ___
 
 ### findInitiateSwapTransaction
 
-▸ **findInitiateSwapTransaction**(`swapParams`): `Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+▸ **findInitiateSwapTransaction**(`swapParams`): `Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+
+Find swap transaction from parameters
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.terra.%3Cinternal%3E.SwapParams) |
 
 #### Returns
 
-`Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Overrides
 
@@ -188,24 +194,26 @@ ___
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapProvider.ts:24](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/swap/TerraSwapProvider.ts#L24)
+[terra/lib/swap/TerraSwapProvider.ts:24](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapProvider.ts#L24)
 
 ___
 
 ### findRefundSwapTransaction
 
-▸ **findRefundSwapTransaction**(`swapParams`, `initTxHash`): `Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+▸ **findRefundSwapTransaction**(`swapParams`, `initTxHash`): `Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+
+Refund the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.terra.%3Cinternal%3E.SwapParams) |
 | `initTxHash` | `string` |
 
 #### Returns
 
-`Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Overrides
 
@@ -213,13 +221,15 @@ ___
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapProvider.ts:45](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/swap/TerraSwapProvider.ts#L45)
+[terra/lib/swap/TerraSwapProvider.ts:45](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapProvider.ts#L45)
 
 ___
 
 ### generateSecret
 
 ▸ **generateSecret**(`message`): `Promise`<`string`\>
+
+Generate a secret.
 
 #### Parameters
 
@@ -245,6 +255,8 @@ ___
 
 ▸ **getSwapSecret**(`claimTxHash`, `_initTxHash?`): `Promise`<`string`\>
 
+Get secret from claim transaction hash.
+
 #### Parameters
 
 | Name | Type |
@@ -262,7 +274,7 @@ ___
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:68](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L68)
+[terra/lib/swap/TerraSwapBaseProvider.ts:68](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L68)
 
 ___
 
@@ -286,18 +298,20 @@ ___
 
 ### initiateSwap
 
-▸ **initiateSwap**(`swapParams`, `fee?`): `Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+▸ **initiateSwap**(`swapParams`, `fee?`): `Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+
+Initiate a swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `fee?` | `FeeType` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.terra.%3Cinternal%3E.SwapParams) |
+| `fee?` | [`FeeType`](../wiki/@liquality.terra.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Inherited from
 
@@ -305,25 +319,27 @@ ___
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L11)
+[terra/lib/swap/TerraSwapBaseProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L11)
 
 ___
 
 ### refundSwap
 
-▸ **refundSwap**(`swapParams`, `initTx`, `fee?`): `Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+▸ **refundSwap**(`swapParams`, `initTx`, `fee?`): `Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+
+Refund the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.terra.%3Cinternal%3E.SwapParams) |
 | `initTx` | `string` |
-| `fee?` | `FeeType` |
+| `fee?` | [`FeeType`](../wiki/@liquality.terra.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Inherited from
 
@@ -331,7 +347,7 @@ ___
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:59](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L59)
+[terra/lib/swap/TerraSwapBaseProvider.ts:59](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L59)
 
 ___
 
@@ -361,18 +377,18 @@ ___
 
 ### updateTransactionFee
 
-▸ **updateTransactionFee**(`_tx`, `_newFee`): `Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+▸ **updateTransactionFee**(`_tx`, `_newFee`): `Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `_tx` | `string` \| `Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\> |
-| `_newFee` | `FeeType` |
+| `_tx` | `string` \| [`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\> |
+| `_newFee` | [`FeeType`](../wiki/@liquality.terra.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Inherited from
 
@@ -380,7 +396,7 @@ ___
 
 #### Defined in
 
-[terra/lib/swap/TerraSwapBaseProvider.ts:91](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L91)
+[terra/lib/swap/TerraSwapBaseProvider.ts:91](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/swap/TerraSwapBaseProvider.ts#L91)
 
 ___
 
@@ -392,7 +408,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.terra.%3Cinternal%3E.SwapParams) |
 
 #### Returns
 
@@ -412,12 +428,14 @@ ___
 
 ▸ **verifyInitiateSwapTransaction**(`swapParams`, `initTx`): `Promise`<`boolean`\>
 
+Verifies that the given initiation transaction matches the given swap params
+
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `initTx` | `string` \| `Transaction`<`any`\> |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.terra.%3Cinternal%3E.SwapParams) |
+| `initTx` | `string` \| [`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<`any`\> |
 
 #### Returns
 

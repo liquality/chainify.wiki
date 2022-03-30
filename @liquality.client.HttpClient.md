@@ -27,7 +27,7 @@
 
 #### Defined in
 
-[client/lib/Http.ts:6](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Http.ts#L6)
+[client/lib/Http.ts:6](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Http.ts#L6)
 
 ## Methods
 
@@ -55,7 +55,7 @@
 
 #### Defined in
 
-[client/lib/Http.ts:10](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Http.ts#L10)
+[client/lib/Http.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Http.ts#L10)
 
 ___
 
@@ -83,4 +83,4 @@ ___
 
 #### Defined in
 
-[client/lib/Http.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Http.ts#L15)
+[client/lib/Http.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Http.ts#L15)

@@ -12,7 +12,7 @@
 
 ## Implements
 
-- `SwapProvider`
+- [`SwapProvider`](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider)
 
 ## Table of contents
 
@@ -64,7 +64,7 @@
 
 #### Defined in
 
-[client/lib/Swap.ts:9](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L9)
+[client/lib/Swap.ts:9](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L9)
 
 ## Properties
 
@@ -74,7 +74,7 @@
 
 #### Defined in
 
-[client/lib/Swap.ts:7](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L7)
+[client/lib/Swap.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L7)
 
 ## Methods
 
@@ -88,34 +88,36 @@
 
 #### Defined in
 
-[client/lib/Swap.ts:70](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L70)
+[client/lib/Swap.ts:70](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L70)
 
 ___
 
 ### claimSwap
 
-▸ `Abstract` **claimSwap**(`swapParams`, `initTx`, `secret`, `fee?`): `Promise`<`Transaction`<`any`\>\>
+▸ `Abstract` **claimSwap**(`swapParams`, `initTx`, `secret`, `fee?`): `Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
+
+Claim the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.client.%3Cinternal%3E.SwapParams) |
 | `initTx` | `string` |
 | `secret` | `string` |
-| `fee?` | `FeeType` |
+| `fee?` | [`FeeType`](../wiki/@liquality.client.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Implementation of
 
-SwapProvider.claimSwap
+[SwapProvider](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider).[claimSwap](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider#claimswap)
 
 #### Defined in
 
-[client/lib/Swap.ts:62](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L62)
+[client/lib/Swap.ts:62](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L62)
 
 ___
 
@@ -127,8 +129,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `transaction` | `Transaction`<`any`\> |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.client.%3Cinternal%3E.SwapParams) |
+| `transaction` | [`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\> |
 
 #### Returns
 
@@ -136,90 +138,98 @@ ___
 
 #### Defined in
 
-[client/lib/Swap.ts:73](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L73)
+[client/lib/Swap.ts:73](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L73)
 
 ___
 
 ### findClaimSwapTransaction
 
-▸ `Abstract` **findClaimSwapTransaction**(`swapParams`, `initTxHash`, `blockNumber?`): `Promise`<`Transaction`<`any`\>\>
+▸ `Abstract` **findClaimSwapTransaction**(`swapParams`, `initTxHash`, `blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
+
+Find swap claim transaction from parameters
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.client.%3Cinternal%3E.SwapParams) |
 | `initTxHash` | `string` |
 | `blockNumber?` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Implementation of
 
-SwapProvider.findClaimSwapTransaction
+[SwapProvider](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider).[findClaimSwapTransaction](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider#findclaimswaptransaction)
 
 #### Defined in
 
-[client/lib/Swap.ts:63](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L63)
+[client/lib/Swap.ts:63](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L63)
 
 ___
 
 ### findInitiateSwapTransaction
 
-▸ `Abstract` **findInitiateSwapTransaction**(`swapParams`, `_blockNumber?`): `Promise`<`Transaction`<`any`\>\>
+▸ `Abstract` **findInitiateSwapTransaction**(`swapParams`, `_blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
+
+Find swap transaction from parameters
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.client.%3Cinternal%3E.SwapParams) |
 | `_blockNumber?` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Implementation of
 
-SwapProvider.findInitiateSwapTransaction
+[SwapProvider](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider).[findInitiateSwapTransaction](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider#findinitiateswaptransaction)
 
 #### Defined in
 
-[client/lib/Swap.ts:60](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L60)
+[client/lib/Swap.ts:60](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L60)
 
 ___
 
 ### findRefundSwapTransaction
 
-▸ `Abstract` **findRefundSwapTransaction**(`swapParams`, `initiationTxHash`, `blockNumber?`): `Promise`<`Transaction`<`any`\>\>
+▸ `Abstract` **findRefundSwapTransaction**(`swapParams`, `initiationTxHash`, `blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
+
+Refund the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.client.%3Cinternal%3E.SwapParams) |
 | `initiationTxHash` | `string` |
 | `blockNumber?` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Implementation of
 
-SwapProvider.findRefundSwapTransaction
+[SwapProvider](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider).[findRefundSwapTransaction](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider#findrefundswaptransaction)
 
 #### Defined in
 
-[client/lib/Swap.ts:66](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L66)
+[client/lib/Swap.ts:66](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L66)
 
 ___
 
 ### generateSecret
 
 ▸ **generateSecret**(`message`): `Promise`<`string`\>
+
+Generate a secret.
 
 #### Parameters
 
@@ -233,17 +243,19 @@ ___
 
 #### Implementation of
 
-SwapProvider.generateSecret
+[SwapProvider](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider).[generateSecret](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider#generatesecret)
 
 #### Defined in
 
-[client/lib/Swap.ts:52](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L52)
+[client/lib/Swap.ts:52](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L52)
 
 ___
 
 ### getSwapSecret
 
 ▸ `Abstract` **getSwapSecret**(`claimTxHash`, `initTxHash?`): `Promise`<`string`\>
+
+Get secret from claim transaction hash.
 
 #### Parameters
 
@@ -258,11 +270,11 @@ ___
 
 #### Implementation of
 
-SwapProvider.getSwapSecret
+[SwapProvider](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider).[getSwapSecret](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider#getswapsecret)
 
 #### Defined in
 
-[client/lib/Swap.ts:68](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L68)
+[client/lib/Swap.ts:68](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L68)
 
 ___
 
@@ -276,58 +288,62 @@ ___
 
 #### Defined in
 
-[client/lib/Swap.ts:17](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L17)
+[client/lib/Swap.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L17)
 
 ___
 
 ### initiateSwap
 
-▸ `Abstract` **initiateSwap**(`swapParams`, `fee?`): `Promise`<`Transaction`<`any`\>\>
+▸ `Abstract` **initiateSwap**(`swapParams`, `fee?`): `Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
+
+Initiate a swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `fee?` | `FeeType` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.client.%3Cinternal%3E.SwapParams) |
+| `fee?` | [`FeeType`](../wiki/@liquality.client.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Implementation of
 
-SwapProvider.initiateSwap
+[SwapProvider](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider).[initiateSwap](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider#initiateswap)
 
 #### Defined in
 
-[client/lib/Swap.ts:59](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L59)
+[client/lib/Swap.ts:59](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L59)
 
 ___
 
 ### refundSwap
 
-▸ `Abstract` **refundSwap**(`swapParams`, `initTx`, `fee?`): `Promise`<`Transaction`<`any`\>\>
+▸ `Abstract` **refundSwap**(`swapParams`, `initTx`, `fee?`): `Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
+
+Refund the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.client.%3Cinternal%3E.SwapParams) |
 | `initTx` | `string` |
-| `fee?` | `FeeType` |
+| `fee?` | [`FeeType`](../wiki/@liquality.client.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Implementation of
 
-SwapProvider.refundSwap
+[SwapProvider](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider).[refundSwap](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider#refundswap)
 
 #### Defined in
 
-[client/lib/Swap.ts:65](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L65)
+[client/lib/Swap.ts:65](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L65)
 
 ___
 
@@ -347,28 +363,28 @@ ___
 
 #### Defined in
 
-[client/lib/Swap.ts:13](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L13)
+[client/lib/Swap.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L13)
 
 ___
 
 ### updateTransactionFee
 
-▸ `Abstract` **updateTransactionFee**(`tx`, `newFee`): `Promise`<`Transaction`<`any`\>\>
+▸ `Abstract` **updateTransactionFee**(`tx`, `newFee`): `Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `tx` | `string` \| `Transaction`<`any`\> |
-| `newFee` | `FeeType` |
+| `tx` | `string` \| [`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\> |
+| `newFee` | [`FeeType`](../wiki/@liquality.client.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Defined in
 
-[client/lib/Swap.ts:71](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L71)
+[client/lib/Swap.ts:71](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L71)
 
 ___
 
@@ -380,7 +396,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.client.%3Cinternal%3E.SwapParams) |
 
 #### Returns
 
@@ -388,7 +404,7 @@ ___
 
 #### Defined in
 
-[client/lib/Swap.ts:46](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L46)
+[client/lib/Swap.ts:46](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L46)
 
 ___
 
@@ -396,12 +412,14 @@ ___
 
 ▸ **verifyInitiateSwapTransaction**(`swapParams`, `initTx`): `Promise`<`boolean`\>
 
+Verifies that the given initiation transaction matches the given swap params
+
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `initTx` | `string` \| `Transaction`<`any`\> |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.client.%3Cinternal%3E.SwapParams) |
+| `initTx` | `string` \| [`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\> |
 
 #### Returns
 
@@ -409,8 +427,8 @@ ___
 
 #### Implementation of
 
-SwapProvider.verifyInitiateSwapTransaction
+[SwapProvider](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider).[verifyInitiateSwapTransaction](../wiki/@liquality.client.%3Cinternal%3E.SwapProvider#verifyinitiateswaptransaction)
 
 #### Defined in
 
-[client/lib/Swap.ts:21](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Swap.ts#L21)
+[client/lib/Swap.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Swap.ts#L21)

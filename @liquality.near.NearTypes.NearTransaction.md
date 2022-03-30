@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[near/lib/types.ts:63](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/types.ts#L63)
+[near/lib/types.ts:63](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L63)
 
 ___
 
@@ -42,7 +42,7 @@ Transaction.hash
 
 #### Defined in
 
-[near/lib/types.ts:65](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/types.ts#L65)
+[near/lib/types.ts:65](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L65)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:61](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/types.ts#L61)
+[near/lib/types.ts:61](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L61)
 
 ___
 
@@ -66,7 +66,7 @@ Transaction.public\_key
 
 #### Defined in
 
-[near/lib/types.ts:60](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/types.ts#L60)
+[near/lib/types.ts:60](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L60)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:62](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/types.ts#L62)
+[near/lib/types.ts:62](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L62)
 
 ___
 
@@ -90,7 +90,7 @@ Transaction.signature
 
 #### Defined in
 
-[near/lib/types.ts:64](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/types.ts#L64)
+[near/lib/types.ts:64](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L64)
 
 ___
 
@@ -100,4 +100,4 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:59](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/types.ts#L59)
+[near/lib/types.ts:59](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L59)

@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `CreateOptions`<`HwAppEthereum`\>
+- [`CreateOptions`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.CreateOptions)<`HwAppEthereum`\>
 
   ↳ **`EvmLedgerCreateOptions`**
 
@@ -23,11 +23,11 @@
 
 ### App
 
-• **App**: `Newable`<`default`\>
+• **App**: [`Newable`](../wiki/@liquality.evm-ledger.%3Cinternal%3E#newable)<`default`\>
 
 #### Inherited from
 
-LedgerProviderTypes.CreateOptions.App
+[CreateOptions](../wiki/@liquality.evm-ledger.%3Cinternal%3E.CreateOptions).[App](../wiki/@liquality.evm-ledger.%3Cinternal%3E.CreateOptions#app)
 
 #### Defined in
 
@@ -41,7 +41,7 @@ ___
 
 #### Inherited from
 
-LedgerProviderTypes.CreateOptions.Transport
+[CreateOptions](../wiki/@liquality.evm-ledger.%3Cinternal%3E.CreateOptions).[Transport](../wiki/@liquality.evm-ledger.%3Cinternal%3E.CreateOptions#transport)
 
 #### Defined in
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[evm-ledger/lib/types.ts:7](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/types.ts#L7)
+[evm-ledger/lib/types.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/types.ts#L7)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[evm-ledger/lib/types.ts:8](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/types.ts#L8)
+[evm-ledger/lib/types.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/types.ts#L8)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Inherited from
 
-LedgerProviderTypes.CreateOptions.ledgerScrambleKey
+[CreateOptions](../wiki/@liquality.evm-ledger.%3Cinternal%3E.CreateOptions).[ledgerScrambleKey](../wiki/@liquality.evm-ledger.%3Cinternal%3E.CreateOptions#ledgerscramblekey)
 
 #### Defined in
 
@@ -85,11 +85,11 @@ ___
 
 ### network
 
-• **network**: `Network`
+• **network**: [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)
 
 #### Inherited from
 
-LedgerProviderTypes.CreateOptions.network
+[CreateOptions](../wiki/@liquality.evm-ledger.%3Cinternal%3E.CreateOptions).[network](../wiki/@liquality.evm-ledger.%3Cinternal%3E.CreateOptions#network)
 
 #### Defined in
 

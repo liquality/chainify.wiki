@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `CreateOptions`<`HwAppBitcoin`\>
+- [`CreateOptions`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.CreateOptions)<`HwAppBitcoin`\>
 
   ↳ **`BitcoinLedgerProviderOptions`**
 
@@ -23,11 +23,11 @@
 
 ### App
 
-• **App**: `Newable`<`default`\>
+• **App**: [`Newable`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#newable)<`default`\>
 
 #### Inherited from
 
-LedgerProviderTypes.CreateOptions.App
+[CreateOptions](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.CreateOptions).[App](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.CreateOptions#app)
 
 #### Defined in
 
@@ -41,7 +41,7 @@ ___
 
 #### Inherited from
 
-LedgerProviderTypes.CreateOptions.Transport
+[CreateOptions](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.CreateOptions).[Transport](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.CreateOptions#transport)
 
 #### Defined in
 
@@ -51,11 +51,11 @@ ___
 
 ### addressType
 
-• **addressType**: `AddressType`
+• **addressType**: [`AddressType`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.AddressType)
 
 #### Defined in
 
-[bitcoin-ledger/lib/types.ts:7](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/types.ts#L7)
+[bitcoin-ledger/lib/types.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/types.ts#L7)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[bitcoin-ledger/lib/types.ts:6](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/types.ts#L6)
+[bitcoin-ledger/lib/types.ts:6](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/types.ts#L6)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Inherited from
 
-LedgerProviderTypes.CreateOptions.ledgerScrambleKey
+[CreateOptions](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.CreateOptions).[ledgerScrambleKey](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.CreateOptions#ledgerscramblekey)
 
 #### Defined in
 
@@ -85,11 +85,11 @@ ___
 
 ### network
 
-• **network**: `Network`
+• **network**: [`Network`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Network)
 
 #### Inherited from
 
-LedgerProviderTypes.CreateOptions.network
+[CreateOptions](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.CreateOptions).[network](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.CreateOptions#network)
 
 #### Defined in
 

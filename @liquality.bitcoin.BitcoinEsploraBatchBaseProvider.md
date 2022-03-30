@@ -39,7 +39,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `options` | `EsploraBatchApiProviderOptions` |
+| `options` | [`EsploraBatchApiProviderOptions`](../wiki/@liquality.bitcoin.%3Cinternal%3E.EsploraBatchApiProviderOptions) |
 
 #### Overrides
 
@@ -47,7 +47,7 @@
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraBatchBaseProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBatchBaseProvider.ts#L15)
+[bitcoin/lib/chain/esplora/BitcoinEsploraBatchBaseProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBatchBaseProvider.ts#L15)
 
 ## Properties
 
@@ -61,13 +61,13 @@
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L11)
+[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L11)
 
 ___
 
 ### httpClient
 
-• **httpClient**: `default`
+• **httpClient**: [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
 
 #### Inherited from
 
@@ -75,13 +75,13 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L10)
+[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L10)
 
 ## Methods
 
 ### formatTransaction
 
-▸ **formatTransaction**(`tx`, `currentHeight`): `Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+▸ **formatTransaction**(`tx`, `currentHeight`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
 
 #### Parameters
 
@@ -92,7 +92,7 @@ ___
 
 #### Returns
 
-`Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
 
 #### Inherited from
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:23](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L23)
+[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:23](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L23)
 
 ___
 
@@ -112,7 +112,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `_addresses` | `AddressType`[] |
+| `_addresses` | [`AddressType`](../wiki/@liquality.bitcoin.%3Cinternal%3E#addresstype)[] |
 
 #### Returns
 
@@ -124,7 +124,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraBatchBaseProvider.ts:39](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBatchBaseProvider.ts#L39)
+[bitcoin/lib/chain/esplora/BitcoinEsploraBatchBaseProvider.ts:39](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBatchBaseProvider.ts#L39)
 
 ___
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:39](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L39)
+[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:39](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L39)
 
 ___
 
@@ -166,7 +166,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:72](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L72)
+[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:72](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L72)
 
 ___
 
@@ -190,7 +190,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:31](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L31)
+[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:31](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L31)
 
 ___
 
@@ -214,7 +214,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:35](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L35)
+[bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts:35](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBaseProvider.ts#L35)
 
 ___
 
@@ -226,7 +226,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `_addresses` | `AddressType`[] |
+| `_addresses` | [`AddressType`](../wiki/@liquality.bitcoin.%3Cinternal%3E#addresstype)[] |
 
 #### Returns
 
@@ -238,4 +238,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/BitcoinEsploraBatchBaseProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBatchBaseProvider.ts#L20)
+[bitcoin/lib/chain/esplora/BitcoinEsploraBatchBaseProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/BitcoinEsploraBatchBaseProvider.ts#L20)

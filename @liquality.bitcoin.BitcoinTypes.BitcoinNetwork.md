@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `Network`
+- [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)
 
 - `Network`
 
@@ -31,7 +31,7 @@
 
 #### Inherited from
 
-Network.chainId
+[Network](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network).[chainId](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network#chainid)
 
 #### Defined in
 
@@ -45,7 +45,7 @@ ___
 
 #### Inherited from
 
-Network.coinType
+[Network](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network).[coinType](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network#cointype)
 
 #### Defined in
 
@@ -59,7 +59,7 @@ ___
 
 #### Inherited from
 
-Network.explorerUrl
+[Network](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network).[explorerUrl](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network#explorerurl)
 
 #### Defined in
 
@@ -73,7 +73,7 @@ ___
 
 #### Inherited from
 
-Network.isTestnet
+[Network](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network).[isTestnet](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network#istestnet)
 
 #### Defined in
 
@@ -87,7 +87,7 @@ ___
 
 #### Inherited from
 
-Network.name
+[Network](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network).[name](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network#name)
 
 #### Defined in
 
@@ -101,7 +101,7 @@ ___
 
 #### Inherited from
 
-Network.networkId
+[Network](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network).[networkId](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network#networkid)
 
 #### Defined in
 
@@ -115,7 +115,7 @@ ___
 
 #### Inherited from
 
-Network.rpcUrl
+[Network](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network).[rpcUrl](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network#rpcurl)
 
 #### Defined in
 
@@ -129,7 +129,7 @@ ___
 
 #### Inherited from
 
-Network.scraperUrl
+[Network](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network).[scraperUrl](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network#scraperurl)
 
 #### Defined in
 

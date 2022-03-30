@@ -43,7 +43,7 @@
 
 #### Defined in
 
-[types/lib/Address.ts:18](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Address.ts#L18)
+[types/lib/Address.ts:18](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Address.ts#L18)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Asset.ts#L15)
+[types/lib/Asset.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L15)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[types/lib/index.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/index.ts#L15)
+[types/lib/index.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/index.ts#L15)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[types/lib/Fees.ts:10](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Fees.ts#L10)
+[types/lib/Fees.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Fees.ts#L10)
 
 ___
 
@@ -94,4 +94,4 @@ ___
 
 #### Defined in
 
-[types/lib/Transaction.ts:47](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Transaction.ts#L47)
+[types/lib/Transaction.ts:47](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Transaction.ts#L47)

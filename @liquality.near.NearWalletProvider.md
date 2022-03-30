@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `default`<`providers.JsonRpcProvider`, `InMemorySigner`\>
+- [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`providers.JsonRpcProvider`, `InMemorySigner`\>
 
   ↳ **`NearWalletProvider`**
 
@@ -48,26 +48,26 @@
 
 | Name | Type |
 | :------ | :------ |
-| `walletOptions` | `WalletOptions` |
-| `chainProvider` | `default`<`JsonRpcProvider`\> |
+| `walletOptions` | [`WalletOptions`](../wiki/@liquality.near.%3Cinternal%3E.WalletOptions) |
+| `chainProvider` | [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\> |
 
 #### Overrides
 
-Wallet&lt;providers.JsonRpcProvider, InMemorySigner\&gt;.constructor
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[constructor](../wiki/@liquality.near.%3Cinternal%3E.default#constructor)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L28)
+[near/lib/wallet/NearWalletProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L28)
 
 ## Properties
 
 ### chainProvider
 
-• `Protected` **chainProvider**: `default`<`JsonRpcProvider`\>
+• `Protected` **chainProvider**: [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
-Wallet.chainProvider
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[chainProvider](../wiki/@liquality.near.%3Cinternal%3E.default#chainprovider)
 
 #### Defined in
 
@@ -85,11 +85,11 @@ client/dist/lib/Wallet.d.ts:4
 
 #### Overrides
 
-Wallet.canUpdateFee
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[canUpdateFee](../wiki/@liquality.near.%3Cinternal%3E.default#canupdatefee)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:158](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L158)
+[near/lib/wallet/NearWalletProvider.ts:158](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L158)
 
 ___
 
@@ -97,41 +97,48 @@ ___
 
 ▸ **exportPrivateKey**(): `Promise`<`string`\>
 
+Exports the private key for the account
+for BTC, https://en.bitcoin.it/wiki/Wallet_import_format
+for ETH, the privateKey
+for NEAR, the secretKey
+
 #### Returns
 
 `Promise`<`string`\>
 
 #### Overrides
 
-Wallet.exportPrivateKey
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[exportPrivateKey](../wiki/@liquality.near.%3Cinternal%3E.default#exportprivatekey)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:150](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L150)
+[near/lib/wallet/NearWalletProvider.ts:150](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L150)
 
 ___
 
 ### getAddress
 
-▸ **getAddress**(): `Promise`<`Address`\>
+▸ **getAddress**(): `Promise`<[`Address`](../wiki/@liquality.near.%3Cinternal%3E.Address)\>
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.near.%3Cinternal%3E.Address)\>
 
 #### Overrides
 
-Wallet.getAddress
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getAddress](../wiki/@liquality.near.%3Cinternal%3E.default#getaddress)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:44](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L44)
+[near/lib/wallet/NearWalletProvider.ts:44](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L44)
 
 ___
 
 ### getAddresses
 
-▸ **getAddresses**(`start?`, `numAddresses?`): `Promise`<`Address`[]\>
+▸ **getAddresses**(`start?`, `numAddresses?`): `Promise`<[`Address`](../wiki/@liquality.near.%3Cinternal%3E.Address)[]\>
+
+Get addresses/accounts of the user.
 
 #### Parameters
 
@@ -142,15 +149,15 @@ ___
 
 #### Returns
 
-`Promise`<`Address`[]\>
+`Promise`<[`Address`](../wiki/@liquality.near.%3Cinternal%3E.Address)[]\>
 
 #### Overrides
 
-Wallet.getAddresses
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getAddresses](../wiki/@liquality.near.%3Cinternal%3E.default#getaddresses)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:75](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L75)
+[near/lib/wallet/NearWalletProvider.ts:75](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L75)
 
 ___
 
@@ -162,7 +169,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `_assets` | `Asset`[] |
+| `_assets` | [`Asset`](../wiki/@liquality.near.%3Cinternal%3E.Asset)[] |
 
 #### Returns
 
@@ -170,25 +177,25 @@ ___
 
 #### Overrides
 
-Wallet.getBalance
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getBalance](../wiki/@liquality.near.%3Cinternal%3E.default#getbalance)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:145](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L145)
+[near/lib/wallet/NearWalletProvider.ts:145](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L145)
 
 ___
 
 ### getChainProvider
 
-▸ **getChainProvider**(): `default`<`JsonRpcProvider`\>
+▸ **getChainProvider**(): [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\>
 
 #### Returns
 
-`default`<`JsonRpcProvider`\>
+[`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
-Wallet.getChainProvider
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getChainProvider](../wiki/@liquality.near.%3Cinternal%3E.default#getchainprovider)
 
 #### Defined in
 
@@ -200,17 +207,19 @@ ___
 
 ▸ **getConnectedNetwork**(): `Promise`<[`NearNetwork`](../wiki/@liquality.near.NearTypes.NearNetwork)\>
 
+Retrieve the network connected to by the wallet
+
 #### Returns
 
 `Promise`<[`NearNetwork`](../wiki/@liquality.near.NearTypes.NearNetwork)\>
 
 #### Overrides
 
-Wallet.getConnectedNetwork
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getConnectedNetwork](../wiki/@liquality.near.%3Cinternal%3E.default#getconnectednetwork)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:166](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L166)
+[near/lib/wallet/NearWalletProvider.ts:166](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L166)
 
 ___
 
@@ -224,35 +233,39 @@ ___
 
 #### Overrides
 
-Wallet.getSigner
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getSigner](../wiki/@liquality.near.%3Cinternal%3E.default#getsigner)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:40](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L40)
+[near/lib/wallet/NearWalletProvider.ts:40](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L40)
 
 ___
 
 ### getUnusedAddress
 
-▸ **getUnusedAddress**(): `Promise`<`Address`\>
+▸ **getUnusedAddress**(): `Promise`<[`Address`](../wiki/@liquality.near.%3Cinternal%3E.Address)\>
+
+Get unused address/account of the user.
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.near.%3Cinternal%3E.Address)\>
 
 #### Overrides
 
-Wallet.getUnusedAddress
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getUnusedAddress](../wiki/@liquality.near.%3Cinternal%3E.default#getunusedaddress)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:67](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L67)
+[near/lib/wallet/NearWalletProvider.ts:67](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L67)
 
 ___
 
 ### getUsedAddresses
 
-▸ **getUsedAddresses**(`numAddresses?`): `Promise`<`Address`[]\>
+▸ **getUsedAddresses**(`numAddresses?`): `Promise`<[`Address`](../wiki/@liquality.near.%3Cinternal%3E.Address)[]\>
+
+Get used addresses/accounts of the user.
 
 #### Parameters
 
@@ -262,15 +275,15 @@ ___
 
 #### Returns
 
-`Promise`<`Address`[]\>
+`Promise`<[`Address`](../wiki/@liquality.near.%3Cinternal%3E.Address)[]\>
 
 #### Overrides
 
-Wallet.getUsedAddresses
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getUsedAddresses](../wiki/@liquality.near.%3Cinternal%3E.default#getusedaddresses)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:71](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L71)
+[near/lib/wallet/NearWalletProvider.ts:71](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L71)
 
 ___
 
@@ -278,23 +291,27 @@ ___
 
 ▸ **isWalletAvailable**(): `Promise`<`boolean`\>
 
+Retrieve the availability status of the wallet
+
 #### Returns
 
 `Promise`<`boolean`\>
 
 #### Overrides
 
-Wallet.isWalletAvailable
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[isWalletAvailable](../wiki/@liquality.near.%3Cinternal%3E.default#iswalletavailable)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:154](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L154)
+[near/lib/wallet/NearWalletProvider.ts:154](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L154)
 
 ___
 
 ### sendBatchTransaction
 
-▸ **sendBatchTransaction**(`txRequests`): `Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>[]\>
+▸ **sendBatchTransaction**(`txRequests`): `Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>[]\>
+
+Create, sign & broad a transaction with multiple outputs.
 
 #### Parameters
 
@@ -304,46 +321,50 @@ ___
 
 #### Returns
 
-`Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>[]\>
+`Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>[]\>
 
 #### Overrides
 
-Wallet.sendBatchTransaction
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[sendBatchTransaction](../wiki/@liquality.near.%3Cinternal%3E.default#sendbatchtransaction)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:129](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L129)
+[near/lib/wallet/NearWalletProvider.ts:129](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L129)
 
 ___
 
 ### sendSweepTransaction
 
-▸ **sendSweepTransaction**(`to`, `_asset`): `Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+▸ **sendSweepTransaction**(`to`, `_asset`): `Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+
+Create, sign & broadcast a sweep transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `to` | `AddressType` |
-| `_asset` | `Asset` |
+| `to` | [`AddressType`](../wiki/@liquality.near.%3Cinternal%3E#addresstype) |
+| `_asset` | [`Asset`](../wiki/@liquality.near.%3Cinternal%3E.Asset) |
 
 #### Returns
 
-`Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
 
 #### Overrides
 
-Wallet.sendSweepTransaction
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[sendSweepTransaction](../wiki/@liquality.near.%3Cinternal%3E.default#sendsweeptransaction)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:138](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L138)
+[near/lib/wallet/NearWalletProvider.ts:138](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L138)
 
 ___
 
 ### sendTransaction
 
-▸ **sendTransaction**(`txRequest`): `Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+▸ **sendTransaction**(`txRequest`): `Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+
+Create, sign & broadcast a transaction.
 
 #### Parameters
 
@@ -353,15 +374,15 @@ ___
 
 #### Returns
 
-`Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
 
 #### Overrides
 
-Wallet.sendTransaction
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[sendTransaction](../wiki/@liquality.near.%3Cinternal%3E.default#sendtransaction)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:111](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L111)
+[near/lib/wallet/NearWalletProvider.ts:111](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L111)
 
 ___
 
@@ -373,7 +394,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `chainProvider` | `default`<`JsonRpcProvider`\> |
+| `chainProvider` | [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`JsonRpcProvider`, [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)\> |
 
 #### Returns
 
@@ -381,7 +402,7 @@ ___
 
 #### Inherited from
 
-Wallet.setChainProvider
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[setChainProvider](../wiki/@liquality.near.%3Cinternal%3E.default#setchainprovider)
 
 #### Defined in
 
@@ -392,6 +413,8 @@ ___
 ### signMessage
 
 ▸ **signMessage**(`message`): `Promise`<`string`\>
+
+Sign a message.
 
 #### Parameters
 
@@ -405,32 +428,34 @@ ___
 
 #### Overrides
 
-Wallet.signMessage
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[signMessage](../wiki/@liquality.near.%3Cinternal%3E.default#signmessage)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:99](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L99)
+[near/lib/wallet/NearWalletProvider.ts:99](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L99)
 
 ___
 
 ### updateTransactionFee
 
-▸ **updateTransactionFee**(`_tx`): `Promise`<`Transaction`<[`NearTxResponse`](../wiki/@liquality.near.NearTypes.NearTxResponse)\>\>
+▸ **updateTransactionFee**(`_tx`): `Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxResponse`](../wiki/@liquality.near.NearTypes.NearTxResponse)\>\>
+
+Update the fee of a transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `_tx` | `string` \| `Transaction`<`any`\> |
+| `_tx` | `string` \| [`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<`any`\> |
 
 #### Returns
 
-`Promise`<`Transaction`<[`NearTxResponse`](../wiki/@liquality.near.NearTypes.NearTxResponse)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxResponse`](../wiki/@liquality.near.NearTypes.NearTxResponse)\>\>
 
 #### Overrides
 
-Wallet.updateTransactionFee
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[updateTransactionFee](../wiki/@liquality.near.%3Cinternal%3E.default#updatetransactionfee)
 
 #### Defined in
 
-[near/lib/wallet/NearWalletProvider.ts:162](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/wallet/NearWalletProvider.ts#L162)
+[near/lib/wallet/NearWalletProvider.ts:162](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/wallet/NearWalletProvider.ts#L162)

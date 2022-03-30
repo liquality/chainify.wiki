@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[types/lib/Swap.ts:6](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L6)
+[types/lib/Swap.ts:6](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L6)
 
 ___
 
@@ -33,7 +33,7 @@ Expiration of the swap
 
 #### Defined in
 
-[types/lib/Swap.ts:26](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L26)
+[types/lib/Swap.ts:26](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L26)
 
 ___
 
@@ -45,7 +45,7 @@ Recepient address of the swap
 
 #### Defined in
 
-[types/lib/Swap.ts:14](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L14)
+[types/lib/Swap.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L14)
 
 ___
 
@@ -57,7 +57,7 @@ Refund address of the swap
 
 #### Defined in
 
-[types/lib/Swap.ts:18](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L18)
+[types/lib/Swap.ts:18](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L18)
 
 ___
 
@@ -69,7 +69,7 @@ Secret Hash
 
 #### Defined in
 
-[types/lib/Swap.ts:22](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L22)
+[types/lib/Swap.ts:22](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L22)
 
 ___
 
@@ -81,4 +81,4 @@ The amount of native value locked in the swap
 
 #### Defined in
 
-[types/lib/Swap.ts:10](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L10)
+[types/lib/Swap.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L10)

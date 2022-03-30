@@ -35,7 +35,7 @@
 
 #### Defined in
 
-[evm/lib/utils.ts:128](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/utils.ts#L128)
+[evm/lib/utils.ts:128](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/utils.ts#L128)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `fee` | `FeeType` |
+| `fee` | [`FeeType`](../wiki/@liquality.evm.%3Cinternal%3E#feetype) |
 
 #### Returns
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[evm/lib/utils.ts:120](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/utils.ts#L120)
+[evm/lib/utils.ts:120](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/utils.ts#L120)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `htlcData` | `HTLCDataStruct` |
+| `htlcData` | [`HTLCDataStruct`](../wiki/@liquality.evm.%3Cinternal%3E#htlcdatastruct) |
 | `blockTimestamp` | `number` |
 
 #### Returns
@@ -76,13 +76,13 @@ ___
 
 #### Defined in
 
-[evm/lib/utils.ts:106](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/utils.ts#L106)
+[evm/lib/utils.ts:106](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/utils.ts#L106)
 
 ___
 
 ### parseBlockResponse
 
-▸ **parseBlockResponse**(`block`, `transactions?`): `Block`<`EthersBlock` \| `EthersBlockWithTransactions`, `EthersTransactionResponse`\>
+▸ **parseBlockResponse**(`block`, `transactions?`): [`Block`](../wiki/@liquality.evm.%3Cinternal%3E.Block)<`EthersBlock` \| `EthersBlockWithTransactions`, `EthersTransactionResponse`\>
 
 #### Parameters
 
@@ -93,31 +93,31 @@ ___
 
 #### Returns
 
-`Block`<`EthersBlock` \| `EthersBlockWithTransactions`, `EthersTransactionResponse`\>
+[`Block`](../wiki/@liquality.evm.%3Cinternal%3E.Block)<`EthersBlock` \| `EthersBlockWithTransactions`, `EthersTransactionResponse`\>
 
 #### Defined in
 
-[evm/lib/utils.ts:90](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/utils.ts#L90)
+[evm/lib/utils.ts:90](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/utils.ts#L90)
 
 ___
 
 ### parseSwapParams
 
-▸ **parseSwapParams**(`tx`): `ILiqualityHTLC.HTLCDataStruct`
+▸ **parseSwapParams**(`tx`): [`HTLCDataStruct`](../wiki/@liquality.evm.%3Cinternal%3E#htlcdatastruct)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `tx` | `SwapParams` |
+| `tx` | [`SwapParams`](../wiki/@liquality.evm.%3Cinternal%3E.SwapParams) |
 
 #### Returns
 
-`ILiqualityHTLC.HTLCDataStruct`
+[`HTLCDataStruct`](../wiki/@liquality.evm.%3Cinternal%3E#htlcdatastruct)
 
 #### Defined in
 
-[evm/lib/utils.ts:28](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/utils.ts#L28)
+[evm/lib/utils.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/utils.ts#L28)
 
 ___
 
@@ -137,13 +137,13 @@ ___
 
 #### Defined in
 
-[evm/lib/utils.ts:39](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/utils.ts#L39)
+[evm/lib/utils.ts:39](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/utils.ts#L39)
 
 ___
 
 ### parseTxResponse
 
-▸ **parseTxResponse**(`response`, `receipt?`): `Transaction`<`EthersTransactionResponse`\>
+▸ **parseTxResponse**(`response`, `receipt?`): [`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`EthersTransactionResponse`\>
 
 #### Parameters
 
@@ -154,11 +154,11 @@ ___
 
 #### Returns
 
-`Transaction`<`EthersTransactionResponse`\>
+[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`EthersTransactionResponse`\>
 
 #### Defined in
 
-[evm/lib/utils.ts:66](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/utils.ts#L66)
+[evm/lib/utils.ts:66](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/utils.ts#L66)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `tx` | `PopulatedTransaction` |
-| `fee` | `FeeType` |
+| `fee` | [`FeeType`](../wiki/@liquality.evm.%3Cinternal%3E#feetype) |
 
 #### Returns
 
@@ -179,7 +179,7 @@ ___
 
 #### Defined in
 
-[evm/lib/utils.ts:16](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/utils.ts#L16)
+[evm/lib/utils.ts:16](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/utils.ts#L16)
 
 ___
 
@@ -199,4 +199,4 @@ ___
 
 #### Defined in
 
-[evm/lib/utils.ts:124](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/utils.ts#L124)
+[evm/lib/utils.ts:124](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/utils.ts#L124)

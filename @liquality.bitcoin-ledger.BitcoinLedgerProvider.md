@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `BitcoinBaseWalletProvider`
+- [`BitcoinBaseWalletProvider`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider)
 
   ↳ **`BitcoinLedgerProvider`**
 
@@ -71,25 +71,25 @@
 | Name | Type |
 | :------ | :------ |
 | `options` | [`BitcoinLedgerProviderOptions`](../wiki/@liquality.bitcoin-ledger.BitcoinLedgerProviderTypes.BitcoinLedgerProviderOptions) |
-| `chainProvider` | `default`<`BitcoinBaseChainProvider`\> |
+| `chainProvider` | [`default`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.default)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseChainProvider), [`Network`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Network)\> |
 
 #### Overrides
 
-BitcoinBaseWalletProvider.constructor
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[constructor](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#constructor)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L17)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L17)
 
 ## Properties
 
 ### \_addressType
 
-• `Protected` **\_addressType**: `AddressType`
+• `Protected` **\_addressType**: [`AddressType`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.AddressType)
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.\_addressType
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[_addressType](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#_addresstype)
 
 #### Defined in
 
@@ -103,7 +103,7 @@ ___
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.\_baseDerivationPath
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[_baseDerivationPath](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#_basederivationpath)
 
 #### Defined in
 
@@ -113,11 +113,11 @@ ___
 
 ### \_derivationCache
 
-• `Protected` **\_derivationCache**: `DerivationCache`
+• `Protected` **\_derivationCache**: [`DerivationCache`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#derivationcache)
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.\_derivationCache
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[_derivationCache](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#_derivationcache)
 
 #### Defined in
 
@@ -127,11 +127,11 @@ ___
 
 ### \_network
 
-• `Protected` **\_network**: `BitcoinNetwork`
+• `Protected` **\_network**: [`BitcoinNetwork`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinNetwork)
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.\_network
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[_network](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#_network)
 
 #### Defined in
 
@@ -141,11 +141,11 @@ ___
 
 ### chainProvider
 
-• `Protected` **chainProvider**: `default`<`any`\>
+• `Protected` **chainProvider**: [`default`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.default)<`any`, [`Network`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.chainProvider
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[chainProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#chainprovider)
 
 #### Defined in
 
@@ -155,22 +155,22 @@ client/dist/lib/Wallet.d.ts:4
 
 ### \_getUsedUnusedAddresses
 
-▸ `Protected` **_getUsedUnusedAddresses**(`numAddressPerCall`, `addressType`): `Promise`<{ `unusedAddress`: { `change`: `Address` ; `external`: `Address`  } ; `usedAddresses`: `Address`[]  }\>
+▸ `Protected` **_getUsedUnusedAddresses**(`numAddressPerCall`, `addressType`): `Promise`<{ `unusedAddress`: { `change`: [`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address) ; `external`: [`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)  } ; `usedAddresses`: [`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)[]  }\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `numAddressPerCall` | `number` |
-| `addressType` | `AddressSearchType` |
+| `addressType` | [`AddressSearchType`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.AddressSearchType) |
 
 #### Returns
 
-`Promise`<{ `unusedAddress`: { `change`: `Address` ; `external`: `Address`  } ; `usedAddresses`: `Address`[]  }\>
+`Promise`<{ `unusedAddress`: { `change`: [`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address) ; `external`: [`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)  } ; `usedAddresses`: [`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)[]  }\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.\_getUsedUnusedAddresses
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[_getUsedUnusedAddresses](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#_getusedunusedaddresses)
 
 #### Defined in
 
@@ -180,22 +180,22 @@ ___
 
 ### \_sendTransaction
 
-▸ `Protected` **_sendTransaction**(`transactions`, `feePerByte?`): `Promise`<`Transaction`<`Transaction`\>\>
+▸ `Protected` **_sendTransaction**(`transactions`, `feePerByte?`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `transactions` | `OutputTarget`[] |
+| `transactions` | [`OutputTarget`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.OutputTarget)[] |
 | `feePerByte?` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`Transaction`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)\>\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.\_sendTransaction
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[_sendTransaction](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#_sendtransaction)
 
 #### Defined in
 
@@ -213,11 +213,11 @@ ___
 
 #### Overrides
 
-BitcoinBaseWalletProvider.baseDerivationNode
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[baseDerivationNode](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#basederivationnode)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:241](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L241)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:241](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L241)
 
 ___
 
@@ -238,11 +238,11 @@ ___
 
 #### Overrides
 
-BitcoinBaseWalletProvider.buildSweepTransaction
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[buildSweepTransaction](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#buildsweeptransaction)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:237](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L237)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:237](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L237)
 
 ___
 
@@ -254,9 +254,9 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `targets` | `OutputTarget`[] |
+| `targets` | [`OutputTarget`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.OutputTarget)[] |
 | `feePerByte?` | `number` |
-| `fixedInputs?` | `Input`[] |
+| `fixedInputs?` | [`Input`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Input)[] |
 
 #### Returns
 
@@ -264,11 +264,11 @@ ___
 
 #### Overrides
 
-BitcoinBaseWalletProvider.buildTransaction
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[buildTransaction](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#buildtransaction)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:255](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L255)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:255](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L255)
 
 ___
 
@@ -282,11 +282,11 @@ ___
 
 #### Overrides
 
-BitcoinBaseWalletProvider.canUpdateFee
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[canUpdateFee](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#canupdatefee)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:58](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L58)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:58](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L58)
 
 ___
 
@@ -294,23 +294,28 @@ ___
 
 ▸ **exportPrivateKey**(): `Promise`<`string`\>
 
+Exports the private key for the account
+for BTC, https://en.bitcoin.it/wiki/Wallet_import_format
+for ETH, the privateKey
+for NEAR, the secretKey
+
 #### Returns
 
 `Promise`<`string`\>
 
 #### Overrides
 
-BitcoinBaseWalletProvider.exportPrivateKey
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[exportPrivateKey](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#exportprivatekey)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:50](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L50)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:50](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L50)
 
 ___
 
 ### findAddress
 
-▸ `Protected` **findAddress**(`addresses`, `change?`): `Promise`<`Address`\>
+▸ `Protected` **findAddress**(`addresses`, `change?`): `Promise`<[`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)\>
 
 #### Parameters
 
@@ -321,11 +326,11 @@ ___
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.findAddress
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[findAddress](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#findaddress)
 
 #### Defined in
 
@@ -335,19 +340,19 @@ ___
 
 ### getAddress
 
-▸ **getAddress**(): `Promise`<`AddressType`\>
+▸ **getAddress**(): `Promise`<[`AddressType`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#addresstype)\>
 
 #### Returns
 
-`Promise`<`AddressType`\>
+`Promise`<[`AddressType`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#addresstype)\>
 
 #### Overrides
 
-BitcoinBaseWalletProvider.getAddress
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getAddress](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getaddress)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:40](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L40)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:40](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L40)
 
 ___
 
@@ -367,7 +372,7 @@ ___
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.getAddressFromPublicKey
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getAddressFromPublicKey](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getaddressfrompublickey)
 
 #### Defined in
 
@@ -377,7 +382,9 @@ ___
 
 ### getAddresses
 
-▸ **getAddresses**(`startingIndex?`, `numAddresses?`, `change?`): `Promise`<`Address`[]\>
+▸ **getAddresses**(`startingIndex?`, `numAddresses?`, `change?`): `Promise`<[`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)[]\>
+
+Get addresses/accounts of the user.
 
 #### Parameters
 
@@ -389,11 +396,11 @@ ___
 
 #### Returns
 
-`Promise`<`Address`[]\>
+`Promise`<[`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)[]\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.getAddresses
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getAddresses](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getaddresses)
 
 #### Defined in
 
@@ -409,7 +416,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `assets` | `Asset`[] |
+| `assets` | [`Asset`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Asset)[] |
 
 #### Returns
 
@@ -417,25 +424,25 @@ ___
 
 #### Overrides
 
-BitcoinBaseWalletProvider.getBalance
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getBalance](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getbalance)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:45](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L45)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:45](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L45)
 
 ___
 
 ### getChainProvider
 
-▸ **getChainProvider**(): `default`<`any`\>
+▸ **getChainProvider**(): [`default`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.default)<`any`, [`Network`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Network)\>
 
 #### Returns
 
-`default`<`any`\>
+[`default`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.default)<`any`, [`Network`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.getChainProvider
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getChainProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getchainprovider)
 
 #### Defined in
 
@@ -445,33 +452,35 @@ ___
 
 ### getConnectedNetwork
 
-▸ **getConnectedNetwork**(): `Promise`<`Network`\>
+▸ **getConnectedNetwork**(): `Promise`<[`Network`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Network)\>
+
+Retrieve the network connected to by the wallet
 
 #### Returns
 
-`Promise`<`Network`\>
+`Promise`<[`Network`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Network)\>
 
 #### Overrides
 
-BitcoinBaseWalletProvider.getConnectedNetwork
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getConnectedNetwork](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getconnectednetwork)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L32)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L32)
 
 ___
 
 ### getDerivationCache
 
-▸ **getDerivationCache**(): `DerivationCache`
+▸ **getDerivationCache**(): [`DerivationCache`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#derivationcache)
 
 #### Returns
 
-`DerivationCache`
+[`DerivationCache`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#derivationcache)
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.getDerivationCache
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getDerivationCache](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getderivationcache)
 
 #### Defined in
 
@@ -481,7 +490,7 @@ ___
 
 ### getDerivationPathAddress
 
-▸ `Protected` **getDerivationPathAddress**(`path`): `Promise`<`Address`\>
+▸ `Protected` **getDerivationPathAddress**(`path`): `Promise`<[`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)\>
 
 #### Parameters
 
@@ -491,11 +500,11 @@ ___
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.getDerivationPathAddress
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getDerivationPathAddress](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getderivationpathaddress)
 
 #### Defined in
 
@@ -505,25 +514,25 @@ ___
 
 ### getInputsForAmount
 
-▸ `Protected` **getInputsForAmount**(`_targets`, `feePerByte?`, `fixedInputs?`, `numAddressPerCall?`, `sweep?`): `Promise`<{ `change`: `CoinSelectTarget` ; `fee`: `number` ; `inputs`: `UTXO`[] ; `outputs`: `CoinSelectTarget`[]  }\>
+▸ `Protected` **getInputsForAmount**(`_targets`, `feePerByte?`, `fixedInputs?`, `numAddressPerCall?`, `sweep?`): `Promise`<{ `change`: [`CoinSelectTarget`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#coinselecttarget) ; `fee`: `number` ; `inputs`: [`UTXO`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.UTXO)[] ; `outputs`: [`CoinSelectTarget`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#coinselecttarget)[]  }\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `_targets` | `OutputTarget`[] |
+| `_targets` | [`OutputTarget`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.OutputTarget)[] |
 | `feePerByte?` | `number` |
-| `fixedInputs?` | `Input`[] |
+| `fixedInputs?` | [`Input`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Input)[] |
 | `numAddressPerCall?` | `number` |
 | `sweep?` | `boolean` |
 
 #### Returns
 
-`Promise`<{ `change`: `CoinSelectTarget` ; `fee`: `number` ; `inputs`: `UTXO`[] ; `outputs`: `CoinSelectTarget`[]  }\>
+`Promise`<{ `change`: [`CoinSelectTarget`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#coinselecttarget) ; `fee`: `number` ; `inputs`: [`UTXO`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.UTXO)[] ; `outputs`: [`CoinSelectTarget`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#coinselecttarget)[]  }\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.getInputsForAmount
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getInputsForAmount](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getinputsforamount)
 
 #### Defined in
 
@@ -547,7 +556,7 @@ ___
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.getPaymentVariantFromPublicKey
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getPaymentVariantFromPublicKey](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getpaymentvariantfrompublickey)
 
 #### Defined in
 
@@ -565,11 +574,11 @@ ___
 
 #### Overrides
 
-BitcoinBaseWalletProvider.getSigner
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getSigner](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getsigner)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:36](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L36)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L36)
 
 ___
 
@@ -581,7 +590,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `opts` | `TransactionRequest` |
+| `opts` | [`TransactionRequest`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#transactionrequest) |
 | `max` | `boolean` |
 
 #### Returns
@@ -590,7 +599,7 @@ ___
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.getTotalFee
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getTotalFee](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#gettotalfee)
 
 #### Defined in
 
@@ -606,7 +615,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `transactions` | `TransactionRequest`[] |
+| `transactions` | [`TransactionRequest`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#transactionrequest)[] |
 | `max` | `boolean` |
 
 #### Returns
@@ -615,7 +624,7 @@ ___
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.getTotalFees
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getTotalFees](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#gettotalfees)
 
 #### Defined in
 
@@ -625,7 +634,9 @@ ___
 
 ### getUnusedAddress
 
-▸ **getUnusedAddress**(`change?`, `numAddressPerCall?`): `Promise`<`Address`\>
+▸ **getUnusedAddress**(`change?`, `numAddressPerCall?`): `Promise`<[`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)\>
+
+Get unused address/account of the user.
 
 #### Parameters
 
@@ -636,11 +647,11 @@ ___
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.getUnusedAddress
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getUnusedAddress](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getunusedaddress)
 
 #### Defined in
 
@@ -650,7 +661,9 @@ ___
 
 ### getUsedAddresses
 
-▸ **getUsedAddresses**(`numAddressPerCall?`): `Promise`<`Address`[]\>
+▸ **getUsedAddresses**(`numAddressPerCall?`): `Promise`<[`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)[]\>
+
+Get used addresses/accounts of the user.
 
 #### Parameters
 
@@ -660,11 +673,11 @@ ___
 
 #### Returns
 
-`Promise`<`Address`[]\>
+`Promise`<[`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)[]\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.getUsedAddresses
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getUsedAddresses](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getusedaddresses)
 
 #### Defined in
 
@@ -674,7 +687,7 @@ ___
 
 ### getWalletAddress
 
-▸ **getWalletAddress**(`address`): `Promise`<`Address`\>
+▸ **getWalletAddress**(`address`): `Promise`<[`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)\>
 
 #### Parameters
 
@@ -684,11 +697,11 @@ ___
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Address)\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.getWalletAddress
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[getWalletAddress](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#getwalletaddress)
 
 #### Defined in
 
@@ -700,37 +713,41 @@ ___
 
 ▸ **isWalletAvailable**(): `Promise`<`boolean`\>
 
+Retrieve the availability status of the wallet
+
 #### Returns
 
 `Promise`<`boolean`\>
 
 #### Overrides
 
-BitcoinBaseWalletProvider.isWalletAvailable
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[isWalletAvailable](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#iswalletavailable)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:54](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L54)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:54](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L54)
 
 ___
 
 ### sendBatchTransaction
 
-▸ **sendBatchTransaction**(`transactions`): `Promise`<`Transaction`<`Transaction`\>[]\>
+▸ **sendBatchTransaction**(`transactions`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)\>[]\>
+
+Create, sign & broad a transaction with multiple outputs.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `transactions` | `TransactionRequest`[] |
+| `transactions` | [`TransactionRequest`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#transactionrequest)[] |
 
 #### Returns
 
-`Promise`<`Transaction`<`Transaction`\>[]\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)\>[]\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.sendBatchTransaction
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[sendBatchTransaction](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#sendbatchtransaction)
 
 #### Defined in
 
@@ -740,21 +757,21 @@ ___
 
 ### sendOptionsToOutputs
 
-▸ `Protected` **sendOptionsToOutputs**(`transactions`): `OutputTarget`[]
+▸ `Protected` **sendOptionsToOutputs**(`transactions`): [`OutputTarget`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.OutputTarget)[]
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `transactions` | `TransactionRequest`[] |
+| `transactions` | [`TransactionRequest`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#transactionrequest)[] |
 
 #### Returns
 
-`OutputTarget`[]
+[`OutputTarget`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.OutputTarget)[]
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.sendOptionsToOutputs
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[sendOptionsToOutputs](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#sendoptionstooutputs)
 
 #### Defined in
 
@@ -764,23 +781,25 @@ ___
 
 ### sendSweepTransaction
 
-▸ **sendSweepTransaction**(`externalChangeAddress`, `_asset`, `feePerByte`): `Promise`<`Transaction`<`Transaction`\>\>
+▸ **sendSweepTransaction**(`externalChangeAddress`, `_asset`, `feePerByte`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)\>\>
+
+Create, sign & broadcast a sweep transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `externalChangeAddress` | `AddressType` |
-| `_asset` | `Asset` |
+| `externalChangeAddress` | [`AddressType`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#addresstype) |
+| `_asset` | [`Asset`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Asset) |
 | `feePerByte` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`Transaction`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)\>\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.sendSweepTransaction
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[sendSweepTransaction](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#sendsweeptransaction)
 
 #### Defined in
 
@@ -790,21 +809,23 @@ ___
 
 ### sendTransaction
 
-▸ **sendTransaction**(`options`): `Promise`<`Transaction`<`Transaction`\>\>
+▸ **sendTransaction**(`options`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)\>\>
+
+Create, sign & broadcast a transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `options` | `TransactionRequest` |
+| `options` | [`TransactionRequest`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E#transactionrequest) |
 
 #### Returns
 
-`Promise`<`Transaction`<`Transaction`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)\>\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.sendTransaction
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[sendTransaction](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#sendtransaction)
 
 #### Defined in
 
@@ -820,7 +841,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `chainProvider` | `default`<`any`\> |
+| `chainProvider` | [`default`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.default)<`any`, [`Network`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Network)\> |
 
 #### Returns
 
@@ -828,7 +849,7 @@ ___
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.setChainProvider
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[setChainProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#setchainprovider)
 
 #### Defined in
 
@@ -856,17 +877,19 @@ ___
 
 #### Overrides
 
-BitcoinBaseWalletProvider.signBatchP2SHTransaction
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[signBatchP2SHTransaction](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#signbatchp2shtransaction)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:187](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L187)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:187](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L187)
 
 ___
 
 ### signMessage
 
 ▸ **signMessage**(`message`, `from`): `Promise`<`string`\>
+
+Sign a message.
 
 #### Parameters
 
@@ -881,11 +904,11 @@ ___
 
 #### Overrides
 
-BitcoinBaseWalletProvider.signMessage
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[signMessage](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#signmessage)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:24](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L24)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:24](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L24)
 
 ___
 
@@ -898,7 +921,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `data` | `string` |
-| `inputs` | `PsbtInputTarget`[] |
+| `inputs` | [`PsbtInputTarget`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.PsbtInputTarget)[] |
 
 #### Returns
 
@@ -906,32 +929,34 @@ ___
 
 #### Overrides
 
-BitcoinBaseWalletProvider.signPSBT
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[signPSBT](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#signpsbt)
 
 #### Defined in
 
-[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:62](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L62)
+[bitcoin-ledger/lib/BitcoinLedgerProvider.ts:62](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin-ledger/lib/BitcoinLedgerProvider.ts#L62)
 
 ___
 
 ### updateTransactionFee
 
-▸ **updateTransactionFee**(`tx`, `newFeePerByte`): `Promise`<`Transaction`<`Transaction`\>\>
+▸ **updateTransactionFee**(`tx`, `newFeePerByte`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)\>\>
+
+Update the fee of a transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `tx` | `string` \| `Transaction`<`Transaction`\> |
+| `tx` | `string` \| [`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)\> |
 | `newFeePerByte` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`Transaction`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.Transaction)\>\>
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.updateTransactionFee
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[updateTransactionFee](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#updatetransactionfee)
 
 #### Defined in
 
@@ -955,7 +980,7 @@ ___
 
 #### Inherited from
 
-BitcoinBaseWalletProvider.withCachedUtxos
+[BitcoinBaseWalletProvider](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider).[withCachedUtxos](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E.BitcoinBaseWalletProvider#withcachedutxos)
 
 #### Defined in
 

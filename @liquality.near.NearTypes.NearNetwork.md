@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `Network`
+- [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)
 
   ↳ **`NearNetwork`**
 
@@ -30,7 +30,7 @@
 
 #### Inherited from
 
-Network.chainId
+[Network](../wiki/@liquality.near.%3Cinternal%3E.Network).[chainId](../wiki/@liquality.near.%3Cinternal%3E.Network#chainid)
 
 #### Defined in
 
@@ -44,7 +44,7 @@ ___
 
 #### Inherited from
 
-Network.coinType
+[Network](../wiki/@liquality.near.%3Cinternal%3E.Network).[coinType](../wiki/@liquality.near.%3Cinternal%3E.Network#cointype)
 
 #### Defined in
 
@@ -58,7 +58,7 @@ ___
 
 #### Inherited from
 
-Network.explorerUrl
+[Network](../wiki/@liquality.near.%3Cinternal%3E.Network).[explorerUrl](../wiki/@liquality.near.%3Cinternal%3E.Network#explorerurl)
 
 #### Defined in
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[near/lib/types.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/types.ts#L15)
+[near/lib/types.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L15)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Inherited from
 
-Network.isTestnet
+[Network](../wiki/@liquality.near.%3Cinternal%3E.Network).[isTestnet](../wiki/@liquality.near.%3Cinternal%3E.Network#istestnet)
 
 #### Defined in
 
@@ -96,7 +96,7 @@ ___
 
 #### Inherited from
 
-Network.name
+[Network](../wiki/@liquality.near.%3Cinternal%3E.Network).[name](../wiki/@liquality.near.%3Cinternal%3E.Network#name)
 
 #### Defined in
 
@@ -110,7 +110,7 @@ ___
 
 #### Inherited from
 
-Network.networkId
+[Network](../wiki/@liquality.near.%3Cinternal%3E.Network).[networkId](../wiki/@liquality.near.%3Cinternal%3E.Network#networkid)
 
 #### Defined in
 
@@ -124,7 +124,7 @@ ___
 
 #### Inherited from
 
-Network.rpcUrl
+[Network](../wiki/@liquality.near.%3Cinternal%3E.Network).[rpcUrl](../wiki/@liquality.near.%3Cinternal%3E.Network#rpcurl)
 
 #### Defined in
 
@@ -138,7 +138,7 @@ ___
 
 #### Inherited from
 
-Network.scraperUrl
+[Network](../wiki/@liquality.near.%3Cinternal%3E.Network).[scraperUrl](../wiki/@liquality.near.%3Cinternal%3E.Network#scraperurl)
 
 #### Defined in
 

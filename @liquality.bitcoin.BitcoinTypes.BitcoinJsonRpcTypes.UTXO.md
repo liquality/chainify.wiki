@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:6](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L6)
+[bitcoin/lib/chain/jsonRpc/types.ts:6](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L6)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:9](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L9)
+[bitcoin/lib/chain/jsonRpc/types.ts:9](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L9)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:10](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L10)
+[bitcoin/lib/chain/jsonRpc/types.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L10)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L15)
+[bitcoin/lib/chain/jsonRpc/types.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L15)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:7](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L7)
+[bitcoin/lib/chain/jsonRpc/types.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L7)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:11](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L11)
+[bitcoin/lib/chain/jsonRpc/types.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L11)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:16](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L16)
+[bitcoin/lib/chain/jsonRpc/types.ts:16](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L16)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:8](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L8)
+[bitcoin/lib/chain/jsonRpc/types.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L8)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:14](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L14)
+[bitcoin/lib/chain/jsonRpc/types.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L14)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:13](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L13)
+[bitcoin/lib/chain/jsonRpc/types.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L13)
 
 ___
 
@@ -128,7 +128,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:4](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L4)
+[bitcoin/lib/chain/jsonRpc/types.ts:4](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L4)
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:5](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L5)
+[bitcoin/lib/chain/jsonRpc/types.ts:5](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L5)
 
 ___
 
@@ -148,4 +148,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/types.ts:12](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/types.ts#L12)
+[bitcoin/lib/chain/jsonRpc/types.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/types.ts#L12)

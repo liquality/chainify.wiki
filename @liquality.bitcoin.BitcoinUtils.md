@@ -17,7 +17,6 @@
 - [calculateFee](../wiki/@liquality.bitcoin.BitcoinUtils#calculatefee)
 - [compressPubKey](../wiki/@liquality.bitcoin.BitcoinUtils#compresspubkey)
 - [decodeRawTransaction](../wiki/@liquality.bitcoin.BitcoinUtils#decoderawtransaction)
-- [getAddressNetwork](../wiki/@liquality.bitcoin.BitcoinUtils#getaddressnetwork)
 - [getPubKeyHash](../wiki/@liquality.bitcoin.BitcoinUtils#getpubkeyhash)
 - [normalizeTransactionObject](../wiki/@liquality.bitcoin.BitcoinUtils#normalizetransactionobject)
 - [selectCoins](../wiki/@liquality.bitcoin.BitcoinUtils#selectcoins)
@@ -40,7 +39,7 @@
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:56](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/utils.ts#L56)
+[bitcoin/lib/utils.ts:30](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L30)
 
 ## Variables
 
@@ -50,7 +49,7 @@
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:14](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/utils.ts#L14)
+[bitcoin/lib/utils.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L10)
 
 ## Functions
 
@@ -72,7 +71,7 @@
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:16](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/utils.ts#L16)
+[bitcoin/lib/utils.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L12)
 
 ___
 
@@ -92,11 +91,11 @@ Get compressed pubKey from pubKey.
 
 `string`
 
-Returns the compressed pubKey of uncompressed pubKey.
+the compressed pubKey of uncompressed pubKey.
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:25](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/utils.ts#L25)
+[bitcoin/lib/utils.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L21)
 
 ___
 
@@ -117,29 +116,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:100](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/utils.ts#L100)
-
-___
-
-### getAddressNetwork
-
-▸ **getAddressNetwork**(`address`): [`BitcoinNetwork`](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinNetwork)
-
-Get a network object from an address
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `address` | `string` | The bitcoin address |
-
-#### Returns
-
-[`BitcoinNetwork`](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinNetwork)
-
-#### Defined in
-
-[bitcoin/lib/utils.ts:39](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/utils.ts#L39)
+[bitcoin/lib/utils.ts:74](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L74)
 
 ___
 
@@ -160,13 +137,13 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:220](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/utils.ts#L220)
+[bitcoin/lib/utils.ts:194](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L194)
 
 ___
 
 ### normalizeTransactionObject
 
-▸ **normalizeTransactionObject**(`tx`, `fee`, `block?`): `Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>
+▸ **normalizeTransactionObject**(`tx`, `fee`, `block?`): [`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>
 
 #### Parameters
 
@@ -180,11 +157,11 @@ ___
 
 #### Returns
 
-`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>
+[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:155](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/utils.ts#L155)
+[bitcoin/lib/utils.ts:129](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L129)
 
 ___
 
@@ -214,7 +191,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:71](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/utils.ts#L71)
+[bitcoin/lib/utils.ts:45](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L45)
 
 ___
 
@@ -226,7 +203,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `_address` | `AddressType` |
+| `_address` | [`AddressType`](../wiki/@liquality.bitcoin.%3Cinternal%3E#addresstype) |
 | `network` | [`BitcoinNetwork`](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinNetwork) |
 
 #### Returns
@@ -235,7 +212,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:236](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/utils.ts#L236)
+[bitcoin/lib/utils.ts:210](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L210)
 
 ___
 
@@ -255,4 +232,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/utils.ts:190](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/utils.ts#L190)
+[bitcoin/lib/utils.ts:164](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/utils.ts#L164)

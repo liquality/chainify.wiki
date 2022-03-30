@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[bitcoin/lib/types.ts:71](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/types.ts#L71)
+[bitcoin/lib/types.ts:71](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/types.ts#L71)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/types.ts:72](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/types.ts#L72)
+[bitcoin/lib/types.ts:72](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/types.ts#L72)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/types.ts:68](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/types.ts#L68)
+[bitcoin/lib/types.ts:68](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/types.ts#L68)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/types.ts:70](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/types.ts#L70)
+[bitcoin/lib/types.ts:70](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/types.ts#L70)
 
 ___
 
@@ -60,4 +60,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/types.ts:69](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/types.ts#L69)
+[bitcoin/lib/types.ts:69](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/types.ts#L69)

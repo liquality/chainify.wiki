@@ -10,7 +10,7 @@
 
 ## Implements
 
-- `IBitcoinWallet`<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider)\>
+- [`IBitcoinWallet`](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider)\>
 
 ## Table of contents
 
@@ -75,7 +75,7 @@
 | Name | Type |
 | :------ | :------ |
 | `options` | [`BitcoinHDWalletProviderOptions`](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinHDWalletProviderOptions) |
-| `chainProvider` | `default`<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider)\> |
+| `chainProvider` | [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\> |
 
 #### Overrides
 
@@ -83,7 +83,7 @@
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:17](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L17)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L17)
 
 ## Properties
 
@@ -97,7 +97,7 @@
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:36](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L36)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L36)
 
 ___
 
@@ -111,13 +111,13 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:34](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L34)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L34)
 
 ___
 
 ### \_derivationCache
 
-• `Protected` **\_derivationCache**: `DerivationCache`
+• `Protected` **\_derivationCache**: [`DerivationCache`](../wiki/@liquality.bitcoin.%3Cinternal%3E#derivationcache)
 
 #### Inherited from
 
@@ -125,7 +125,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:37](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L37)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:37](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L37)
 
 ___
 
@@ -139,17 +139,17 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:35](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L35)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:35](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L35)
 
 ___
 
 ### chainProvider
 
-• `Protected` **chainProvider**: `default`<`any`\>
+• `Protected` **chainProvider**: [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`any`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
 
 #### Implementation of
 
-IBitcoinWallet.chainProvider
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[chainProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#chainprovider)
 
 #### Inherited from
 
@@ -163,18 +163,18 @@ client/dist/lib/Wallet.d.ts:4
 
 ### \_getUsedUnusedAddresses
 
-▸ `Protected` **_getUsedUnusedAddresses**(`numAddressPerCall?`, `addressType`): `Promise`<{ `unusedAddress`: { `change`: `Address` ; `external`: `Address`  } = unusedAddressMap; `usedAddresses`: `Address`[]  }\>
+▸ `Protected` **_getUsedUnusedAddresses**(`numAddressPerCall?`, `addressType`): `Promise`<{ `unusedAddress`: { `change`: [`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address) ; `external`: [`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)  } = unusedAddressMap; `usedAddresses`: [`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)[]  }\>
 
 #### Parameters
 
 | Name | Type | Default value |
 | :------ | :------ | :------ |
 | `numAddressPerCall` | `number` | `100` |
-| `addressType` | `AddressSearchType` | `undefined` |
+| `addressType` | [`AddressSearchType`](../wiki/@liquality.bitcoin.%3Cinternal%3E.AddressSearchType) | `undefined` |
 
 #### Returns
 
-`Promise`<{ `unusedAddress`: { `change`: `Address` ; `external`: `Address`  } = unusedAddressMap; `usedAddresses`: `Address`[]  }\>
+`Promise`<{ `unusedAddress`: { `change`: [`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address) ; `external`: [`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)  } = unusedAddressMap; `usedAddresses`: [`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)[]  }\>
 
 #### Inherited from
 
@@ -182,13 +182,13 @@ client/dist/lib/Wallet.d.ts:4
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:211](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L211)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:211](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L211)
 
 ___
 
 ### \_sendTransaction
 
-▸ `Protected` **_sendTransaction**(`transactions`, `feePerByte?`): `Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+▸ `Protected` **_sendTransaction**(`transactions`, `feePerByte?`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
 
 #### Parameters
 
@@ -199,7 +199,7 @@ ___
 
 #### Returns
 
-`Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
 
 #### Inherited from
 
@@ -207,7 +207,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:157](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L157)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:157](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L157)
 
 ___
 
@@ -225,7 +225,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:64](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L64)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:64](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L64)
 
 ___
 
@@ -250,7 +250,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:144](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L144)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:144](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L144)
 
 ___
 
@@ -276,7 +276,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:73](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L73)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:73](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L73)
 
 ___
 
@@ -290,7 +290,7 @@ ___
 
 #### Implementation of
 
-IBitcoinWallet.canUpdateFee
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[canUpdateFee](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#canupdatefee)
 
 #### Overrides
 
@@ -298,7 +298,7 @@ IBitcoinWallet.canUpdateFee
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:27](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L27)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:27](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L27)
 
 ___
 
@@ -306,13 +306,18 @@ ___
 
 ▸ **exportPrivateKey**(): `Promise`<`string`\>
 
+Exports the private key for the account
+for BTC, https://en.bitcoin.it/wiki/Wallet_import_format
+for ETH, the privateKey
+for NEAR, the secretKey
+
 #### Returns
 
 `Promise`<`string`\>
 
 #### Implementation of
 
-IBitcoinWallet.exportPrivateKey
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[exportPrivateKey](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#exportprivatekey)
 
 #### Overrides
 
@@ -320,13 +325,13 @@ IBitcoinWallet.exportPrivateKey
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:52](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L52)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:52](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L52)
 
 ___
 
 ### findAddress
 
-▸ `Protected` **findAddress**(`addresses`, `change?`): `Promise`<`Address`\>
+▸ `Protected` **findAddress**(`addresses`, `change?`): `Promise`<[`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)\>
 
 #### Parameters
 
@@ -337,7 +342,7 @@ ___
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)\>
 
 #### Inherited from
 
@@ -345,21 +350,21 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:163](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L163)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:163](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L163)
 
 ___
 
 ### getAddress
 
-▸ **getAddress**(): `Promise`<`AddressType`\>
+▸ **getAddress**(): `Promise`<[`AddressType`](../wiki/@liquality.bitcoin.%3Cinternal%3E#addresstype)\>
 
 #### Returns
 
-`Promise`<`AddressType`\>
+`Promise`<[`AddressType`](../wiki/@liquality.bitcoin.%3Cinternal%3E#addresstype)\>
 
 #### Implementation of
 
-IBitcoinWallet.getAddress
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[getAddress](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#getaddress)
 
 #### Overrides
 
@@ -367,7 +372,7 @@ IBitcoinWallet.getAddress
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:35](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L35)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:35](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L35)
 
 ___
 
@@ -391,13 +396,15 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:464](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L464)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:464](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L464)
 
 ___
 
 ### getAddresses
 
-▸ **getAddresses**(`startingIndex?`, `numAddresses?`, `change?`): `Promise`<`Address`[]\>
+▸ **getAddresses**(`startingIndex?`, `numAddresses?`, `change?`): `Promise`<[`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)[]\>
+
+Get addresses/accounts of the user.
 
 #### Parameters
 
@@ -409,11 +416,11 @@ ___
 
 #### Returns
 
-`Promise`<`Address`[]\>
+`Promise`<[`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)[]\>
 
 #### Implementation of
 
-IBitcoinWallet.getAddresses
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[getAddresses](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#getaddresses)
 
 #### Inherited from
 
@@ -421,7 +428,7 @@ IBitcoinWallet.getAddresses
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:86](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L86)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:86](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L86)
 
 ___
 
@@ -433,7 +440,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `_assets` | `Asset`[] |
+| `_assets` | [`Asset`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Asset)[] |
 
 #### Returns
 
@@ -441,7 +448,7 @@ ___
 
 #### Implementation of
 
-IBitcoinWallet.getBalance
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[getBalance](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#getbalance)
 
 #### Overrides
 
@@ -449,21 +456,21 @@ IBitcoinWallet.getBalance
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:40](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L40)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:40](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L40)
 
 ___
 
 ### getChainProvider
 
-▸ **getChainProvider**(): `default`<`any`\>
+▸ **getChainProvider**(): [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`any`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
 
 #### Returns
 
-`default`<`any`\>
+[`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`any`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\>
 
 #### Implementation of
 
-IBitcoinWallet.getChainProvider
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[getChainProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#getchainprovider)
 
 #### Inherited from
 
@@ -479,13 +486,15 @@ ___
 
 ▸ **getConnectedNetwork**(): `Promise`<[`BitcoinNetwork`](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinNetwork)\>
 
+Retrieve the network connected to by the wallet
+
 #### Returns
 
 `Promise`<[`BitcoinNetwork`](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinNetwork)\>
 
 #### Implementation of
 
-IBitcoinWallet.getConnectedNetwork
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[getConnectedNetwork](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#getconnectednetwork)
 
 #### Overrides
 
@@ -493,17 +502,17 @@ IBitcoinWallet.getConnectedNetwork
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:56](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L56)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:56](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L56)
 
 ___
 
 ### getDerivationCache
 
-▸ **getDerivationCache**(): `DerivationCache`
+▸ **getDerivationCache**(): [`DerivationCache`](../wiki/@liquality.bitcoin.%3Cinternal%3E#derivationcache)
 
 #### Returns
 
-`DerivationCache`
+[`DerivationCache`](../wiki/@liquality.bitcoin.%3Cinternal%3E#derivationcache)
 
 #### Inherited from
 
@@ -511,13 +520,13 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:70](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L70)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:70](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L70)
 
 ___
 
 ### getDerivationPathAddress
 
-▸ `Protected` **getDerivationPathAddress**(`path`): `Promise`<`Address`\>
+▸ `Protected` **getDerivationPathAddress**(`path`): `Promise`<[`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)\>
 
 #### Parameters
 
@@ -527,7 +536,7 @@ ___
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)\>
 
 #### Inherited from
 
@@ -535,7 +544,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:192](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L192)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:192](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L192)
 
 ___
 
@@ -563,7 +572,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:317](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L317)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:317](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L317)
 
 ___
 
@@ -587,7 +596,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:468](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L468)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:468](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L468)
 
 ___
 
@@ -601,7 +610,7 @@ ___
 
 #### Implementation of
 
-IBitcoinWallet.getSigner
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[getSigner](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#getsigner)
 
 #### Overrides
 
@@ -609,7 +618,7 @@ IBitcoinWallet.getSigner
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:31](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L31)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:31](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L31)
 
 ___
 
@@ -621,7 +630,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `opts` | `TransactionRequest` |
+| `opts` | [`TransactionRequest`](../wiki/@liquality.bitcoin.%3Cinternal%3E#transactionrequest) |
 | `max` | `boolean` |
 
 #### Returns
@@ -634,7 +643,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:300](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L300)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:300](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L300)
 
 ___
 
@@ -646,7 +655,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `transactions` | `TransactionRequest`[] |
+| `transactions` | [`TransactionRequest`](../wiki/@liquality.bitcoin.%3Cinternal%3E#transactionrequest)[] |
 | `max` | `boolean` |
 
 #### Returns
@@ -659,13 +668,15 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:145](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L145)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:145](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L145)
 
 ___
 
 ### getUnusedAddress
 
-▸ **getUnusedAddress**(`change?`, `numAddressPerCall?`): `Promise`<`Address`\>
+▸ **getUnusedAddress**(`change?`, `numAddressPerCall?`): `Promise`<[`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)\>
+
+Get unused address/account of the user.
 
 #### Parameters
 
@@ -676,11 +687,11 @@ ___
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)\>
 
 #### Implementation of
 
-IBitcoinWallet.getUnusedAddress
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[getUnusedAddress](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#getunusedaddress)
 
 #### Inherited from
 
@@ -688,13 +699,15 @@ IBitcoinWallet.getUnusedAddress
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:74](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L74)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:74](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L74)
 
 ___
 
 ### getUsedAddresses
 
-▸ **getUsedAddresses**(`numAddressPerCall?`): `Promise`<`Address`[]\>
+▸ **getUsedAddresses**(`numAddressPerCall?`): `Promise`<[`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)[]\>
+
+Get used addresses/accounts of the user.
 
 #### Parameters
 
@@ -704,11 +717,11 @@ ___
 
 #### Returns
 
-`Promise`<`Address`[]\>
+`Promise`<[`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)[]\>
 
 #### Implementation of
 
-IBitcoinWallet.getUsedAddresses
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[getUsedAddresses](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#getusedaddresses)
 
 #### Inherited from
 
@@ -716,13 +729,13 @@ IBitcoinWallet.getUsedAddresses
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:80](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L80)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:80](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L80)
 
 ___
 
 ### getWalletAddress
 
-▸ **getWalletAddress**(`address`): `Promise`<`Address`\>
+▸ **getWalletAddress**(`address`): `Promise`<[`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)\>
 
 #### Parameters
 
@@ -732,11 +745,11 @@ ___
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Address)\>
 
 #### Implementation of
 
-IBitcoinWallet.getWalletAddress
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[getWalletAddress](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#getwalletaddress)
 
 #### Inherited from
 
@@ -744,7 +757,7 @@ IBitcoinWallet.getWalletAddress
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:178](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L178)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:178](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L178)
 
 ___
 
@@ -752,13 +765,15 @@ ___
 
 ▸ **isWalletAvailable**(): `Promise`<`boolean`\>
 
+Retrieve the availability status of the wallet
+
 #### Returns
 
 `Promise`<`boolean`\>
 
 #### Implementation of
 
-IBitcoinWallet.isWalletAvailable
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[isWalletAvailable](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#iswalletavailable)
 
 #### Overrides
 
@@ -766,27 +781,29 @@ IBitcoinWallet.isWalletAvailable
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:60](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L60)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:60](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L60)
 
 ___
 
 ### sendBatchTransaction
 
-▸ **sendBatchTransaction**(`transactions`): `Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>[]\>
+▸ **sendBatchTransaction**(`transactions`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>[]\>
+
+Create, sign & broad a transaction with multiple outputs.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `transactions` | `TransactionRequest`[] |
+| `transactions` | [`TransactionRequest`](../wiki/@liquality.bitcoin.%3Cinternal%3E#transactionrequest)[] |
 
 #### Returns
 
-`Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>[]\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>[]\>
 
 #### Implementation of
 
-IBitcoinWallet.sendBatchTransaction
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[sendBatchTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#sendbatchtransaction)
 
 #### Inherited from
 
@@ -794,7 +811,7 @@ IBitcoinWallet.sendBatchTransaction
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:111](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L111)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:111](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L111)
 
 ___
 
@@ -806,7 +823,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `transactions` | `TransactionRequest`[] |
+| `transactions` | [`TransactionRequest`](../wiki/@liquality.bitcoin.%3Cinternal%3E#transactionrequest)[] |
 
 #### Returns
 
@@ -818,29 +835,31 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:441](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L441)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:441](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L441)
 
 ___
 
 ### sendSweepTransaction
 
-▸ **sendSweepTransaction**(`externalChangeAddress`, `_asset`, `feePerByte`): `Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+▸ **sendSweepTransaction**(`externalChangeAddress`, `_asset`, `feePerByte`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+
+Create, sign & broadcast a sweep transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `externalChangeAddress` | `AddressType` |
-| `_asset` | `Asset` |
+| `externalChangeAddress` | [`AddressType`](../wiki/@liquality.bitcoin.%3Cinternal%3E#addresstype) |
+| `_asset` | [`Asset`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Asset) |
 | `feePerByte` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
 
 #### Implementation of
 
-IBitcoinWallet.sendSweepTransaction
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[sendSweepTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#sendsweeptransaction)
 
 #### Inherited from
 
@@ -848,27 +867,29 @@ IBitcoinWallet.sendSweepTransaction
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:115](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L115)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:115](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L115)
 
 ___
 
 ### sendTransaction
 
-▸ **sendTransaction**(`options`): `Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+▸ **sendTransaction**(`options`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+
+Create, sign & broadcast a transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `options` | `TransactionRequest` |
+| `options` | [`TransactionRequest`](../wiki/@liquality.bitcoin.%3Cinternal%3E#transactionrequest) |
 
 #### Returns
 
-`Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
 
 #### Implementation of
 
-IBitcoinWallet.sendTransaction
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[sendTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#sendtransaction)
 
 #### Inherited from
 
@@ -876,7 +897,7 @@ IBitcoinWallet.sendTransaction
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:107](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L107)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:107](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L107)
 
 ___
 
@@ -888,7 +909,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `chainProvider` | `default`<`any`\> |
+| `chainProvider` | [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<`any`, [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)\> |
 
 #### Returns
 
@@ -896,7 +917,7 @@ ___
 
 #### Implementation of
 
-IBitcoinWallet.setChainProvider
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[setChainProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#setchainprovider)
 
 #### Inherited from
 
@@ -932,13 +953,15 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:171](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L171)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:171](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L171)
 
 ___
 
 ### signMessage
 
 ▸ **signMessage**(`message`, `from`): `Promise`<`string`\>
+
+Sign a message.
 
 #### Parameters
 
@@ -953,7 +976,7 @@ ___
 
 #### Implementation of
 
-IBitcoinWallet.signMessage
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[signMessage](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#signmessage)
 
 #### Overrides
 
@@ -961,7 +984,7 @@ IBitcoinWallet.signMessage
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:45](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L45)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:45](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L45)
 
 ___
 
@@ -982,7 +1005,7 @@ ___
 
 #### Implementation of
 
-IBitcoinWallet.signPSBT
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[signPSBT](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#signpsbt)
 
 #### Overrides
 
@@ -990,28 +1013,30 @@ IBitcoinWallet.signPSBT
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinHDWallet.ts:162](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L162)
+[bitcoin/lib/wallet/BitcoinHDWallet.ts:162](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinHDWallet.ts#L162)
 
 ___
 
 ### updateTransactionFee
 
-▸ **updateTransactionFee**(`tx`, `newFeePerByte`): `Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+▸ **updateTransactionFee**(`tx`, `newFeePerByte`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+
+Update the fee of a transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `tx` | `string` \| `Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\> |
+| `tx` | `string` \| [`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\> |
 | `newFeePerByte` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
 
 #### Implementation of
 
-IBitcoinWallet.updateTransactionFee
+[IBitcoinWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet).[updateTransactionFee](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet#updatetransactionfee)
 
 #### Inherited from
 
@@ -1019,7 +1044,7 @@ IBitcoinWallet.updateTransactionFee
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:121](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L121)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:121](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L121)
 
 ___
 
@@ -1043,4 +1068,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/wallet/BitcoinBaseWallet.ts:280](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L280)
+[bitcoin/lib/wallet/BitcoinBaseWallet.ts:280](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/wallet/BitcoinBaseWallet.ts#L280)

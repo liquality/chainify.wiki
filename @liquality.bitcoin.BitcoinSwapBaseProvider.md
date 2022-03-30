@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `default`<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), ``null``, `IBitcoinWallet`<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider)\>\>
+- [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), ``null``, [`IBitcoinWallet`](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider)\>\>
 
   ↳ **`BitcoinSwapBaseProvider`**
 
@@ -59,15 +59,15 @@
 | Name | Type |
 | :------ | :------ |
 | `options` | [`BitcoinSwapProviderOptions`](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinSwapProviderOptions) |
-| `walletProvider` | `IBitcoinWallet`<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), `any`\> |
+| `walletProvider` | [`IBitcoinWallet`](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), `any`\> |
 
 #### Overrides
 
-Swap&lt;BitcoinBaseChainProvider, null, IBitcoinWallet&lt;BitcoinBaseChainProvider\&gt;\&gt;.constructor
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[constructor](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#constructor)
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:22](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L22)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:22](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L22)
 
 ## Properties
 
@@ -77,7 +77,7 @@ Swap&lt;BitcoinBaseChainProvider, null, IBitcoinWallet&lt;BitcoinBaseChainProvid
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L20)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L20)
 
 ___
 
@@ -87,17 +87,17 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L19)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L19)
 
 ___
 
 ### walletProvider
 
-• `Protected` **walletProvider**: `IBitcoinWallet`<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), `any`\>
+• `Protected` **walletProvider**: [`IBitcoinWallet`](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), `any`\>
 
 #### Inherited from
 
-Swap.walletProvider
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[walletProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#walletprovider)
 
 #### Defined in
 
@@ -115,38 +115,40 @@ client/dist/lib/Swap.d.ts:4
 
 #### Overrides
 
-Swap.canUpdateFee
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[canUpdateFee](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#canupdatefee)
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:355](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L355)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:355](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L355)
 
 ___
 
 ### claimSwap
 
-▸ **claimSwap**(`swapParams`, `initiationTxHash`, `secret`, `feePerByte`): `Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+▸ **claimSwap**(`swapParams`, `initiationTxHash`, `secret`, `feePerByte`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+
+Claim the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.bitcoin.%3Cinternal%3E.SwapParams) |
 | `initiationTxHash` | `string` |
 | `secret` | `string` |
 | `feePerByte` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
 
 #### Overrides
 
-Swap.claimSwap
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[claimSwap](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#claimswap)
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:53](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L53)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:53](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L53)
 
 ___
 
@@ -158,8 +160,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `transaction` | `Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\> |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.bitcoin.%3Cinternal%3E.SwapParams) |
+| `transaction` | [`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\> |
 
 #### Returns
 
@@ -167,11 +169,11 @@ ___
 
 #### Overrides
 
-Swap.doesTransactionMatchInitiation
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[doesTransactionMatchInitiation](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#doestransactionmatchinitiation)
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:410](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L410)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:410](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L410)
 
 ___
 
@@ -184,7 +186,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `initiationTxHash` | `string` |
-| `tx` | `Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\> |
+| `tx` | [`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\> |
 | `isRefund` | `boolean` |
 
 #### Returns
@@ -193,7 +195,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:397](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L397)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:397](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L397)
 
 ___
 
@@ -220,112 +222,120 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:325](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L325)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:325](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L325)
 
 ___
 
 ### findClaimSwapTransaction
 
-▸ **findClaimSwapTransaction**(`swapParams`, `initTxHash`, `blockNumber?`): `Promise`<`Transaction`<`any`\>\>
+▸ **findClaimSwapTransaction**(`swapParams`, `initTxHash`, `blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
+
+Find swap claim transaction from parameters
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.bitcoin.%3Cinternal%3E.SwapParams) |
 | `initTxHash` | `string` |
 | `blockNumber?` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Overrides
 
-Swap.findClaimSwapTransaction
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[findClaimSwapTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#findclaimswaptransaction)
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:90](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L90)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:90](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L90)
 
 ___
 
 ### findInitiateSwapTransaction
 
-▸ **findInitiateSwapTransaction**(`swapParams`, `blockNumber?`): `Promise`<`Transaction`<`any`\>\>
+▸ **findInitiateSwapTransaction**(`swapParams`, `blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
+
+Find swap transaction from parameters
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.bitcoin.%3Cinternal%3E.SwapParams) |
 | `blockNumber?` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Overrides
 
-Swap.findInitiateSwapTransaction
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[findInitiateSwapTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#findinitiateswaptransaction)
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:67](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L67)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:67](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L67)
 
 ___
 
 ### findRefundSwapTransaction
 
-▸ **findRefundSwapTransaction**(`swapParams`, `initiationTxHash`, `blockNumber?`): `Promise`<`Transaction`<`any`\>\>
+▸ **findRefundSwapTransaction**(`swapParams`, `initiationTxHash`, `blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
+
+Refund the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.bitcoin.%3Cinternal%3E.SwapParams) |
 | `initiationTxHash` | `string` |
 | `blockNumber?` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Overrides
 
-Swap.findRefundSwapTransaction
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[findRefundSwapTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#findrefundswaptransaction)
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:111](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L111)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:111](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L111)
 
 ___
 
 ### findSwapTransaction
 
-▸ `Protected` `Abstract` **findSwapTransaction**(`swapParams`, `blockNumber`, `predicate`): `Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+▸ `Protected` `Abstract` **findSwapTransaction**(`swapParams`, `blockNumber`, `predicate`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.bitcoin.%3Cinternal%3E.SwapParams) |
 | `blockNumber` | `number` |
 | `predicate` | [`TransactionMatchesFunction`](../wiki/@liquality.bitcoin.BitcoinTypes#transactionmatchesfunction) |
 
 #### Returns
 
-`Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:423](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L423)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:423](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L423)
 
 ___
 
 ### generateSecret
 
 ▸ **generateSecret**(`message`): `Promise`<`string`\>
+
+Generate a secret.
 
 #### Parameters
 
@@ -339,7 +349,7 @@ ___
 
 #### Inherited from
 
-Swap.generateSecret
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[generateSecret](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#generatesecret)
 
 #### Defined in
 
@@ -363,7 +373,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:390](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L390)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:390](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L390)
 
 ___
 
@@ -375,7 +385,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.bitcoin.%3Cinternal%3E.SwapParams) |
 
 #### Returns
 
@@ -383,7 +393,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:124](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L124)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:124](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L124)
 
 ___
 
@@ -409,13 +419,15 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:169](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L169)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:169](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L169)
 
 ___
 
 ### getSwapSecret
 
 ▸ **getSwapSecret**(`claimTxHash`, `initTxHash`): `Promise`<`string`\>
+
+Get secret from claim transaction hash.
 
 #### Parameters
 
@@ -430,25 +442,25 @@ ___
 
 #### Overrides
 
-Swap.getSwapSecret
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getSwapSecret](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getswapsecret)
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:74](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L74)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:74](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L74)
 
 ___
 
 ### getWallet
 
-▸ **getWallet**(): `IBitcoinWallet`<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), `any`\>
+▸ **getWallet**(): [`IBitcoinWallet`](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), `any`\>
 
 #### Returns
 
-`IBitcoinWallet`<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), `any`\>
+[`IBitcoinWallet`](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), `any`\>
 
 #### Inherited from
 
-Swap.getWallet
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getwallet)
 
 #### Defined in
 
@@ -458,52 +470,56 @@ ___
 
 ### initiateSwap
 
-▸ **initiateSwap**(`swapParams`, `feePerByte`): `Promise`<`Transaction`<`any`\>\>
+▸ **initiateSwap**(`swapParams`, `feePerByte`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
+
+Initiate a swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.bitcoin.%3Cinternal%3E.SwapParams) |
 | `feePerByte` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Overrides
 
-Swap.initiateSwap
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[initiateSwap](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#initiateswap)
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:41](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L41)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:41](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L41)
 
 ___
 
 ### refundSwap
 
-▸ **refundSwap**(`swapParams`, `initiationTxHash`, `feePerByte`): `Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+▸ **refundSwap**(`swapParams`, `initiationTxHash`, `feePerByte`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+
+Refund the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.bitcoin.%3Cinternal%3E.SwapParams) |
 | `initiationTxHash` | `string` |
 | `feePerByte` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>\>
 
 #### Overrides
 
-Swap.refundSwap
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[refundSwap](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#refundswap)
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:61](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L61)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:61](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L61)
 
 ___
 
@@ -515,7 +531,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `wallet` | `IBitcoinWallet`<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), `any`\> |
+| `wallet` | [`IBitcoinWallet`](../wiki/@liquality.bitcoin.%3Cinternal%3E.IBitcoinWallet)<[`BitcoinBaseChainProvider`](../wiki/@liquality.bitcoin.BitcoinBaseChainProvider), `any`\> |
 
 #### Returns
 
@@ -523,7 +539,7 @@ ___
 
 #### Inherited from
 
-Swap.setWallet
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[setWallet](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#setwallet)
 
 #### Defined in
 
@@ -533,26 +549,26 @@ ___
 
 ### updateTransactionFee
 
-▸ **updateTransactionFee**(`tx`, `newFeePerByte`): `Promise`<`Transaction`<`any`\>\>
+▸ **updateTransactionFee**(`tx`, `newFeePerByte`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `tx` | `string` \| `Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\> |
+| `tx` | `string` \| [`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\> |
 | `newFeePerByte` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Overrides
 
-Swap.updateTransactionFee
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[updateTransactionFee](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#updatetransactionfee)
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:359](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L359)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:359](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L359)
 
 ___
 
@@ -564,7 +580,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.bitcoin.%3Cinternal%3E.SwapParams) |
 
 #### Returns
 
@@ -572,11 +588,11 @@ ___
 
 #### Overrides
 
-Swap.validateSwapParams
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[validateSwapParams](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#validateswapparams)
 
 #### Defined in
 
-[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:33](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L33)
+[bitcoin/lib/swap/BitcoinSwapBaseProvider.ts:33](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/BitcoinSwapBaseProvider.ts#L33)
 
 ___
 
@@ -584,12 +600,14 @@ ___
 
 ▸ **verifyInitiateSwapTransaction**(`swapParams`, `initTx`): `Promise`<`boolean`\>
 
+Verifies that the given initiation transaction matches the given swap params
+
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `initTx` | `string` \| `Transaction`<`any`\> |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.bitcoin.%3Cinternal%3E.SwapParams) |
+| `initTx` | `string` \| [`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\> |
 
 #### Returns
 
@@ -597,7 +615,7 @@ ___
 
 #### Inherited from
 
-Swap.verifyInitiateSwapTransaction
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[verifyInitiateSwapTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#verifyinitiateswaptransaction)
 
 #### Defined in
 

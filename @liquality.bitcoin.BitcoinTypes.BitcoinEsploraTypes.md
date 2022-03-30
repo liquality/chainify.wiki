@@ -47,7 +47,7 @@
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/types.ts:19](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/types.ts#L19)
+[bitcoin/lib/chain/esplora/types.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/types.ts#L19)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/types.ts:83](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/types.ts#L83)
+[bitcoin/lib/chain/esplora/types.ts:83](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/types.ts#L83)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/types.ts:67](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/types.ts#L67)
+[bitcoin/lib/chain/esplora/types.ts:67](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/types.ts#L67)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/types.ts:3](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/types.ts#L3)
+[bitcoin/lib/chain/esplora/types.ts:3](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/types.ts#L3)
 
 ___
 
@@ -117,7 +117,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/types.ts:92](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/types.ts#L92)
+[bitcoin/lib/chain/esplora/types.ts:92](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/types.ts#L92)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/types.ts:55](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/types.ts#L55)
+[bitcoin/lib/chain/esplora/types.ts:55](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/types.ts#L55)
 
 ___
 
@@ -160,7 +160,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/types.ts:5](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/types.ts#L5)
+[bitcoin/lib/chain/esplora/types.ts:5](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/types.ts#L5)
 
 ___
 
@@ -179,7 +179,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/types.ts:12](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/types.ts#L12)
+[bitcoin/lib/chain/esplora/types.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/types.ts#L12)
 
 ___
 
@@ -201,7 +201,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/types.ts:45](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/types.ts#L45)
+[bitcoin/lib/chain/esplora/types.ts:45](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/types.ts#L45)
 
 ___
 
@@ -221,4 +221,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/esplora/types.ts:37](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/esplora/types.ts#L37)
+[bitcoin/lib/chain/esplora/types.ts:37](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/esplora/types.ts#L37)

@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `default`<`LCDClient`, `MnemonicKey`\>
+- [`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)<`LCDClient`, `MnemonicKey`\>
 
   ↳ **`TerraWalletProvider`**
 
@@ -54,21 +54,21 @@
 
 #### Overrides
 
-Wallet&lt;LCDClient, MnemonicKey\&gt;.constructor
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[constructor](../wiki/@liquality.terra.%3Cinternal%3E.default#constructor)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L32)
+[terra/lib/wallet/TerraWalletProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L32)
 
 ## Properties
 
 ### chainProvider
 
-• `Protected` **chainProvider**: `default`<`LCDClient`\>
+• `Protected` **chainProvider**: [`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)<`LCDClient`, [`Network`](../wiki/@liquality.terra.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
-Wallet.chainProvider
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[chainProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#chainprovider)
 
 #### Defined in
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:24](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L24)
+[terra/lib/wallet/TerraWalletProvider.ts:24](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L24)
 
 ## Methods
 
@@ -96,11 +96,11 @@ ___
 
 #### Overrides
 
-Wallet.canUpdateFee
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[canUpdateFee](../wiki/@liquality.terra.%3Cinternal%3E.default#canupdatefee)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:131](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L131)
+[terra/lib/wallet/TerraWalletProvider.ts:131](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L131)
 
 ___
 
@@ -108,53 +108,60 @@ ___
 
 ▸ **exportPrivateKey**(): `Promise`<`string`\>
 
+Exports the private key for the account
+for BTC, https://en.bitcoin.it/wiki/Wallet_import_format
+for ETH, the privateKey
+for NEAR, the secretKey
+
 #### Returns
 
 `Promise`<`string`\>
 
 #### Overrides
 
-Wallet.exportPrivateKey
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[exportPrivateKey](../wiki/@liquality.terra.%3Cinternal%3E.default#exportprivatekey)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:45](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L45)
+[terra/lib/wallet/TerraWalletProvider.ts:45](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L45)
 
 ___
 
 ### getAddress
 
-▸ **getAddress**(): `Promise`<`AddressType`\>
+▸ **getAddress**(): `Promise`<[`AddressType`](../wiki/@liquality.terra.%3Cinternal%3E#addresstype)\>
 
 #### Returns
 
-`Promise`<`AddressType`\>
+`Promise`<[`AddressType`](../wiki/@liquality.terra.%3Cinternal%3E#addresstype)\>
 
 #### Overrides
 
-Wallet.getAddress
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getAddress](../wiki/@liquality.terra.%3Cinternal%3E.default#getaddress)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:54](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L54)
+[terra/lib/wallet/TerraWalletProvider.ts:54](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L54)
 
 ___
 
 ### getAddresses
 
-▸ **getAddresses**(): `Promise`<`Address`[]\>
+▸ **getAddresses**(): `Promise`<[`Address`](../wiki/@liquality.terra.%3Cinternal%3E.Address)[]\>
+
+Get addresses/accounts of the user.
 
 #### Returns
 
-`Promise`<`Address`[]\>
+`Promise`<[`Address`](../wiki/@liquality.terra.%3Cinternal%3E.Address)[]\>
 
 #### Overrides
 
-Wallet.getAddresses
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getAddresses](../wiki/@liquality.terra.%3Cinternal%3E.default#getaddresses)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:58](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L58)
+[terra/lib/wallet/TerraWalletProvider.ts:58](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L58)
 
 ___
 
@@ -166,7 +173,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `assets` | `Asset`[] |
+| `assets` | [`Asset`](../wiki/@liquality.terra.%3Cinternal%3E.Asset)[] |
 
 #### Returns
 
@@ -174,25 +181,25 @@ ___
 
 #### Overrides
 
-Wallet.getBalance
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getBalance](../wiki/@liquality.terra.%3Cinternal%3E.default#getbalance)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:126](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L126)
+[terra/lib/wallet/TerraWalletProvider.ts:126](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L126)
 
 ___
 
 ### getChainProvider
 
-▸ **getChainProvider**(): `default`<`LCDClient`\>
+▸ **getChainProvider**(): [`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)<`LCDClient`, [`Network`](../wiki/@liquality.terra.%3Cinternal%3E.Network)\>
 
 #### Returns
 
-`default`<`LCDClient`\>
+[`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)<`LCDClient`, [`Network`](../wiki/@liquality.terra.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
-Wallet.getChainProvider
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getChainProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#getchainprovider)
 
 #### Defined in
 
@@ -204,17 +211,19 @@ ___
 
 ▸ **getConnectedNetwork**(): `Promise`<[`TerraNetwork`](../wiki/@liquality.terra.TerraTypes.TerraNetwork)\>
 
+Retrieve the network connected to by the wallet
+
 #### Returns
 
 `Promise`<[`TerraNetwork`](../wiki/@liquality.terra.TerraTypes.TerraNetwork)\>
 
 #### Overrides
 
-Wallet.getConnectedNetwork
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getConnectedNetwork](../wiki/@liquality.terra.%3Cinternal%3E.default#getconnectednetwork)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:89](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L89)
+[terra/lib/wallet/TerraWalletProvider.ts:89](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L89)
 
 ___
 
@@ -228,47 +237,51 @@ ___
 
 #### Overrides
 
-Wallet.getSigner
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getSigner](../wiki/@liquality.terra.%3Cinternal%3E.default#getsigner)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:113](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L113)
+[terra/lib/wallet/TerraWalletProvider.ts:113](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L113)
 
 ___
 
 ### getUnusedAddress
 
-▸ **getUnusedAddress**(): `Promise`<`Address`\>
+▸ **getUnusedAddress**(): `Promise`<[`Address`](../wiki/@liquality.terra.%3Cinternal%3E.Address)\>
+
+Get unused address/account of the user.
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.terra.%3Cinternal%3E.Address)\>
 
 #### Overrides
 
-Wallet.getUnusedAddress
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getUnusedAddress](../wiki/@liquality.terra.%3Cinternal%3E.default#getunusedaddress)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:79](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L79)
+[terra/lib/wallet/TerraWalletProvider.ts:79](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L79)
 
 ___
 
 ### getUsedAddresses
 
-▸ **getUsedAddresses**(): `Promise`<`Address`[]\>
+▸ **getUsedAddresses**(): `Promise`<[`Address`](../wiki/@liquality.terra.%3Cinternal%3E.Address)[]\>
+
+Get used addresses/accounts of the user.
 
 #### Returns
 
-`Promise`<`Address`[]\>
+`Promise`<[`Address`](../wiki/@liquality.terra.%3Cinternal%3E.Address)[]\>
 
 #### Overrides
 
-Wallet.getUsedAddresses
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getUsedAddresses](../wiki/@liquality.terra.%3Cinternal%3E.default#getusedaddresses)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:75](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L75)
+[terra/lib/wallet/TerraWalletProvider.ts:75](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L75)
 
 ___
 
@@ -276,72 +289,80 @@ ___
 
 ▸ **isWalletAvailable**(): `Promise`<`boolean`\>
 
+Retrieve the availability status of the wallet
+
 #### Returns
 
 `Promise`<`boolean`\>
 
 #### Overrides
 
-Wallet.isWalletAvailable
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[isWalletAvailable](../wiki/@liquality.terra.%3Cinternal%3E.default#iswalletavailable)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:49](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L49)
+[terra/lib/wallet/TerraWalletProvider.ts:49](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L49)
 
 ___
 
 ### sendBatchTransaction
 
-▸ **sendBatchTransaction**(`_txRequests`): `Promise`<`Transaction`<`any`\>[]\>
+▸ **sendBatchTransaction**(`_txRequests`): `Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<`any`\>[]\>
+
+Create, sign & broad a transaction with multiple outputs.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `_txRequests` | `TransactionRequest`[] |
+| `_txRequests` | [`TransactionRequest`](../wiki/@liquality.terra.%3Cinternal%3E#transactionrequest)[] |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>[]\>
+`Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<`any`\>[]\>
 
 #### Overrides
 
-Wallet.sendBatchTransaction
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[sendBatchTransaction](../wiki/@liquality.terra.%3Cinternal%3E.default#sendbatchtransaction)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:118](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L118)
+[terra/lib/wallet/TerraWalletProvider.ts:118](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L118)
 
 ___
 
 ### sendSweepTransaction
 
-▸ **sendSweepTransaction**(`address`, `asset`): `Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+▸ **sendSweepTransaction**(`address`, `asset`): `Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+
+Create, sign & broadcast a sweep transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `address` | `string` \| `Address` |
-| `asset` | `Asset` |
+| `address` | `string` \| [`Address`](../wiki/@liquality.terra.%3Cinternal%3E.Address) |
+| `asset` | [`Asset`](../wiki/@liquality.terra.%3Cinternal%3E.Asset) |
 
 #### Returns
 
-`Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Overrides
 
-Wallet.sendSweepTransaction
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[sendSweepTransaction](../wiki/@liquality.terra.%3Cinternal%3E.default#sendsweeptransaction)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:107](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L107)
+[terra/lib/wallet/TerraWalletProvider.ts:107](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L107)
 
 ___
 
 ### sendTransaction
 
-▸ **sendTransaction**(`txRequest`): `Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+▸ **sendTransaction**(`txRequest`): `Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+
+Create, sign & broadcast a transaction.
 
 #### Parameters
 
@@ -351,15 +372,15 @@ ___
 
 #### Returns
 
-`Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Overrides
 
-Wallet.sendTransaction
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[sendTransaction](../wiki/@liquality.terra.%3Cinternal%3E.default#sendtransaction)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:93](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L93)
+[terra/lib/wallet/TerraWalletProvider.ts:93](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L93)
 
 ___
 
@@ -371,7 +392,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `chainProvider` | `default`<`LCDClient`\> |
+| `chainProvider` | [`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)<`LCDClient`, [`Network`](../wiki/@liquality.terra.%3Cinternal%3E.Network)\> |
 
 #### Returns
 
@@ -379,7 +400,7 @@ ___
 
 #### Inherited from
 
-Wallet.setChainProvider
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[setChainProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#setchainprovider)
 
 #### Defined in
 
@@ -390,6 +411,8 @@ ___
 ### signMessage
 
 ▸ **signMessage**(`message`): `Promise`<`string`\>
+
+Sign a message.
 
 #### Parameters
 
@@ -403,33 +426,35 @@ ___
 
 #### Overrides
 
-Wallet.signMessage
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[signMessage](../wiki/@liquality.terra.%3Cinternal%3E.default#signmessage)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:84](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L84)
+[terra/lib/wallet/TerraWalletProvider.ts:84](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L84)
 
 ___
 
 ### updateTransactionFee
 
-▸ **updateTransactionFee**(`_tx`, `_newFee`): `Promise`<`Transaction`<`any`\>\>
+▸ **updateTransactionFee**(`_tx`, `_newFee`): `Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<`any`\>\>
+
+Update the fee of a transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `_tx` | `string` \| `Transaction`<`any`\> |
-| `_newFee` | `FeeType` |
+| `_tx` | `string` \| [`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<`any`\> |
+| `_newFee` | [`FeeType`](../wiki/@liquality.terra.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Overrides
 
-Wallet.updateTransactionFee
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[updateTransactionFee](../wiki/@liquality.terra.%3Cinternal%3E.default#updatetransactionfee)
 
 #### Defined in
 
-[terra/lib/wallet/TerraWalletProvider.ts:122](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/wallet/TerraWalletProvider.ts#L122)
+[terra/lib/wallet/TerraWalletProvider.ts:122](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/wallet/TerraWalletProvider.ts#L122)

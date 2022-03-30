@@ -29,7 +29,7 @@
 
 #### Defined in
 
-[client/lib/JsonRpc.ts:11](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/JsonRpc.ts#L11)
+[client/lib/JsonRpc.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/JsonRpc.ts#L11)
 
 ## Methods
 
@@ -50,7 +50,7 @@
 
 #### Defined in
 
-[client/lib/JsonRpc.ts:32](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/JsonRpc.ts#L32)
+[client/lib/JsonRpc.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/JsonRpc.ts#L32)
 
 ___
 
@@ -64,4 +64,4 @@ ___
 
 #### Defined in
 
-[client/lib/JsonRpc.ts:28](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/JsonRpc.ts#L28)
+[client/lib/JsonRpc.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/JsonRpc.ts#L28)

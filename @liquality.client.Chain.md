@@ -10,11 +10,11 @@ Used to fetch chain specific data like blocks, transactions, balances and fees.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `T` | `T` | type of the internal provider, e.g. [JsonRpcProvider](https://docs.ethers.io/v5/api/providers/jsonrpc-provider/) for EVM chains |
-| `N` | `Network` | type of the network. The default value of the type is [Network](../wiki/@liquality.types.Network) |
+| `N` | [`Network`](../wiki/@liquality.client.%3Cinternal%3E.Network) | type of the network. The default value of the type is [Network](../wiki/@liquality.types.Network) |
 
 ## Implements
 
-- `ChainProvider`
+- [`ChainProvider`](../wiki/@liquality.client.%3Cinternal%3E.ChainProvider)
 
 ## Table of contents
 
@@ -56,7 +56,7 @@ Used to fetch chain specific data like blocks, transactions, balances and fees.
 | Name | Type |
 | :------ | :------ |
 | `T` | `T` |
-| `N` | `Network` |
+| `N` | [`Network`](../wiki/@liquality.client.%3Cinternal%3E.Network) |
 
 #### Parameters
 
@@ -68,7 +68,7 @@ Used to fetch chain specific data like blocks, transactions, balances and fees.
 
 #### Defined in
 
-[client/lib/Chain.ts:16](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L16)
+[client/lib/Chain.ts:16](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L16)
 
 ## Properties
 
@@ -78,7 +78,7 @@ Used to fetch chain specific data like blocks, transactions, balances and fees.
 
 #### Defined in
 
-[client/lib/Chain.ts:12](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L12)
+[client/lib/Chain.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L12)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[client/lib/Chain.ts:13](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L13)
+[client/lib/Chain.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L13)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[client/lib/Chain.ts:14](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L14)
+[client/lib/Chain.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L14)
 
 ## Methods
 
@@ -113,8 +113,8 @@ Get the balance for list of accounts and list of assets
 
 | Name | Type |
 | :------ | :------ |
-| `addresses` | `AddressType`[] |
-| `assets` | `Asset`[] |
+| `addresses` | [`AddressType`](../wiki/@liquality.client.%3Cinternal%3E#addresstype)[] |
+| `assets` | [`Asset`](../wiki/@liquality.client.%3Cinternal%3E.Asset)[] |
 
 #### Returns
 
@@ -122,17 +122,17 @@ Get the balance for list of accounts and list of assets
 
 #### Implementation of
 
-ChainProvider.getBalance
+[ChainProvider](../wiki/@liquality.client.%3Cinternal%3E.ChainProvider).[getBalance](../wiki/@liquality.client.%3Cinternal%3E.ChainProvider#getbalance)
 
 #### Defined in
 
-[client/lib/Chain.ts:104](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L104)
+[client/lib/Chain.ts:102](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L102)
 
 ___
 
 ### getBlockByHash
 
-▸ `Abstract` **getBlockByHash**(`blockHash`, `includeTx?`): `Promise`<`Block`<`any`, `any`\>\>
+▸ `Abstract` **getBlockByHash**(`blockHash`, `includeTx?`): `Promise`<[`Block`](../wiki/@liquality.client.%3Cinternal%3E.Block)<`any`, `any`\>\>
 
 **`virtual`**
 Get a block given its hash.
@@ -150,21 +150,21 @@ Get a block given its hash.
 
 #### Returns
 
-`Promise`<`Block`<`any`, `any`\>\>
+`Promise`<[`Block`](../wiki/@liquality.client.%3Cinternal%3E.Block)<`any`, `any`\>\>
 
 #### Implementation of
 
-ChainProvider.getBlockByHash
+[ChainProvider](../wiki/@liquality.client.%3Cinternal%3E.ChainProvider).[getBlockByHash](../wiki/@liquality.client.%3Cinternal%3E.ChainProvider#getblockbyhash)
 
 #### Defined in
 
-[client/lib/Chain.ts:73](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L73)
+[client/lib/Chain.ts:72](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L72)
 
 ___
 
 ### getBlockByNumber
 
-▸ `Abstract` **getBlockByNumber**(`blockNumber?`, `includeTx?`): `Promise`<`Block`<`any`, `any`\>\>
+▸ `Abstract` **getBlockByNumber**(`blockNumber?`, `includeTx?`): `Promise`<[`Block`](../wiki/@liquality.client.%3Cinternal%3E.Block)<`any`, `any`\>\>
 
 **`virtual`**
 Get a block given its number.
@@ -173,20 +173,20 @@ Get a block given its number.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `blockNumber?` | `number` | The number of the desired block. |
-| `includeTx?` | `boolean` | - |
+| `blockNumber?` | `number` | The number of the desired block. If the `blockNumber` is missing, it returns the latest block |
+| `includeTx?` | `boolean` | If true, fetches transaction in the block.  Resolves with a Block with the same number as the given input. |
 
 #### Returns
 
-`Promise`<`Block`<`any`, `any`\>\>
+`Promise`<[`Block`](../wiki/@liquality.client.%3Cinternal%3E.Block)<`any`, `any`\>\>
 
 #### Implementation of
 
-ChainProvider.getBlockByNumber
+[ChainProvider](../wiki/@liquality.client.%3Cinternal%3E.ChainProvider).[getBlockByNumber](../wiki/@liquality.client.%3Cinternal%3E.ChainProvider#getblockbynumber)
 
 #### Defined in
 
-[client/lib/Chain.ts:83](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L83)
+[client/lib/Chain.ts:81](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L81)
 
 ___
 
@@ -203,11 +203,11 @@ Get current block height of the chain.
 
 #### Implementation of
 
-ChainProvider.getBlockHeight
+[ChainProvider](../wiki/@liquality.client.%3Cinternal%3E.ChainProvider).[getBlockHeight](../wiki/@liquality.client.%3Cinternal%3E.ChainProvider#getblockheight)
 
 #### Defined in
 
-[client/lib/Chain.ts:89](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L89)
+[client/lib/Chain.ts:87](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L87)
 
 ___
 
@@ -223,25 +223,25 @@ Gets the fee provider
 
 #### Defined in
 
-[client/lib/Chain.ts:60](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L60)
+[client/lib/Chain.ts:60](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L60)
 
 ___
 
 ### getFees
 
-▸ `Abstract` **getFees**(): `Promise`<`FeeDetails`\>
+▸ `Abstract` **getFees**(): `Promise`<[`FeeDetails`](../wiki/@liquality.client.%3Cinternal%3E.FeeDetails)\>
 
 **`virtual`**
 
 #### Returns
 
-`Promise`<`FeeDetails`\>
+`Promise`<[`FeeDetails`](../wiki/@liquality.client.%3Cinternal%3E.FeeDetails)\>
 
 The fee details - [FeeDetails](../wiki/@liquality.types.FeeDetails)
 
 #### Defined in
 
-[client/lib/Chain.ts:110](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L110)
+[client/lib/Chain.ts:108](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L108)
 
 ___
 
@@ -257,7 +257,7 @@ Gets the connected network
 
 #### Defined in
 
-[client/lib/Chain.ts:32](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L32)
+[client/lib/Chain.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L32)
 
 ___
 
@@ -273,13 +273,13 @@ Gets the chain specific provider
 
 #### Defined in
 
-[client/lib/Chain.ts:39](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L39)
+[client/lib/Chain.ts:39](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L39)
 
 ___
 
 ### getTransactionByHash
 
-▸ `Abstract` **getTransactionByHash**(`txHash`): `Promise`<`Transaction`<`any`\>\>
+▸ `Abstract` **getTransactionByHash**(`txHash`): `Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 **`virtual`**
 Get a transaction given its hash.
@@ -292,15 +292,15 @@ Get a transaction given its hash.
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.client.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Implementation of
 
-ChainProvider.getTransactionByHash
+[ChainProvider](../wiki/@liquality.client.%3Cinternal%3E.ChainProvider).[getTransactionByHash](../wiki/@liquality.client.%3Cinternal%3E.ChainProvider#gettransactionbyhash)
 
 #### Defined in
 
-[client/lib/Chain.ts:98](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L98)
+[client/lib/Chain.ts:96](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L96)
 
 ___
 
@@ -327,7 +327,7 @@ the transaction hash
 
 #### Defined in
 
-[client/lib/Chain.ts:119](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L119)
+[client/lib/Chain.ts:117](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L117)
 
 ___
 
@@ -353,7 +353,7 @@ Used to send supported RPC requests to the RPC node
 
 #### Defined in
 
-[client/lib/Chain.ts:126](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L126)
+[client/lib/Chain.ts:124](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L124)
 
 ___
 
@@ -375,7 +375,7 @@ Sets the fee provider
 
 #### Defined in
 
-[client/lib/Chain.ts:53](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L53)
+[client/lib/Chain.ts:53](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L53)
 
 ___
 
@@ -397,7 +397,7 @@ Sets the network
 
 #### Defined in
 
-[client/lib/Chain.ts:25](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L25)
+[client/lib/Chain.ts:25](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L25)
 
 ___
 
@@ -419,4 +419,4 @@ Sets the chain specific provider
 
 #### Defined in
 
-[client/lib/Chain.ts:46](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/client/lib/Chain.ts#L46)
+[client/lib/Chain.ts:46](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/client/lib/Chain.ts#L46)

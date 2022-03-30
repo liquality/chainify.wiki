@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[evm-ledger/lib/types.ts:13](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/types.ts#L13)
+[evm-ledger/lib/types.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/types.ts#L13)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[evm-ledger/lib/types.ts:14](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/types.ts#L14)
+[evm-ledger/lib/types.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/types.ts#L14)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[evm-ledger/lib/types.ts:12](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/types.ts#L12)
+[evm-ledger/lib/types.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/types.ts#L12)

@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `TransactionRequest`
+- [`TransactionRequest`](../wiki/@liquality.terra.%3Cinternal%3E#transactionrequest)
 
   ↳ **`TerraTxRequest`**
 
@@ -25,7 +25,7 @@
 
 ### asset
 
-• `Optional` **asset**: `Asset`
+• `Optional` **asset**: [`Asset`](../wiki/@liquality.terra.%3Cinternal%3E.Asset)
 
 #### Inherited from
 
@@ -53,7 +53,7 @@ ___
 
 ### fee
 
-• `Optional` **fee**: `FeeType`
+• `Optional` **fee**: [`FeeType`](../wiki/@liquality.terra.%3Cinternal%3E#feetype)
 
 #### Inherited from
 
@@ -67,7 +67,7 @@ ___
 
 ### feeAsset
 
-• `Optional` **feeAsset**: `Asset`
+• `Optional` **feeAsset**: [`Asset`](../wiki/@liquality.terra.%3Cinternal%3E.Asset)
 
 #### Inherited from
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[terra/lib/types/index.ts:18](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/types/index.ts#L18)
+[terra/lib/types/index.ts:18](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/types/index.ts#L18)
 
 ___
 
@@ -95,13 +95,13 @@ ___
 
 #### Defined in
 
-[terra/lib/types/index.ts:17](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/types/index.ts#L17)
+[terra/lib/types/index.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/types/index.ts#L17)
 
 ___
 
 ### to
 
-• `Optional` **to**: `AddressType`
+• `Optional` **to**: [`AddressType`](../wiki/@liquality.terra.%3Cinternal%3E#addresstype)
 
 #### Inherited from
 

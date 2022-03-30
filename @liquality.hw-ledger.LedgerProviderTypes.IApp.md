@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[hw-ledger/lib/types.ts:12](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/hw-ledger/lib/types.ts#L12)
+[hw-ledger/lib/types.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/types.ts#L12)

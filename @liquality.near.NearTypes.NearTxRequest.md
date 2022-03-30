@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `TransactionRequest`
+- [`TransactionRequest`](../wiki/@liquality.near.%3Cinternal%3E#transactionrequest)
 
   ↳ **`NearTxRequest`**
 
@@ -28,13 +28,13 @@
 
 #### Defined in
 
-[near/lib/types.ts:46](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/types.ts#L46)
+[near/lib/types.ts:46](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/types.ts#L46)
 
 ___
 
 ### asset
 
-• `Optional` **asset**: `Asset`
+• `Optional` **asset**: [`Asset`](../wiki/@liquality.near.%3Cinternal%3E.Asset)
 
 #### Inherited from
 
@@ -62,7 +62,7 @@ ___
 
 ### fee
 
-• `Optional` **fee**: `FeeType`
+• `Optional` **fee**: [`FeeType`](../wiki/@liquality.near.%3Cinternal%3E#feetype)
 
 #### Inherited from
 
@@ -76,7 +76,7 @@ ___
 
 ### feeAsset
 
-• `Optional` **feeAsset**: `Asset`
+• `Optional` **feeAsset**: [`Asset`](../wiki/@liquality.near.%3Cinternal%3E.Asset)
 
 #### Inherited from
 
@@ -90,7 +90,7 @@ ___
 
 ### to
 
-• `Optional` **to**: `AddressType`
+• `Optional` **to**: [`AddressType`](../wiki/@liquality.near.%3Cinternal%3E#addresstype)
 
 #### Inherited from
 

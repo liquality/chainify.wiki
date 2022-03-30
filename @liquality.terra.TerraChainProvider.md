@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `default`<`LCDClient`\>
+- [`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)<`LCDClient`\>
 
   ↳ **`TerraChainProvider`**
 
@@ -51,39 +51,39 @@
 
 #### Overrides
 
-Chain&lt;LCDClient\&gt;.constructor
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[constructor](../wiki/@liquality.terra.%3Cinternal%3E.default#constructor)
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/chain/TerraChainProvider.ts#L10)
+[terra/lib/chain/TerraChainProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L10)
 
 ## Properties
 
 ### feeProvider
 
-• `Protected` **feeProvider**: `default`
+• `Protected` **feeProvider**: [`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)
 
 #### Inherited from
 
-Chain.feeProvider
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[feeProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#feeprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:4
+client/dist/lib/Chain.d.ts:11
 
 ___
 
 ### network
 
-• `Protected` **network**: `Network`
+• `Protected` **network**: [`Network`](../wiki/@liquality.terra.%3Cinternal%3E.Network)
 
 #### Inherited from
 
-Chain.network
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[network](../wiki/@liquality.terra.%3Cinternal%3E.default#network)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:5
+client/dist/lib/Chain.d.ts:12
 
 ___
 
@@ -93,11 +93,11 @@ ___
 
 #### Inherited from
 
-Chain.provider
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[provider](../wiki/@liquality.terra.%3Cinternal%3E.default#provider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:6
+client/dist/lib/Chain.d.ts:13
 
 ## Methods
 
@@ -109,8 +109,8 @@ client/dist/lib/Chain.d.ts:6
 
 | Name | Type |
 | :------ | :------ |
-| `addresses` | `AddressType`[] |
-| `assets` | `Asset`[] |
+| `addresses` | [`AddressType`](../wiki/@liquality.terra.%3Cinternal%3E#addresstype)[] |
+| `assets` | [`Asset`](../wiki/@liquality.terra.%3Cinternal%3E.Asset)[] |
 
 #### Returns
 
@@ -118,17 +118,17 @@ client/dist/lib/Chain.d.ts:6
 
 #### Overrides
 
-Chain.getBalance
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getBalance](../wiki/@liquality.terra.%3Cinternal%3E.default#getbalance)
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:44](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/chain/TerraChainProvider.ts#L44)
+[terra/lib/chain/TerraChainProvider.ts:44](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L44)
 
 ___
 
 ### getBlockByHash
 
-▸ **getBlockByHash**(`_blockHash`, `_includeTx?`): `Promise`<`Block`<`BlockInfo`, [`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+▸ **getBlockByHash**(`_blockHash`, `_includeTx?`): `Promise`<[`Block`](../wiki/@liquality.terra.%3Cinternal%3E.Block)<`BlockInfo`, [`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Parameters
 
@@ -139,21 +139,21 @@ ___
 
 #### Returns
 
-`Promise`<`Block`<`BlockInfo`, [`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+`Promise`<[`Block`](../wiki/@liquality.terra.%3Cinternal%3E.Block)<`BlockInfo`, [`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Overrides
 
-Chain.getBlockByHash
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getBlockByHash](../wiki/@liquality.terra.%3Cinternal%3E.default#getblockbyhash)
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:83](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/chain/TerraChainProvider.ts#L83)
+[terra/lib/chain/TerraChainProvider.ts:83](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L83)
 
 ___
 
 ### getBlockByNumber
 
-▸ **getBlockByNumber**(`blockNumber?`, `includeTx?`): `Promise`<`Block`<`BlockInfo`, [`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+▸ **getBlockByNumber**(`blockNumber?`, `includeTx?`): `Promise`<[`Block`](../wiki/@liquality.terra.%3Cinternal%3E.Block)<`BlockInfo`, [`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Parameters
 
@@ -164,15 +164,15 @@ ___
 
 #### Returns
 
-`Promise`<`Block`<`BlockInfo`, [`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+`Promise`<[`Block`](../wiki/@liquality.terra.%3Cinternal%3E.Block)<`BlockInfo`, [`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Overrides
 
-Chain.getBlockByNumber
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getBlockByNumber](../wiki/@liquality.terra.%3Cinternal%3E.default#getblockbynumber)
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/chain/TerraChainProvider.ts#L15)
+[terra/lib/chain/TerraChainProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L15)
 
 ___
 
@@ -186,65 +186,71 @@ ___
 
 #### Overrides
 
-Chain.getBlockHeight
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getBlockHeight](../wiki/@liquality.terra.%3Cinternal%3E.default#getblockheight)
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/chain/TerraChainProvider.ts#L28)
+[terra/lib/chain/TerraChainProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L28)
 
 ___
 
 ### getFeeProvider
 
-▸ **getFeeProvider**(): `Promise`<`default`\>
+▸ **getFeeProvider**(): `Promise`<[`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)\>
+
+Gets the fee provider
 
 #### Returns
 
-`Promise`<`default`\>
+`Promise`<[`default`](../wiki/@liquality.terra.%3Cinternal%3E.default)\>
 
 #### Inherited from
 
-Chain.getFeeProvider
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getFeeProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#getfeeprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:13
+client/dist/lib/Chain.d.ts:38
 
 ___
 
 ### getFees
 
-▸ **getFees**(): `Promise`<`FeeDetails`\>
+▸ **getFees**(): `Promise`<[`FeeDetails`](../wiki/@liquality.terra.%3Cinternal%3E.FeeDetails)\>
 
 #### Returns
 
-`Promise`<`FeeDetails`\>
+`Promise`<[`FeeDetails`](../wiki/@liquality.terra.%3Cinternal%3E.FeeDetails)\>
+
+The fee details - [FeeDetails](../wiki/@liquality.types.FeeDetails)
 
 #### Overrides
 
-Chain.getFees
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getFees](../wiki/@liquality.terra.%3Cinternal%3E.default#getfees)
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:74](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/chain/TerraChainProvider.ts#L74)
+[terra/lib/chain/TerraChainProvider.ts:74](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L74)
 
 ___
 
 ### getNetwork
 
-▸ **getNetwork**(): `Network`
+▸ **getNetwork**(): [`Network`](../wiki/@liquality.terra.%3Cinternal%3E.Network)
+
+Gets the connected network
 
 #### Returns
 
-`Network`
+[`Network`](../wiki/@liquality.terra.%3Cinternal%3E.Network)
 
 #### Inherited from
 
-Chain.getNetwork
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getNetwork](../wiki/@liquality.terra.%3Cinternal%3E.default#getnetwork)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:9
+client/dist/lib/Chain.d.ts:22
 
 ___
 
@@ -252,23 +258,25 @@ ___
 
 ▸ **getProvider**(): `LCDClient`
 
+Gets the chain specific provider
+
 #### Returns
 
 `LCDClient`
 
 #### Inherited from
 
-Chain.getProvider
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#getprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:10
+client/dist/lib/Chain.d.ts:26
 
 ___
 
 ### getTransactionByHash
 
-▸ **getTransactionByHash**(`txHash`): `Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+▸ **getTransactionByHash**(`txHash`): `Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Parameters
 
@@ -278,15 +286,15 @@ ___
 
 #### Returns
 
-`Promise`<`Transaction`<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.terra.%3Cinternal%3E.Transaction)<[`TerraTxInfo`](../wiki/@liquality.terra.TerraTypes.TerraTxInfo)\>\>
 
 #### Overrides
 
-Chain.getTransactionByHash
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[getTransactionByHash](../wiki/@liquality.terra.%3Cinternal%3E.default#gettransactionbyhash)
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:33](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/chain/TerraChainProvider.ts#L33)
+[terra/lib/chain/TerraChainProvider.ts:33](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L33)
 
 ___
 
@@ -304,13 +312,15 @@ ___
 
 `Promise`<`string`\>
 
+the transaction hash
+
 #### Overrides
 
-Chain.sendRawTransaction
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[sendRawTransaction](../wiki/@liquality.terra.%3Cinternal%3E.default#sendrawtransaction)
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:87](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/chain/TerraChainProvider.ts#L87)
+[terra/lib/chain/TerraChainProvider.ts:87](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L87)
 
 ___
 
@@ -322,7 +332,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `method` | keyof `APIRequester` |
+| `method` | keyof [`APIRequester`](../wiki/@liquality.terra.%3Cinternal%3E.APIRequester) |
 | `params` | `any`[] |
 
 #### Returns
@@ -331,11 +341,11 @@ ___
 
 #### Overrides
 
-Chain.sendRpcRequest
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[sendRpcRequest](../wiki/@liquality.terra.%3Cinternal%3E.default#sendrpcrequest)
 
 #### Defined in
 
-[terra/lib/chain/TerraChainProvider.ts:78](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/chain/TerraChainProvider.ts#L78)
+[terra/lib/chain/TerraChainProvider.ts:78](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/chain/TerraChainProvider.ts#L78)
 
 ___
 
@@ -343,11 +353,13 @@ ___
 
 ▸ **setFeeProvider**(`feeProvider`): `Promise`<`void`\>
 
+Sets the fee provider
+
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `feeProvider` | `default` |
+| `feeProvider` | [`default`](../wiki/@liquality.terra.%3Cinternal%3E.default) |
 
 #### Returns
 
@@ -355,11 +367,11 @@ ___
 
 #### Inherited from
 
-Chain.setFeeProvider
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[setFeeProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#setfeeprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:12
+client/dist/lib/Chain.d.ts:34
 
 ___
 
@@ -367,11 +379,13 @@ ___
 
 ▸ **setNetwork**(`network`): `void`
 
+Sets the network
+
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `network` | `Network` |
+| `network` | [`Network`](../wiki/@liquality.terra.%3Cinternal%3E.Network) |
 
 #### Returns
 
@@ -379,17 +393,19 @@ ___
 
 #### Inherited from
 
-Chain.setNetwork
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[setNetwork](../wiki/@liquality.terra.%3Cinternal%3E.default#setnetwork)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:8
+client/dist/lib/Chain.d.ts:18
 
 ___
 
 ### setProvider
 
 ▸ **setProvider**(`provider`): `Promise`<`void`\>
+
+Sets the chain specific provider
 
 #### Parameters
 
@@ -403,8 +419,8 @@ ___
 
 #### Inherited from
 
-Chain.setProvider
+[default](../wiki/@liquality.terra.%3Cinternal%3E.default).[setProvider](../wiki/@liquality.terra.%3Cinternal%3E.default#setprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:11
+client/dist/lib/Chain.d.ts:30

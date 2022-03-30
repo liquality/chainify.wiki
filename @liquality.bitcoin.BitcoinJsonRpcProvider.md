@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `default`<[`BitcoinJsonRpcBaseProvider`](../wiki/@liquality.bitcoin.BitcoinJsonRpcBaseProvider)\>
+- [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)<[`BitcoinJsonRpcBaseProvider`](../wiki/@liquality.bitcoin.BitcoinJsonRpcBaseProvider)\>
 
   ↳ **`BitcoinJsonRpcProvider`**
 
@@ -49,54 +49,54 @@
 | Name | Type |
 | :------ | :------ |
 | `options` | [`ProviderOptions`](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinJsonRpcTypes.ProviderOptions) |
-| `feeProvider?` | `default` |
+| `feeProvider?` | [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default) |
 | `feeOptions?` | [`FeeOptions`](../wiki/@liquality.bitcoin.BitcoinTypes.BitcoinJsonRpcTypes#feeoptions) |
 
 #### Overrides
 
-Chain&lt;BitcoinJsonRpcBaseProvider\&gt;.constructor
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[constructor](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#constructor)
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:14](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L14)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L14)
 
 ## Properties
 
 ### feeProvider
 
-• `Protected` **feeProvider**: `default`
+• `Protected` **feeProvider**: [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
 
 #### Inherited from
 
-Chain.feeProvider
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[feeProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#feeprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:4
+client/dist/lib/Chain.d.ts:11
 
 ___
 
 ### jsonRpc
 
-• **jsonRpc**: `default`
+• **jsonRpc**: [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L11)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L11)
 
 ___
 
 ### network
 
-• `Protected` **network**: `Network`
+• `Protected` **network**: [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)
 
 #### Inherited from
 
-Chain.network
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[network](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#network)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:5
+client/dist/lib/Chain.d.ts:12
 
 ___
 
@@ -106,11 +106,11 @@ ___
 
 #### Inherited from
 
-Chain.provider
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[provider](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#provider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:6
+client/dist/lib/Chain.d.ts:13
 
 ## Methods
 
@@ -122,8 +122,8 @@ client/dist/lib/Chain.d.ts:6
 
 | Name | Type |
 | :------ | :------ |
-| `_addresses` | `AddressType`[] |
-| `_assets` | `Asset`[] |
+| `_addresses` | [`AddressType`](../wiki/@liquality.bitcoin.%3Cinternal%3E#addresstype)[] |
+| `_assets` | [`Asset`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Asset)[] |
 
 #### Returns
 
@@ -131,17 +131,17 @@ client/dist/lib/Chain.d.ts:6
 
 #### Overrides
 
-Chain.getBalance
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getBalance](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getbalance)
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:107](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L107)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:107](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L107)
 
 ___
 
 ### getBlockByHash
 
-▸ **getBlockByHash**(`blockHash`, `includeTx?`): `Promise`<`Block`<`any`, `any`\>\>
+▸ **getBlockByHash**(`blockHash`, `includeTx?`): `Promise`<[`Block`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Block)<`any`, `any`\>\>
 
 #### Parameters
 
@@ -152,21 +152,21 @@ ___
 
 #### Returns
 
-`Promise`<`Block`<`any`, `any`\>\>
+`Promise`<[`Block`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Block)<`any`, `any`\>\>
 
 #### Overrides
 
-Chain.getBlockByHash
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getBlockByHash](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getblockbyhash)
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L20)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L20)
 
 ___
 
 ### getBlockByNumber
 
-▸ **getBlockByNumber**(`blockNumber?`, `includeTx?`): `Promise`<`Block`<`any`, `any`\>\>
+▸ **getBlockByNumber**(`blockNumber?`, `includeTx?`): `Promise`<[`Block`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Block)<`any`, `any`\>\>
 
 #### Parameters
 
@@ -177,15 +177,15 @@ ___
 
 #### Returns
 
-`Promise`<`Block`<`any`, `any`\>\>
+`Promise`<[`Block`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Block)<`any`, `any`\>\>
 
 #### Overrides
 
-Chain.getBlockByNumber
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getBlockByNumber](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getblockbynumber)
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:66](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L66)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:66](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L66)
 
 ___
 
@@ -199,65 +199,71 @@ ___
 
 #### Overrides
 
-Chain.getBlockHeight
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getBlockHeight](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getblockheight)
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:88](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L88)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:88](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L88)
 
 ___
 
 ### getFeeProvider
 
-▸ **getFeeProvider**(): `Promise`<`default`\>
+▸ **getFeeProvider**(): `Promise`<[`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)\>
+
+Gets the fee provider
 
 #### Returns
 
-`Promise`<`default`\>
+`Promise`<[`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)\>
 
 #### Inherited from
 
-Chain.getFeeProvider
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getFeeProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getfeeprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:13
+client/dist/lib/Chain.d.ts:38
 
 ___
 
 ### getFees
 
-▸ **getFees**(): `Promise`<`FeeDetails`\>
+▸ **getFees**(): `Promise`<[`FeeDetails`](../wiki/@liquality.bitcoin.%3Cinternal%3E.FeeDetails)\>
 
 #### Returns
 
-`Promise`<`FeeDetails`\>
+`Promise`<[`FeeDetails`](../wiki/@liquality.bitcoin.%3Cinternal%3E.FeeDetails)\>
+
+The fee details - [FeeDetails](../wiki/@liquality.types.FeeDetails)
 
 #### Overrides
 
-Chain.getFees
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getFees](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getfees)
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:114](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L114)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:114](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L114)
 
 ___
 
 ### getNetwork
 
-▸ **getNetwork**(): `Network`
+▸ **getNetwork**(): [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)
+
+Gets the connected network
 
 #### Returns
 
-`Network`
+[`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network)
 
 #### Inherited from
 
-Chain.getNetwork
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getNetwork](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getnetwork)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:9
+client/dist/lib/Chain.d.ts:22
 
 ___
 
@@ -265,23 +271,25 @@ ___
 
 ▸ **getProvider**(): [`BitcoinJsonRpcBaseProvider`](../wiki/@liquality.bitcoin.BitcoinJsonRpcBaseProvider)
 
+Gets the chain specific provider
+
 #### Returns
 
 [`BitcoinJsonRpcBaseProvider`](../wiki/@liquality.bitcoin.BitcoinJsonRpcBaseProvider)
 
 #### Inherited from
 
-Chain.getProvider
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#getprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:10
+client/dist/lib/Chain.d.ts:26
 
 ___
 
 ### getTransactionByHash
 
-▸ **getTransactionByHash**(`txHash`): `Promise`<`Transaction`<`any`\>\>
+▸ **getTransactionByHash**(`txHash`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Parameters
 
@@ -291,15 +299,15 @@ ___
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Overrides
 
-Chain.getTransactionByHash
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[getTransactionByHash](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#gettransactionbyhash)
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:92](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L92)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:92](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L92)
 
 ___
 
@@ -317,13 +325,15 @@ ___
 
 `Promise`<`string`\>
 
+the transaction hash
+
 #### Overrides
 
-Chain.sendRawTransaction
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[sendRawTransaction](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#sendrawtransaction)
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:132](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L132)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:132](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L132)
 
 ___
 
@@ -344,11 +354,11 @@ ___
 
 #### Overrides
 
-Chain.sendRpcRequest
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[sendRpcRequest](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#sendrpcrequest)
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:136](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L136)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts:136](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcProvider.ts#L136)
 
 ___
 
@@ -356,11 +366,13 @@ ___
 
 ▸ **setFeeProvider**(`feeProvider`): `Promise`<`void`\>
 
+Sets the fee provider
+
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `feeProvider` | `default` |
+| `feeProvider` | [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default) |
 
 #### Returns
 
@@ -368,11 +380,11 @@ ___
 
 #### Inherited from
 
-Chain.setFeeProvider
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[setFeeProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#setfeeprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:12
+client/dist/lib/Chain.d.ts:34
 
 ___
 
@@ -380,11 +392,13 @@ ___
 
 ▸ **setNetwork**(`network`): `void`
 
+Sets the network
+
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `network` | `Network` |
+| `network` | [`Network`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Network) |
 
 #### Returns
 
@@ -392,17 +406,19 @@ ___
 
 #### Inherited from
 
-Chain.setNetwork
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[setNetwork](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#setnetwork)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:8
+client/dist/lib/Chain.d.ts:18
 
 ___
 
 ### setProvider
 
 ▸ **setProvider**(`provider`): `Promise`<`void`\>
+
+Sets the chain specific provider
 
 #### Parameters
 
@@ -416,8 +432,8 @@ ___
 
 #### Inherited from
 
-Chain.setProvider
+[default](../wiki/@liquality.bitcoin.%3Cinternal%3E.default).[setProvider](../wiki/@liquality.bitcoin.%3Cinternal%3E.default#setprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:11
+client/dist/lib/Chain.d.ts:30

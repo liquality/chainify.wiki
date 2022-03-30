@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[types/lib/Wallet.ts:10](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L10)
+[types/lib/Wallet.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L10)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[types/lib/Wallet.ts:8](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L8)
+[types/lib/Wallet.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L8)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[types/lib/Wallet.ts:9](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L9)
+[types/lib/Wallet.ts:9](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L9)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[types/lib/Wallet.ts:7](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L7)
+[types/lib/Wallet.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L7)

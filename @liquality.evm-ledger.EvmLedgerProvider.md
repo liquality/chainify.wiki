@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `EvmBaseWalletProvider`<`StaticJsonRpcProvider`, [`EvmLedgerSigner`](../wiki/@liquality.evm-ledger.EvmLedgerSigner)\>
+- [`EvmBaseWalletProvider`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider)<`StaticJsonRpcProvider`, [`EvmLedgerSigner`](../wiki/@liquality.evm-ledger.EvmLedgerSigner)\>
 
   ↳ **`EvmLedgerProvider`**
 
@@ -51,25 +51,25 @@
 | Name | Type |
 | :------ | :------ |
 | `walletOptions` | [`EvmLedgerCreateOptions`](../wiki/@liquality.evm-ledger.EvmLedgerProviderTypes.EvmLedgerCreateOptions) |
-| `chainProvider?` | `default`<`StaticJsonRpcProvider`\> |
+| `chainProvider?` | [`default`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\> |
 
 #### Overrides
 
-EvmBaseWalletProvider&lt;StaticJsonRpcProvider, EvmLedgerSigner\&gt;.constructor
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[constructor](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#constructor)
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:18](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L18)
+[evm-ledger/lib/EvmLedgerProvider.ts:18](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L18)
 
 ## Properties
 
 ### chainProvider
 
-• `Protected` **chainProvider**: `default`<`StaticJsonRpcProvider`\>
+• `Protected` **chainProvider**: [`default`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
-EvmBaseWalletProvider.chainProvider
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[chainProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#chainprovider)
 
 #### Defined in
 
@@ -83,7 +83,7 @@ ___
 
 #### Inherited from
 
-EvmBaseWalletProvider.signer
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[signer](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#signer)
 
 #### Defined in
 
@@ -101,11 +101,11 @@ evm/dist/lib/wallet/EvmBaseWalletProvider.d.ts:6
 
 #### Overrides
 
-EvmBaseWalletProvider.canUpdateFee
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[canUpdateFee](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#canupdatefee)
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:68](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L68)
+[evm-ledger/lib/EvmLedgerProvider.ts:68](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L68)
 
 ___
 
@@ -113,53 +113,60 @@ ___
 
 ▸ **exportPrivateKey**(): `Promise`<`string`\>
 
+Exports the private key for the account
+for BTC, https://en.bitcoin.it/wiki/Wallet_import_format
+for ETH, the privateKey
+for NEAR, the secretKey
+
 #### Returns
 
 `Promise`<`string`\>
 
 #### Overrides
 
-EvmBaseWalletProvider.exportPrivateKey
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[exportPrivateKey](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#exportprivatekey)
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:56](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L56)
+[evm-ledger/lib/EvmLedgerProvider.ts:56](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L56)
 
 ___
 
 ### getAddress
 
-▸ **getAddress**(): `Promise`<`Address`\>
+▸ **getAddress**(): `Promise`<[`Address`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Address)\>
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Address)\>
 
 #### Overrides
 
-EvmBaseWalletProvider.getAddress
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[getAddress](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#getaddress)
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:31](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L31)
+[evm-ledger/lib/EvmLedgerProvider.ts:31](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L31)
 
 ___
 
 ### getAddresses
 
-▸ **getAddresses**(): `Promise`<`Address`[]\>
+▸ **getAddresses**(): `Promise`<[`Address`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Address)[]\>
+
+Get addresses/accounts of the user.
 
 #### Returns
 
-`Promise`<`Address`[]\>
+`Promise`<[`Address`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Address)[]\>
 
 #### Overrides
 
-EvmBaseWalletProvider.getAddresses
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[getAddresses](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#getaddresses)
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:44](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L44)
+[evm-ledger/lib/EvmLedgerProvider.ts:44](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L44)
 
 ___
 
@@ -171,7 +178,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `assets` | `Asset`[] |
+| `assets` | [`Asset`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Asset)[] |
 
 #### Returns
 
@@ -179,7 +186,7 @@ ___
 
 #### Inherited from
 
-EvmBaseWalletProvider.getBalance
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[getBalance](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#getbalance)
 
 #### Defined in
 
@@ -189,15 +196,15 @@ ___
 
 ### getChainProvider
 
-▸ **getChainProvider**(): `default`<`StaticJsonRpcProvider`\>
+▸ **getChainProvider**(): [`default`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\>
 
 #### Returns
 
-`default`<`StaticJsonRpcProvider`\>
+[`default`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\>
 
 #### Inherited from
 
-EvmBaseWalletProvider.getChainProvider
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[getChainProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#getchainprovider)
 
 #### Defined in
 
@@ -207,19 +214,21 @@ ___
 
 ### getConnectedNetwork
 
-▸ **getConnectedNetwork**(): `Promise`<`Network`\>
+▸ **getConnectedNetwork**(): `Promise`<[`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\>
+
+Retrieve the network connected to by the wallet
 
 #### Returns
 
-`Promise`<`Network`\>
+`Promise`<[`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\>
 
 #### Overrides
 
-EvmBaseWalletProvider.getConnectedNetwork
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[getConnectedNetwork](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#getconnectednetwork)
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:64](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L64)
+[evm-ledger/lib/EvmLedgerProvider.ts:64](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L64)
 
 ___
 
@@ -233,7 +242,7 @@ ___
 
 #### Inherited from
 
-EvmBaseWalletProvider.getSigner
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[getSigner](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#getsigner)
 
 #### Defined in
 
@@ -243,37 +252,41 @@ ___
 
 ### getUnusedAddress
 
-▸ **getUnusedAddress**(): `Promise`<`Address`\>
+▸ **getUnusedAddress**(): `Promise`<[`Address`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Address)\>
+
+Get unused address/account of the user.
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Address)\>
 
 #### Overrides
 
-EvmBaseWalletProvider.getUnusedAddress
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[getUnusedAddress](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#getunusedaddress)
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:36](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L36)
+[evm-ledger/lib/EvmLedgerProvider.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L36)
 
 ___
 
 ### getUsedAddresses
 
-▸ **getUsedAddresses**(): `Promise`<`Address`[]\>
+▸ **getUsedAddresses**(): `Promise`<[`Address`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Address)[]\>
+
+Get used addresses/accounts of the user.
 
 #### Returns
 
-`Promise`<`Address`[]\>
+`Promise`<[`Address`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Address)[]\>
 
 #### Overrides
 
-EvmBaseWalletProvider.getUsedAddresses
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[getUsedAddresses](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#getusedaddresses)
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:40](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L40)
+[evm-ledger/lib/EvmLedgerProvider.ts:40](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L40)
 
 ___
 
@@ -281,37 +294,41 @@ ___
 
 ▸ **isWalletAvailable**(): `Promise`<`boolean`\>
 
+Retrieve the availability status of the wallet
+
 #### Returns
 
 `Promise`<`boolean`\>
 
 #### Overrides
 
-EvmBaseWalletProvider.isWalletAvailable
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[isWalletAvailable](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#iswalletavailable)
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerProvider.ts:60](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerProvider.ts#L60)
+[evm-ledger/lib/EvmLedgerProvider.ts:60](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerProvider.ts#L60)
 
 ___
 
 ### sendBatchTransaction
 
-▸ **sendBatchTransaction**(`txRequests`): `Promise`<`Transaction`<`TransactionResponse`\>[]\>
+▸ **sendBatchTransaction**(`txRequests`): `Promise`<[`Transaction`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Transaction)<`TransactionResponse`\>[]\>
+
+Create, sign & broad a transaction with multiple outputs.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `txRequests` | `EthereumTransactionRequest`[] |
+| `txRequests` | [`EthereumTransactionRequest`](../wiki/@liquality.evm-ledger.%3Cinternal%3E#ethereumtransactionrequest)[] |
 
 #### Returns
 
-`Promise`<`Transaction`<`TransactionResponse`\>[]\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Transaction)<`TransactionResponse`\>[]\>
 
 #### Inherited from
 
-EvmBaseWalletProvider.sendBatchTransaction
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[sendBatchTransaction](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#sendbatchtransaction)
 
 #### Defined in
 
@@ -321,23 +338,25 @@ ___
 
 ### sendSweepTransaction
 
-▸ **sendSweepTransaction**(`address`, `asset`, `fee?`): `Promise`<`Transaction`<`any`\>\>
+▸ **sendSweepTransaction**(`address`, `asset`, `fee?`): `Promise`<[`Transaction`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Transaction)<`any`\>\>
+
+Create, sign & broadcast a sweep transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `address` | `AddressType` |
-| `asset` | `Asset` |
-| `fee?` | `FeeType` |
+| `address` | [`AddressType`](../wiki/@liquality.evm-ledger.%3Cinternal%3E#addresstype) |
+| `asset` | [`Asset`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Asset) |
+| `fee?` | [`FeeType`](../wiki/@liquality.evm-ledger.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Inherited from
 
-EvmBaseWalletProvider.sendSweepTransaction
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[sendSweepTransaction](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#sendsweeptransaction)
 
 #### Defined in
 
@@ -347,21 +366,23 @@ ___
 
 ### sendTransaction
 
-▸ **sendTransaction**(`txRequest`): `Promise`<`Transaction`<`TransactionResponse`\>\>
+▸ **sendTransaction**(`txRequest`): `Promise`<[`Transaction`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
+
+Create, sign & broadcast a transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `txRequest` | `EthereumTransactionRequest` |
+| `txRequest` | [`EthereumTransactionRequest`](../wiki/@liquality.evm-ledger.%3Cinternal%3E#ethereumtransactionrequest) |
 
 #### Returns
 
-`Promise`<`Transaction`<`TransactionResponse`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
 
 #### Inherited from
 
-EvmBaseWalletProvider.sendTransaction
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[sendTransaction](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#sendtransaction)
 
 #### Defined in
 
@@ -377,7 +398,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `chainProvider` | `default`<`StaticJsonRpcProvider`\> |
+| `chainProvider` | [`default`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.default)<`StaticJsonRpcProvider`, [`Network`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Network)\> |
 
 #### Returns
 
@@ -385,7 +406,7 @@ ___
 
 #### Inherited from
 
-EvmBaseWalletProvider.setChainProvider
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[setChainProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#setchainprovider)
 
 #### Defined in
 
@@ -409,7 +430,7 @@ ___
 
 #### Inherited from
 
-EvmBaseWalletProvider.setSigner
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[setSigner](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#setsigner)
 
 #### Defined in
 
@@ -421,12 +442,14 @@ ___
 
 ▸ **signMessage**(`message`, `_from`): `Promise`<`string`\>
 
+Sign a message.
+
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `message` | `string` |
-| `_from` | `AddressType` |
+| `_from` | [`AddressType`](../wiki/@liquality.evm-ledger.%3Cinternal%3E#addresstype) |
 
 #### Returns
 
@@ -434,7 +457,7 @@ ___
 
 #### Inherited from
 
-EvmBaseWalletProvider.signMessage
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[signMessage](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#signmessage)
 
 #### Defined in
 
@@ -444,22 +467,24 @@ ___
 
 ### updateTransactionFee
 
-▸ **updateTransactionFee**(`tx`, `newFee`): `Promise`<`Transaction`<`TransactionResponse`\>\>
+▸ **updateTransactionFee**(`tx`, `newFee`): `Promise`<[`Transaction`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
+
+Update the fee of a transaction.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `tx` | `string` \| `Transaction`<`TransactionResponse`\> |
-| `newFee` | `FeeType` |
+| `tx` | `string` \| [`Transaction`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Transaction)<`TransactionResponse`\> |
+| `newFee` | [`FeeType`](../wiki/@liquality.evm-ledger.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`TransactionResponse`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm-ledger.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
 
 #### Inherited from
 
-EvmBaseWalletProvider.updateTransactionFee
+[EvmBaseWalletProvider](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider).[updateTransactionFee](../wiki/@liquality.evm-ledger.%3Cinternal%3E.EvmBaseWalletProvider#updatetransactionfee)
 
 #### Defined in
 

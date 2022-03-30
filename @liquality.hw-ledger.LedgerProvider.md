@@ -47,7 +47,7 @@
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/hw-ledger/lib/LedgerProvider.ts#L17)
+[hw-ledger/lib/LedgerProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L17)
 
 ## Properties
 
@@ -57,7 +57,7 @@
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/hw-ledger/lib/LedgerProvider.ts#L15)
+[hw-ledger/lib/LedgerProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L15)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:14](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/hw-ledger/lib/LedgerProvider.ts#L14)
+[hw-ledger/lib/LedgerProvider.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L14)
 
 ## Methods
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:91](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/hw-ledger/lib/LedgerProvider.ts#L91)
+[hw-ledger/lib/LedgerProvider.ts:91](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L91)
 
 ___
 
@@ -102,27 +102,27 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:77](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/hw-ledger/lib/LedgerProvider.ts#L77)
+[hw-ledger/lib/LedgerProvider.ts:77](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L77)
 
 ___
 
 ### getConnectedNetwork
 
-▸ **getConnectedNetwork**(): `Promise`<`Network`\>
+▸ **getConnectedNetwork**(): `Promise`<[`Network`](../wiki/@liquality.hw-ledger.%3Cinternal%3E.Network)\>
 
 #### Returns
 
-`Promise`<`Network`\>
+`Promise`<[`Network`](../wiki/@liquality.hw-ledger.%3Cinternal%3E.Network)\>
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:46](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/hw-ledger/lib/LedgerProvider.ts#L46)
+[hw-ledger/lib/LedgerProvider.ts:46](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L46)
 
 ___
 
 ### getWalletAddress
 
-▸ **getWalletAddress**(`address`, `getAddresses`): `Promise`<`Address`\>
+▸ **getWalletAddress**(`address`, `getAddresses`): `Promise`<[`Address`](../wiki/@liquality.hw-ledger.%3Cinternal%3E.Address)\>
 
 #### Parameters
 
@@ -133,11 +133,11 @@ ___
 
 #### Returns
 
-`Promise`<`Address`\>
+`Promise`<[`Address`](../wiki/@liquality.hw-ledger.%3Cinternal%3E.Address)\>
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:51](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/hw-ledger/lib/LedgerProvider.ts#L51)
+[hw-ledger/lib/LedgerProvider.ts:51](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L51)
 
 ___
 
@@ -151,4 +151,4 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/LedgerProvider.ts:27](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/hw-ledger/lib/LedgerProvider.ts#L27)
+[hw-ledger/lib/LedgerProvider.ts:27](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/LedgerProvider.ts#L27)

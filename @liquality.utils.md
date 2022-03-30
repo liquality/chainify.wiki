@@ -4,6 +4,7 @@
 
 ### Namespaces
 
+- [&lt;internal\&gt;](../wiki/@liquality.utils.%3Cinternal%3E)
 - [Math](../wiki/@liquality.utils.Math)
 
 ### Functions
@@ -38,7 +39,7 @@
 
 #### Defined in
 
-[utils/lib/index.ts:8](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/index.ts#L8)
+[utils/lib/index.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/index.ts#L8)
 
 ___
 
@@ -50,8 +51,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `a` | `BigNumberish` |
-| `b` | `BigNumberish` |
+| `a` | [`BigNumberish`](../wiki/@liquality.utils.%3Cinternal%3E#bignumberish) |
+| `b` | [`BigNumberish`](../wiki/@liquality.utils.%3Cinternal%3E#bignumberish) |
 
 #### Returns
 
@@ -59,7 +60,7 @@ ___
 
 #### Defined in
 
-[utils/lib/string.ts:3](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/string.ts#L3)
+[utils/lib/string.ts:3](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/string.ts#L3)
 
 ___
 
@@ -81,7 +82,7 @@ Appends 0x if missing from hex string
 
 #### Defined in
 
-[utils/lib/hex.ts:5](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/hex.ts#L5)
+[utils/lib/hex.ts:4](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/hex.ts#L4)
 
 ___
 
@@ -101,11 +102,11 @@ Ensure message is in buffer format.
 
 ``false`` \| `Buffer`
 
-Returns Buffer.
+Buffer.
 
 #### Defined in
 
-[utils/lib/crypto.ts:12](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/crypto.ts#L12)
+[utils/lib/crypto.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/crypto.ts#L12)
 
 ___
 
@@ -125,11 +126,11 @@ Get hash160 of message.
 
 `string`
 
-Returns the hash160 of a string.
+the hash160 of a string.
 
 #### Defined in
 
-[utils/lib/crypto.ts:32](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/crypto.ts#L32)
+[utils/lib/crypto.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/crypto.ts#L32)
 
 ___
 
@@ -149,7 +150,7 @@ ___
 
 #### Defined in
 
-[utils/lib/crypto.ts:40](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/crypto.ts#L40)
+[utils/lib/crypto.ts:40](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/crypto.ts#L40)
 
 ___
 
@@ -170,12 +171,12 @@ Pad a hex string with '0'
 
 `string`
 
-Returns a padded string with length greater or equal to the given length
+a padded string with length greater or equal to the given length
  rounded up to the nearest even number.
 
 #### Defined in
 
-[utils/lib/crypto.ts:55](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/crypto.ts#L55)
+[utils/lib/crypto.ts:55](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/crypto.ts#L55)
 
 ___
 
@@ -197,7 +198,7 @@ Removes 0x if it exists in hex string
 
 #### Defined in
 
-[utils/lib/hex.ts:13](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/hex.ts#L13)
+[utils/lib/hex.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/hex.ts#L11)
 
 ___
 
@@ -226,7 +227,7 @@ ___
 
 #### Defined in
 
-[utils/lib/index.ts:12](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/index.ts#L12)
+[utils/lib/index.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/index.ts#L12)
 
 ___
 
@@ -246,7 +247,7 @@ ___
 
 #### Defined in
 
-[utils/lib/crypto.ts:36](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/crypto.ts#L36)
+[utils/lib/crypto.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/crypto.ts#L36)
 
 ___
 
@@ -266,7 +267,7 @@ ___
 
 #### Defined in
 
-[utils/lib/index.ts:33](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/index.ts#L33)
+[utils/lib/index.ts:33](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/index.ts#L33)
 
 ___
 
@@ -293,7 +294,7 @@ ___
 
 #### Defined in
 
-[utils/lib/string.ts:7](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/string.ts#L7)
+[utils/lib/string.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/string.ts#L7)
 
 ___
 
@@ -313,7 +314,7 @@ ___
 
 #### Defined in
 
-[utils/lib/swap.ts:7](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/swap.ts#L7)
+[utils/lib/swap.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/swap.ts#L7)
 
 ___
 
@@ -333,7 +334,7 @@ ___
 
 #### Defined in
 
-[utils/lib/swap.ts:17](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/swap.ts#L17)
+[utils/lib/swap.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/swap.ts#L17)
 
 ___
 
@@ -354,7 +355,7 @@ ___
 
 #### Defined in
 
-[utils/lib/swap.ts:55](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/swap.ts#L55)
+[utils/lib/swap.ts:55](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/swap.ts#L55)
 
 ___
 
@@ -374,7 +375,7 @@ ___
 
 #### Defined in
 
-[utils/lib/swap.ts:34](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/swap.ts#L34)
+[utils/lib/swap.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/swap.ts#L34)
 
 ___
 
@@ -386,7 +387,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `value` | `BigNumberish` |
+| `value` | [`BigNumberish`](../wiki/@liquality.utils.%3Cinternal%3E#bignumberish) |
 
 #### Returns
 
@@ -394,4 +395,4 @@ ___
 
 #### Defined in
 
-[utils/lib/swap.ts:65](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/utils/lib/swap.ts#L65)
+[utils/lib/swap.ts:65](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/utils/lib/swap.ts#L65)

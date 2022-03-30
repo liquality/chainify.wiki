@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `default`<`BaseProvider`, `Signer`\>
+- [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)<`BaseProvider`, `Signer`\>
 
   ↳ **`EvmNftProvider`**
 
@@ -44,21 +44,21 @@
 
 #### Overrides
 
-Nft&lt;BaseProvider, Signer\&gt;.constructor
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[constructor](../wiki/@liquality.evm.%3Cinternal%3E.default#constructor)
 
 #### Defined in
 
-[evm/lib/nft/EvmNftProvider.ts:22](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/nft/EvmNftProvider.ts#L22)
+[evm/lib/nft/EvmNftProvider.ts:22](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/nft/EvmNftProvider.ts#L22)
 
 ## Properties
 
 ### walletProvider
 
-• `Protected` **walletProvider**: `default`<`BaseProvider`, `Signer`\>
+• `Protected` **walletProvider**: [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)<`BaseProvider`, `Signer`\>
 
 #### Inherited from
 
-Nft.walletProvider
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[walletProvider](../wiki/@liquality.evm.%3Cinternal%3E.default#walletprovider)
 
 #### Defined in
 
@@ -68,55 +68,55 @@ client/dist/lib/Nft.d.ts:4
 
 ### approve
 
-▸ **approve**(`contractAddress`, `operator`, `tokenID`, `fee?`): `Promise`<`Transaction`<`TransactionResponse`\>\>
+▸ **approve**(`contractAddress`, `operator`, `tokenID`, `fee?`): `Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `contractAddress` | `AddressType` |
-| `operator` | `AddressType` |
+| `contractAddress` | [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype) |
+| `operator` | [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype) |
 | `tokenID` | `number` |
-| `fee?` | `FeeType` |
+| `fee?` | [`FeeType`](../wiki/@liquality.evm.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`TransactionResponse`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
 
 #### Overrides
 
-Nft.approve
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[approve](../wiki/@liquality.evm.%3Cinternal%3E.default#approve)
 
 #### Defined in
 
-[evm/lib/nft/EvmNftProvider.ts:102](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/nft/EvmNftProvider.ts#L102)
+[evm/lib/nft/EvmNftProvider.ts:102](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/nft/EvmNftProvider.ts#L102)
 
 ___
 
 ### approveAll
 
-▸ **approveAll**(`contractAddress`, `operator`, `state`, `fee?`): `Promise`<`Transaction`<`TransactionResponse`\>\>
+▸ **approveAll**(`contractAddress`, `operator`, `state`, `fee?`): `Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `contractAddress` | `AddressType` |
-| `operator` | `AddressType` |
+| `contractAddress` | [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype) |
+| `operator` | [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype) |
 | `state` | `boolean` |
-| `fee?` | `FeeType` |
+| `fee?` | [`FeeType`](../wiki/@liquality.evm.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`TransactionResponse`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
 
 #### Overrides
 
-Nft.approveAll
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[approveAll](../wiki/@liquality.evm.%3Cinternal%3E.default#approveall)
 
 #### Defined in
 
-[evm/lib/nft/EvmNftProvider.ts:138](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/nft/EvmNftProvider.ts#L138)
+[evm/lib/nft/EvmNftProvider.ts:138](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/nft/EvmNftProvider.ts#L138)
 
 ___
 
@@ -128,8 +128,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `contractAddress` | `AddressType` |
-| `owners` | `AddressType`[] |
+| `contractAddress` | [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype) |
+| `owners` | [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype)[] |
 | `tokenIDs` | `number`[] |
 
 #### Returns
@@ -138,11 +138,11 @@ ___
 
 #### Overrides
 
-Nft.balanceOf
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[balanceOf](../wiki/@liquality.evm.%3Cinternal%3E.default#balanceof)
 
 #### Defined in
 
-[evm/lib/nft/EvmNftProvider.ts:78](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/nft/EvmNftProvider.ts#L78)
+[evm/lib/nft/EvmNftProvider.ts:78](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/nft/EvmNftProvider.ts#L78)
 
 ___
 
@@ -156,25 +156,25 @@ ___
 
 #### Overrides
 
-Nft.fetch
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[fetch](../wiki/@liquality.evm.%3Cinternal%3E.default#fetch)
 
 #### Defined in
 
-[evm/lib/nft/EvmNftProvider.ts:149](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/nft/EvmNftProvider.ts#L149)
+[evm/lib/nft/EvmNftProvider.ts:149](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/nft/EvmNftProvider.ts#L149)
 
 ___
 
 ### getWallet
 
-▸ **getWallet**(): `default`<`BaseProvider`, `Signer`\>
+▸ **getWallet**(): [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)<`BaseProvider`, `Signer`\>
 
 #### Returns
 
-`default`<`BaseProvider`, `Signer`\>
+[`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)<`BaseProvider`, `Signer`\>
 
 #### Inherited from
 
-Nft.getWallet
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getWallet](../wiki/@liquality.evm.%3Cinternal%3E.default#getwallet)
 
 #### Defined in
 
@@ -190,8 +190,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `contractAddress` | `AddressType` |
-| `operator` | `AddressType` |
+| `contractAddress` | [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype) |
+| `operator` | [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype) |
 
 #### Returns
 
@@ -199,11 +199,11 @@ ___
 
 #### Overrides
 
-Nft.isApprovedForAll
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[isApprovedForAll](../wiki/@liquality.evm.%3Cinternal%3E.default#isapprovedforall)
 
 #### Defined in
 
-[evm/lib/nft/EvmNftProvider.ts:132](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/nft/EvmNftProvider.ts#L132)
+[evm/lib/nft/EvmNftProvider.ts:132](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/nft/EvmNftProvider.ts#L132)
 
 ___
 
@@ -215,7 +215,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `wallet` | `default`<`BaseProvider`, `Signer`\> |
+| `wallet` | [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)<`BaseProvider`, `Signer`\> |
 
 #### Returns
 
@@ -223,7 +223,7 @@ ___
 
 #### Inherited from
 
-Nft.setWallet
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[setWallet](../wiki/@liquality.evm.%3Cinternal%3E.default#setwallet)
 
 #### Defined in
 
@@ -233,27 +233,27 @@ ___
 
 ### transfer
 
-▸ **transfer**(`contractAddress`, `receiver`, `tokenIDs`, `amounts?`, `data?`, `fee?`): `Promise`<`Transaction`<`TransactionResponse`\>\>
+▸ **transfer**(`contractAddress`, `receiver`, `tokenIDs`, `amounts?`, `data?`, `fee?`): `Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `contractAddress` | `AddressType` |
-| `receiver` | `AddressType` |
+| `contractAddress` | [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype) |
+| `receiver` | [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype) |
 | `tokenIDs` | `number`[] |
 | `amounts?` | `number`[] |
 | `data?` | `string` |
-| `fee?` | `FeeType` |
+| `fee?` | [`FeeType`](../wiki/@liquality.evm.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`TransactionResponse`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
 
 #### Overrides
 
-Nft.transfer
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[transfer](../wiki/@liquality.evm.%3Cinternal%3E.default#transfer)
 
 #### Defined in
 
-[evm/lib/nft/EvmNftProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/nft/EvmNftProvider.ts#L32)
+[evm/lib/nft/EvmNftProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/nft/EvmNftProvider.ts#L32)

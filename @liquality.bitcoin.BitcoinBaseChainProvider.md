@@ -36,7 +36,7 @@
 
 ### formatTransaction
 
-▸ `Abstract` **formatTransaction**(`tx`, `currentHeight`): `Promise`<`Transaction`<`any`\>\>
+▸ `Abstract` **formatTransaction**(`tx`, `currentHeight`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Parameters
 
@@ -47,11 +47,11 @@
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Defined in
 
-[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:5](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L5)
+[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:5](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L5)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `_addresses` | `AddressType`[] |
+| `_addresses` | [`AddressType`](../wiki/@liquality.bitcoin.%3Cinternal%3E#addresstype)[] |
 
 #### Returns
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L15)
+[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L15)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L11)
+[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L11)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L17)
+[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L17)
 
 ___
 
@@ -125,7 +125,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:7](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L7)
+[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L7)
 
 ___
 
@@ -145,7 +145,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:9](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L9)
+[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:9](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L9)
 
 ___
 
@@ -157,7 +157,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `addresses` | `AddressType`[] |
+| `addresses` | [`AddressType`](../wiki/@liquality.bitcoin.%3Cinternal%3E#addresstype)[] |
 
 #### Returns
 
@@ -165,4 +165,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:13](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L13)
+[bitcoin/lib/chain/BitcoinBaseChainProvider.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/BitcoinBaseChainProvider.ts#L13)

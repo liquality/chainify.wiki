@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[terra/lib/constants.ts:11](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/constants.ts#L11)
+[terra/lib/constants.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/constants.ts#L11)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[terra/lib/constants.ts:1](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/constants.ts#L1)
+[terra/lib/constants.ts:1](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/constants.ts#L1)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[terra/lib/constants.ts:6](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/terra/lib/constants.ts#L6)
+[terra/lib/constants.ts:6](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/terra/lib/constants.ts#L6)

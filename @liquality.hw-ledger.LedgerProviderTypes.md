@@ -19,11 +19,11 @@
 
 ### GetAddressesFuncType
 
-Ƭ **GetAddressesFuncType**: (`start?`: `number`, `numAddresses?`: `number`, `change?`: `boolean`) => `Promise`<`Address`[]\>
+Ƭ **GetAddressesFuncType**: (`start?`: `number`, `numAddresses?`: `number`, `change?`: `boolean`) => `Promise`<[`Address`](../wiki/@liquality.hw-ledger.%3Cinternal%3E.Address)[]\>
 
 #### Type declaration
 
-▸ (`start?`, `numAddresses?`, `change?`): `Promise`<`Address`[]\>
+▸ (`start?`, `numAddresses?`, `change?`): `Promise`<[`Address`](../wiki/@liquality.hw-ledger.%3Cinternal%3E.Address)[]\>
 
 ##### Parameters
 
@@ -35,11 +35,11 @@
 
 ##### Returns
 
-`Promise`<`Address`[]\>
+`Promise`<[`Address`](../wiki/@liquality.hw-ledger.%3Cinternal%3E.Address)[]\>
 
 #### Defined in
 
-[hw-ledger/lib/types.ts:21](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/hw-ledger/lib/types.ts#L21)
+[hw-ledger/lib/types.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/types.ts#L21)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/types.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/hw-ledger/lib/types.ts#L15)
+[hw-ledger/lib/types.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/types.ts#L15)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-[hw-ledger/lib/types.ts:17](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/hw-ledger/lib/types.ts#L17)
+[hw-ledger/lib/types.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/hw-ledger/lib/types.ts#L17)

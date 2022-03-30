@@ -47,7 +47,7 @@
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:12](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L12)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L12)
 
 ## Properties
 
@@ -57,23 +57,23 @@
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L10)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L10)
 
 ___
 
 ### jsonRpc
 
-• **jsonRpc**: `default`
+• **jsonRpc**: [`default`](../wiki/@liquality.bitcoin.%3Cinternal%3E.default)
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:9](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L9)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:9](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L9)
 
 ## Methods
 
 ### formatTransaction
 
-▸ **formatTransaction**(`tx`, `currentHeight`): `Promise`<`Transaction`<`any`\>\>
+▸ **formatTransaction**(`tx`, `currentHeight`): `Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Parameters
 
@@ -84,7 +84,7 @@ ___
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Overrides
 
@@ -92,7 +92,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:22](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L22)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:22](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L22)
 
 ___
 
@@ -104,7 +104,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `_addresses` | `AddressType`[] |
+| `_addresses` | [`AddressType`](../wiki/@liquality.bitcoin.%3Cinternal%3E#addresstype)[] |
 
 #### Returns
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:58](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L58)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:58](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L58)
 
 ___
 
@@ -140,7 +140,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:38](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L38)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:38](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L38)
 
 ___
 
@@ -158,7 +158,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:69](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L69)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:69](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L69)
 
 ___
 
@@ -182,7 +182,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:30](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L30)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:30](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L30)
 
 ___
 
@@ -206,7 +206,7 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:34](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L34)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L34)
 
 ___
 
@@ -218,7 +218,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `_addresses` | `AddressType`[] |
+| `_addresses` | [`AddressType`](../wiki/@liquality.bitcoin.%3Cinternal%3E#addresstype)[] |
 
 #### Returns
 
@@ -230,4 +230,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:52](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L52)
+[bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts:52](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/chain/jsonRpc/BitcoinJsonRpcBaseProvider.ts#L52)

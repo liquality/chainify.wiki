@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `default`
+- [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)
 
   ↳ **`EIP1559FeeProvider`**
 
@@ -39,11 +39,11 @@
 
 #### Overrides
 
-Fee.constructor
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[constructor](../wiki/@liquality.evm.%3Cinternal%3E.default#constructor)
 
 #### Defined in
 
-[evm/lib/fee/EIP1559FeeProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/fee/EIP1559FeeProvider.ts#L10)
+[evm/lib/fee/EIP1559FeeProvider.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/fee/EIP1559FeeProvider.ts#L10)
 
 ## Properties
 
@@ -53,7 +53,7 @@ Fee.constructor
 
 #### Inherited from
 
-Fee.gasUnits
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[gasUnits](../wiki/@liquality.evm.%3Cinternal%3E.default#gasunits)
 
 #### Defined in
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[evm/lib/fee/EIP1559FeeProvider.ts:8](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/fee/EIP1559FeeProvider.ts#L8)
+[evm/lib/fee/EIP1559FeeProvider.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/fee/EIP1559FeeProvider.ts#L8)
 
 ## Methods
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[evm/lib/fee/EIP1559FeeProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/fee/EIP1559FeeProvider.ts#L28)
+[evm/lib/fee/EIP1559FeeProvider.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/fee/EIP1559FeeProvider.ts#L28)
 
 ___
 
@@ -108,22 +108,22 @@ ___
 
 #### Defined in
 
-[evm/lib/fee/EIP1559FeeProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/fee/EIP1559FeeProvider.ts#L15)
+[evm/lib/fee/EIP1559FeeProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/fee/EIP1559FeeProvider.ts#L15)
 
 ___
 
 ### getFees
 
-▸ **getFees**(): `Promise`<`FeeDetails`\>
+▸ **getFees**(): `Promise`<[`FeeDetails`](../wiki/@liquality.evm.%3Cinternal%3E.FeeDetails)\>
 
 #### Returns
 
-`Promise`<`FeeDetails`\>
+`Promise`<[`FeeDetails`](../wiki/@liquality.evm.%3Cinternal%3E.FeeDetails)\>
 
 #### Overrides
 
-Fee.getFees
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getFees](../wiki/@liquality.evm.%3Cinternal%3E.default#getfees)
 
 #### Defined in
 
-[evm/lib/fee/EIP1559FeeProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/fee/EIP1559FeeProvider.ts#L32)
+[evm/lib/fee/EIP1559FeeProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/fee/EIP1559FeeProvider.ts#L32)

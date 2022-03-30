@@ -4,6 +4,7 @@
 
 ### Namespaces
 
+- [&lt;internal\&gt;](../wiki/@liquality.evm-ledger.%3Cinternal%3E)
 - [EvmLedgerProviderTypes](../wiki/@liquality.evm-ledger.EvmLedgerProviderTypes)
 
 ### Classes

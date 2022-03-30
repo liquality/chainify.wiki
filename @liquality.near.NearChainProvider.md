@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `default`<`providers.JsonRpcProvider`\>
+- [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)<`providers.JsonRpcProvider`\>
 
   ↳ **`NearChainProvider`**
 
@@ -53,39 +53,39 @@
 
 #### Overrides
 
-Chain&lt;providers.JsonRpcProvider\&gt;.constructor
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[constructor](../wiki/@liquality.near.%3Cinternal%3E.default#constructor)
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:8](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/chain/NearChainProvider.ts#L8)
+[near/lib/chain/NearChainProvider.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L8)
 
 ## Properties
 
 ### feeProvider
 
-• `Protected` **feeProvider**: `default`
+• `Protected` **feeProvider**: [`default`](../wiki/@liquality.near.%3Cinternal%3E.default)
 
 #### Inherited from
 
-Chain.feeProvider
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[feeProvider](../wiki/@liquality.near.%3Cinternal%3E.default#feeprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:4
+client/dist/lib/Chain.d.ts:11
 
 ___
 
 ### network
 
-• `Protected` **network**: `Network`
+• `Protected` **network**: [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)
 
 #### Inherited from
 
-Chain.network
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[network](../wiki/@liquality.near.%3Cinternal%3E.default#network)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:5
+client/dist/lib/Chain.d.ts:12
 
 ___
 
@@ -95,17 +95,17 @@ ___
 
 #### Inherited from
 
-Chain.provider
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[provider](../wiki/@liquality.near.%3Cinternal%3E.default#provider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:6
+client/dist/lib/Chain.d.ts:13
 
 ## Methods
 
 ### \_getBlockById
 
-▸ **_getBlockById**(`blockId`, `includeTx`): `Promise`<`Block`<`BlockResult`, `any`\>\>
+▸ **_getBlockById**(`blockId`, `includeTx`): `Promise`<[`Block`](../wiki/@liquality.near.%3Cinternal%3E.Block)<`BlockResult`, `any`\>\>
 
 #### Parameters
 
@@ -116,11 +116,11 @@ client/dist/lib/Chain.d.ts:6
 
 #### Returns
 
-`Promise`<`Block`<`BlockResult`, `any`\>\>
+`Promise`<[`Block`](../wiki/@liquality.near.%3Cinternal%3E.Block)<`BlockResult`, `any`\>\>
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:73](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/chain/NearChainProvider.ts#L73)
+[near/lib/chain/NearChainProvider.ts:73](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L73)
 
 ___
 
@@ -132,8 +132,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `addresses` | `AddressType`[] |
-| `_assets` | `Asset`[] |
+| `addresses` | [`AddressType`](../wiki/@liquality.near.%3Cinternal%3E#addresstype)[] |
+| `_assets` | [`Asset`](../wiki/@liquality.near.%3Cinternal%3E.Asset)[] |
 
 #### Returns
 
@@ -141,17 +141,17 @@ ___
 
 #### Overrides
 
-Chain.getBalance
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getBalance](../wiki/@liquality.near.%3Cinternal%3E.default#getbalance)
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:41](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/chain/NearChainProvider.ts#L41)
+[near/lib/chain/NearChainProvider.ts:41](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L41)
 
 ___
 
 ### getBlockByHash
 
-▸ **getBlockByHash**(`blockHash`, `includeTx?`): `Promise`<`Block`<`BlockResult`, `Transaction`<`any`\>\>\>
+▸ **getBlockByHash**(`blockHash`, `includeTx?`): `Promise`<[`Block`](../wiki/@liquality.near.%3Cinternal%3E.Block)<`BlockResult`, [`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<`any`\>\>\>
 
 #### Parameters
 
@@ -162,21 +162,21 @@ ___
 
 #### Returns
 
-`Promise`<`Block`<`BlockResult`, `Transaction`<`any`\>\>\>
+`Promise`<[`Block`](../wiki/@liquality.near.%3Cinternal%3E.Block)<`BlockResult`, [`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<`any`\>\>\>
 
 #### Overrides
 
-Chain.getBlockByHash
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getBlockByHash](../wiki/@liquality.near.%3Cinternal%3E.default#getblockbyhash)
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:16](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/chain/NearChainProvider.ts#L16)
+[near/lib/chain/NearChainProvider.ts:16](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L16)
 
 ___
 
 ### getBlockByNumber
 
-▸ **getBlockByNumber**(`blockNumber?`, `includeTx?`): `Promise`<`Block`<`BlockResult`, `Transaction`<`any`\>\>\>
+▸ **getBlockByNumber**(`blockNumber?`, `includeTx?`): `Promise`<[`Block`](../wiki/@liquality.near.%3Cinternal%3E.Block)<`BlockResult`, [`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<`any`\>\>\>
 
 #### Parameters
 
@@ -187,15 +187,15 @@ ___
 
 #### Returns
 
-`Promise`<`Block`<`BlockResult`, `Transaction`<`any`\>\>\>
+`Promise`<[`Block`](../wiki/@liquality.near.%3Cinternal%3E.Block)<`BlockResult`, [`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<`any`\>\>\>
 
 #### Overrides
 
-Chain.getBlockByNumber
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getBlockByNumber](../wiki/@liquality.near.%3Cinternal%3E.default#getblockbynumber)
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/chain/NearChainProvider.ts#L20)
+[near/lib/chain/NearChainProvider.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L20)
 
 ___
 
@@ -209,65 +209,71 @@ ___
 
 #### Overrides
 
-Chain.getBlockHeight
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getBlockHeight](../wiki/@liquality.near.%3Cinternal%3E.default#getblockheight)
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:27](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/chain/NearChainProvider.ts#L27)
+[near/lib/chain/NearChainProvider.ts:27](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L27)
 
 ___
 
 ### getFeeProvider
 
-▸ **getFeeProvider**(): `Promise`<`default`\>
+▸ **getFeeProvider**(): `Promise`<[`default`](../wiki/@liquality.near.%3Cinternal%3E.default)\>
+
+Gets the fee provider
 
 #### Returns
 
-`Promise`<`default`\>
+`Promise`<[`default`](../wiki/@liquality.near.%3Cinternal%3E.default)\>
 
 #### Inherited from
 
-Chain.getFeeProvider
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getFeeProvider](../wiki/@liquality.near.%3Cinternal%3E.default#getfeeprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:13
+client/dist/lib/Chain.d.ts:38
 
 ___
 
 ### getFees
 
-▸ **getFees**(): `Promise`<`FeeDetails`\>
+▸ **getFees**(): `Promise`<[`FeeDetails`](../wiki/@liquality.near.%3Cinternal%3E.FeeDetails)\>
 
 #### Returns
 
-`Promise`<`FeeDetails`\>
+`Promise`<[`FeeDetails`](../wiki/@liquality.near.%3Cinternal%3E.FeeDetails)\>
+
+The fee details - [FeeDetails](../wiki/@liquality.types.FeeDetails)
 
 #### Overrides
 
-Chain.getFees
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getFees](../wiki/@liquality.near.%3Cinternal%3E.default#getfees)
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:59](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/chain/NearChainProvider.ts#L59)
+[near/lib/chain/NearChainProvider.ts:59](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L59)
 
 ___
 
 ### getNetwork
 
-▸ **getNetwork**(): `Network`
+▸ **getNetwork**(): [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)
+
+Gets the connected network
 
 #### Returns
 
-`Network`
+[`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network)
 
 #### Inherited from
 
-Chain.getNetwork
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getNetwork](../wiki/@liquality.near.%3Cinternal%3E.default#getnetwork)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:9
+client/dist/lib/Chain.d.ts:22
 
 ___
 
@@ -275,23 +281,25 @@ ___
 
 ▸ **getProvider**(): `JsonRpcProvider`
 
+Gets the chain specific provider
+
 #### Returns
 
 `JsonRpcProvider`
 
 #### Inherited from
 
-Chain.getProvider
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getProvider](../wiki/@liquality.near.%3Cinternal%3E.default#getprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:10
+client/dist/lib/Chain.d.ts:26
 
 ___
 
 ### getTransactionByHash
 
-▸ **getTransactionByHash**(`txHash`): `Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+▸ **getTransactionByHash**(`txHash`): `Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
 
 #### Parameters
 
@@ -301,15 +309,15 @@ ___
 
 #### Returns
 
-`Promise`<`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>\>
 
 #### Overrides
 
-Chain.getTransactionByHash
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[getTransactionByHash](../wiki/@liquality.near.%3Cinternal%3E.default#gettransactionbyhash)
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/chain/NearChainProvider.ts#L32)
+[near/lib/chain/NearChainProvider.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L32)
 
 ___
 
@@ -327,13 +335,15 @@ ___
 
 `Promise`<`string`\>
 
+the transaction hash
+
 #### Overrides
 
-Chain.sendRawTransaction
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[sendRawTransaction](../wiki/@liquality.near.%3Cinternal%3E.default#sendrawtransaction)
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:65](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/chain/NearChainProvider.ts#L65)
+[near/lib/chain/NearChainProvider.ts:65](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L65)
 
 ___
 
@@ -354,11 +364,11 @@ ___
 
 #### Overrides
 
-Chain.sendRpcRequest
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[sendRpcRequest](../wiki/@liquality.near.%3Cinternal%3E.default#sendrpcrequest)
 
 #### Defined in
 
-[near/lib/chain/NearChainProvider.ts:69](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/chain/NearChainProvider.ts#L69)
+[near/lib/chain/NearChainProvider.ts:69](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/chain/NearChainProvider.ts#L69)
 
 ___
 
@@ -366,11 +376,13 @@ ___
 
 ▸ **setFeeProvider**(`feeProvider`): `Promise`<`void`\>
 
+Sets the fee provider
+
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `feeProvider` | `default` |
+| `feeProvider` | [`default`](../wiki/@liquality.near.%3Cinternal%3E.default) |
 
 #### Returns
 
@@ -378,11 +390,11 @@ ___
 
 #### Inherited from
 
-Chain.setFeeProvider
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[setFeeProvider](../wiki/@liquality.near.%3Cinternal%3E.default#setfeeprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:12
+client/dist/lib/Chain.d.ts:34
 
 ___
 
@@ -390,11 +402,13 @@ ___
 
 ▸ **setNetwork**(`network`): `void`
 
+Sets the network
+
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `network` | `Network` |
+| `network` | [`Network`](../wiki/@liquality.near.%3Cinternal%3E.Network) |
 
 #### Returns
 
@@ -402,17 +416,19 @@ ___
 
 #### Inherited from
 
-Chain.setNetwork
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[setNetwork](../wiki/@liquality.near.%3Cinternal%3E.default#setnetwork)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:8
+client/dist/lib/Chain.d.ts:18
 
 ___
 
 ### setProvider
 
 ▸ **setProvider**(`provider`): `Promise`<`void`\>
+
+Sets the chain specific provider
 
 #### Parameters
 
@@ -426,8 +442,8 @@ ___
 
 #### Inherited from
 
-Chain.setProvider
+[default](../wiki/@liquality.near.%3Cinternal%3E.default).[setProvider](../wiki/@liquality.near.%3Cinternal%3E.default#setprovider)
 
 #### Defined in
 
-client/dist/lib/Chain.d.ts:11
+client/dist/lib/Chain.d.ts:30

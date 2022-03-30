@@ -4,6 +4,7 @@
 
 ### Namespaces
 
+- [&lt;internal\&gt;](../wiki/@liquality.bitcoin.%3Cinternal%3E)
 - [BitcoinTypes](../wiki/@liquality.bitcoin.BitcoinTypes)
 - [BitcoinUtils](../wiki/@liquality.bitcoin.BitcoinUtils)
 
@@ -43,4 +44,4 @@
 
 #### Defined in
 
-[bitcoin/lib/networks.ts:25](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/networks.ts#L25)
+[bitcoin/lib/networks.ts:25](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/networks.ts#L25)

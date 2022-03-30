@@ -21,18 +21,18 @@
 
 ### EthereumFeeData
 
-Ƭ **EthereumFeeData**: `FeeType` & { `gasPrice?`: ``null`` \| `number` ; `maxFeePerGas?`: ``null`` \| `number` ; `maxPriorityFeePerGas?`: ``null`` \| `number`  }
+Ƭ **EthereumFeeData**: [`FeeType`](../wiki/@liquality.evm.%3Cinternal%3E#feetype) & { `gasPrice?`: ``null`` \| `number` ; `maxFeePerGas?`: ``null`` \| `number` ; `maxPriorityFeePerGas?`: ``null`` \| `number`  }
 
 #### Defined in
 
-[evm/lib/types.ts:21](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/types.ts#L21)
+[evm/lib/types.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/types.ts#L21)
 
 ___
 
 ### EthereumTransactionRequest
 
-Ƭ **EthereumTransactionRequest**: `TransactionRequest` & { `chainId?`: `number` ; `from?`: `AddressType` ; `gasLimit?`: `number` ; `gasPrice?`: `number` ; `maxFeePerGas?`: `number` ; `maxPriorityFeePerGas?`: `number` ; `nonce?`: `number` ; `type?`: `number`  }
+Ƭ **EthereumTransactionRequest**: [`TransactionRequest`](../wiki/@liquality.evm.%3Cinternal%3E#transactionrequest) & { `chainId?`: `number` ; `from?`: [`AddressType`](../wiki/@liquality.evm.%3Cinternal%3E#addresstype) ; `gasLimit?`: `number` ; `gasPrice?`: `number` ; `maxFeePerGas?`: `number` ; `maxPriorityFeePerGas?`: `number` ; `nonce?`: `number` ; `type?`: `number`  }
 
 #### Defined in
 
-[evm/lib/types.ts:10](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/types.ts#L10)
+[evm/lib/types.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/types.ts#L10)

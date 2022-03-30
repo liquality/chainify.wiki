@@ -28,13 +28,9 @@
 
 • `Optional` **canUpdateFee**: `boolean` \| () => `boolean`
 
-Flag indicating if the wallet allows apps to update transaction fees
-
-**`returns`** True if wallet accepts fee updating
-
 #### Defined in
 
-[types/lib/Wallet.ts:101](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L101)
+[types/lib/Wallet.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L34)
 
 ## Methods
 
@@ -42,28 +38,19 @@ Flag indicating if the wallet allows apps to update transaction fees
 
 ▸ `Optional` **exportPrivateKey**(): `Promise`<`string`\>
 
-Exports the private key for the account
-for BTC, https://en.bitcoin.it/wiki/Wallet_import_format
-for ETH, the privateKey
-for NEAR, the secretKey
-
 #### Returns
 
 `Promise`<`string`\>
 
-Resolves with the key as a string
-
 #### Defined in
 
-[types/lib/Wallet.ts:110](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L110)
+[types/lib/Wallet.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L36)
 
 ___
 
 ### getAddresses
 
 ▸ **getAddresses**(`startingIndex?`, `numAddresses?`, `change?`): `Promise`<[`Address`](../wiki/@liquality.types.Address)[]\>
-
-Get addresses/accounts of the user.
 
 #### Parameters
 
@@ -77,13 +64,9 @@ Get addresses/accounts of the user.
 
 `Promise`<[`Address`](../wiki/@liquality.types.Address)[]\>
 
-Resolves with a list
- of addresses.
- Rejects with InvalidProviderResponseError if provider's response is invalid.
-
 #### Defined in
 
-[types/lib/Wallet.ts:23](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L23)
+[types/lib/Wallet.ts:14](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L14)
 
 ___
 
@@ -91,25 +74,19 @@ ___
 
 ▸ **getConnectedNetwork**(): `Promise`<`any`\>
 
-Retrieve the network connected to by the wallet
-
 #### Returns
 
 `Promise`<`any`\>
 
-Resolves with the network object
-
 #### Defined in
 
-[types/lib/Wallet.ts:89](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L89)
+[types/lib/Wallet.ts:30](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L30)
 
 ___
 
 ### getUnusedAddress
 
 ▸ **getUnusedAddress**(`change?`, `numAddressPerCall?`): `Promise`<[`Address`](../wiki/@liquality.types.Address)\>
-
-Get unused address/account of the user.
 
 #### Parameters
 
@@ -122,21 +99,15 @@ Get unused address/account of the user.
 
 `Promise`<[`Address`](../wiki/@liquality.types.Address)\>
 
-Resolves with a address
- object.
- Rejects with InvalidProviderResponseError if provider's response is invalid.
-
 #### Defined in
 
-[types/lib/Wallet.ts:75](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L75)
+[types/lib/Wallet.ts:26](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L26)
 
 ___
 
 ### getUsedAddresses
 
 ▸ **getUsedAddresses**(`numAddressPerCall?`): `Promise`<[`Address`](../wiki/@liquality.types.Address)[]\>
-
-Get used addresses/accounts of the user.
 
 #### Parameters
 
@@ -148,13 +119,9 @@ Get used addresses/accounts of the user.
 
 `Promise`<[`Address`](../wiki/@liquality.types.Address)[]\>
 
-Resolves with a list
- of addresses.
- Rejects with InvalidProviderResponseError if provider's response is invalid.
-
 #### Defined in
 
-[types/lib/Wallet.ts:32](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L32)
+[types/lib/Wallet.ts:16](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L16)
 
 ___
 
@@ -162,17 +129,13 @@ ___
 
 ▸ **isWalletAvailable**(): `Promise`<`boolean`\>
 
-Retrieve the availability status of the wallet
-
 #### Returns
 
 `Promise`<`boolean`\>
 
-True if the wallet is available to use
-
 #### Defined in
 
-[types/lib/Wallet.ts:95](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L95)
+[types/lib/Wallet.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L32)
 
 ___
 
@@ -180,23 +143,19 @@ ___
 
 ▸ **sendBatchTransaction**(`transactions`): `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>[]\>
 
-Create, sign & broad a transaction with multiple outputs.
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `transactions` | [`TransactionRequest`](../wiki/@liquality.types#transactionrequest)[] | to, value, data |
+| Name | Type |
+| :------ | :------ |
+| `transactions` | [`TransactionRequest`](../wiki/@liquality.types#transactionrequest)[] |
 
 #### Returns
 
 `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>[]\>
 
-Resolves with a signed transaction.
-
 #### Defined in
 
-[types/lib/Wallet.ts:65](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L65)
+[types/lib/Wallet.ts:24](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L24)
 
 ___
 
@@ -204,33 +163,27 @@ ___
 
 ▸ **sendSweepTransaction**(`address`, `asset`, `fee?`): `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Create, sign & broadcast a sweep transaction.
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `address` | [`AddressType`](../wiki/@liquality.types#addresstype) | External address. |
-| `asset` | [`Asset`](../wiki/@liquality.types.Asset) | - |
-| `fee?` | [`FeeType`](../wiki/@liquality.types#feetype) | - |
+| Name | Type |
+| :------ | :------ |
+| `address` | [`AddressType`](../wiki/@liquality.types#addresstype) |
+| `asset` | [`Asset`](../wiki/@liquality.types.Asset) |
+| `fee?` | [`FeeType`](../wiki/@liquality.types#feetype) |
 
 #### Returns
 
 `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Resolves with a signed transaction.
-
 #### Defined in
 
-[types/lib/Wallet.ts:50](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L50)
+[types/lib/Wallet.ts:20](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L20)
 
 ___
 
 ### sendTransaction
 
 ▸ **sendTransaction**(`options`): `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
-
-Create, sign & broadcast a transaction.
 
 #### Parameters
 
@@ -242,11 +195,9 @@ Create, sign & broadcast a transaction.
 
 `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Resolves with a signed transaction.
-
 #### Defined in
 
-[types/lib/Wallet.ts:42](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L42)
+[types/lib/Wallet.ts:18](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L18)
 
 ___
 
@@ -254,24 +205,20 @@ ___
 
 ▸ **signMessage**(`message`, `from`): `Promise`<`string`\>
 
-Sign a message.
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `message` | `string` | Message to be signed. |
-| `from` | `string` | The address from which the message is signed. |
+| Name | Type |
+| :------ | :------ |
+| `message` | `string` |
+| `from` | `string` |
 
 #### Returns
 
 `Promise`<`string`\>
 
-Resolves with a signed message.
-
 #### Defined in
 
-[types/lib/Wallet.ts:83](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L83)
+[types/lib/Wallet.ts:28](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L28)
 
 ___
 
@@ -279,21 +226,17 @@ ___
 
 ▸ **updateTransactionFee**(`tx`, `newFee`): `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Update the fee of a transaction.
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `tx` | `string` \| [`Transaction`](../wiki/@liquality.types.Transaction)<`any`\> | Transaction object or hash of the transaction to update |
-| `newFee` | [`FeeType`](../wiki/@liquality.types#feetype) | New fee price in native unit (e.g. sat/b, wei) |
+| Name | Type |
+| :------ | :------ |
+| `tx` | `string` \| [`Transaction`](../wiki/@liquality.types.Transaction)<`any`\> |
+| `newFee` | [`FeeType`](../wiki/@liquality.types#feetype) |
 
 #### Returns
 
 `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Resolves with the new transaction
-
 #### Defined in
 
-[types/lib/Wallet.ts:58](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Wallet.ts#L58)
+[types/lib/Wallet.ts:22](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Wallet.ts#L22)

@@ -45,7 +45,7 @@ Signer.constructor
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerSigner.ts:38](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerSigner.ts#L38)
+[evm-ledger/lib/EvmLedgerSigner.ts:38](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerSigner.ts#L38)
 
 ## Properties
 
@@ -59,7 +59,7 @@ Signer.provider
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerSigner.ts:32](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerSigner.ts#L32)
+[evm-ledger/lib/EvmLedgerSigner.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerSigner.ts#L32)
 
 ## Methods
 
@@ -83,7 +83,7 @@ Signer.connect
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerSigner.ts:93](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerSigner.ts#L93)
+[evm-ledger/lib/EvmLedgerSigner.ts:93](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerSigner.ts#L93)
 
 ___
 
@@ -101,7 +101,7 @@ Signer.getAddress
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerSigner.ts:46](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerSigner.ts#L46)
+[evm-ledger/lib/EvmLedgerSigner.ts:46](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerSigner.ts#L46)
 
 ___
 
@@ -125,7 +125,7 @@ Signer.signMessage
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerSigner.ts:55](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerSigner.ts#L55)
+[evm-ledger/lib/EvmLedgerSigner.ts:55](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerSigner.ts#L55)
 
 ___
 
@@ -149,4 +149,4 @@ Signer.signTransaction
 
 #### Defined in
 
-[evm-ledger/lib/EvmLedgerSigner.ts:68](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm-ledger/lib/EvmLedgerSigner.ts#L68)
+[evm-ledger/lib/EvmLedgerSigner.ts:68](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm-ledger/lib/EvmLedgerSigner.ts#L68)

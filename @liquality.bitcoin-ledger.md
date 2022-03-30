@@ -4,6 +4,7 @@
 
 ### Namespaces
 
+- [&lt;internal\&gt;](../wiki/@liquality.bitcoin-ledger.%3Cinternal%3E)
 - [BitcoinLedgerProviderTypes](../wiki/@liquality.bitcoin-ledger.BitcoinLedgerProviderTypes)
 
 ### Classes

@@ -4,6 +4,7 @@
 
 ### Namespaces
 
+- [&lt;internal\&gt;](../wiki/@liquality.evm.%3Cinternal%3E)
 - [EvmTypes](../wiki/@liquality.evm.EvmTypes)
 - [EvmUtils](../wiki/@liquality.evm.EvmUtils)
 
@@ -32,26 +33,26 @@
 
 | Name | Type |
 | :------ | :------ |
-| `arbitrum_mainnet` | `Network` |
-| `arbitrum_testnet` | `Network` |
-| `bsc_mainnet` | `Network` |
-| `bsc_testnet` | `Network` |
-| `classic_mainnet` | `Network` |
-| `ethereum_mainnet` | `Network` |
-| `fuse_mainnet` | `Network` |
-| `fuse_testnet` | `Network` |
-| `ganache` | `Network` |
-| `goerli` | `Network` |
-| `kovan` | `Network` |
-| `local` | `Network` |
-| `polygon_mainnet` | `Network` |
-| `polygon_testnet` | `Network` |
-| `rinkeby` | `Network` |
-| `ropsten` | `Network` |
-| `rsk_mainnet` | `Network` |
-| `rsk_regtest` | `Network` |
-| `rsk_testnet` | `Network` |
+| `arbitrum_mainnet` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `arbitrum_testnet` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `bsc_mainnet` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `bsc_testnet` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `classic_mainnet` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `ethereum_mainnet` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `fuse_mainnet` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `fuse_testnet` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `ganache` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `goerli` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `kovan` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `local` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `polygon_mainnet` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `polygon_testnet` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `rinkeby` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `ropsten` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `rsk_mainnet` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `rsk_regtest` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
+| `rsk_testnet` | [`Network`](../wiki/@liquality.evm.%3Cinternal%3E.Network) |
 
 #### Defined in
 
-[evm/lib/networks.ts:156](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/networks.ts#L156)
+[evm/lib/networks.ts:156](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/networks.ts#L156)

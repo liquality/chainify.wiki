@@ -4,6 +4,7 @@
 
 ### Namespaces
 
+- [&lt;internal\&gt;](../wiki/@liquality.near.%3Cinternal%3E)
 - [NearTypes](../wiki/@liquality.near.NearTypes)
 - [NearUtils](../wiki/@liquality.near.NearUtils)
 
@@ -32,4 +33,4 @@
 
 #### Defined in
 
-[near/lib/networks.ts:21](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/networks.ts#L21)
+[near/lib/networks.ts:21](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/networks.ts#L21)

@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `default`<`BaseProvider`, `Signer`\>
+- [`default`](../wiki/@liquality.evm.%3Cinternal%3E.default)<`BaseProvider`, `Signer`\>
 
   ↳ **`EvmBaseSwapProvider`**
 
@@ -56,21 +56,21 @@
 
 #### Overrides
 
-Swap&lt;BaseProvider, Signer\&gt;.constructor
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[constructor](../wiki/@liquality.evm.%3Cinternal%3E.default#constructor)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L19)
+[evm/lib/swap/EvmBaseSwapProvider.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L19)
 
 ## Properties
 
 ### contract
 
-• `Protected` **contract**: `LiqualityHTLC`
+• `Protected` **contract**: [`LiqualityHTLC`](../wiki/@liquality.evm.%3Cinternal%3E.LiqualityHTLC)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:16](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L16)
+[evm/lib/swap/EvmBaseSwapProvider.ts:16](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L16)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L17)
+[evm/lib/swap/EvmBaseSwapProvider.ts:17](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L17)
 
 ___
 
@@ -90,11 +90,11 @@ ___
 
 #### Overrides
 
-Swap.walletProvider
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[walletProvider](../wiki/@liquality.evm.%3Cinternal%3E.default#walletprovider)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L15)
+[evm/lib/swap/EvmBaseSwapProvider.ts:15](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L15)
 
 ## Methods
 
@@ -108,38 +108,40 @@ Swap.walletProvider
 
 #### Overrides
 
-Swap.canUpdateFee
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[canUpdateFee](../wiki/@liquality.evm.%3Cinternal%3E.default#canupdatefee)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:136](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L136)
+[evm/lib/swap/EvmBaseSwapProvider.ts:136](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L136)
 
 ___
 
 ### claimSwap
 
-▸ **claimSwap**(`swapParams`, `initTxHash`, `secret`, `fee`): `Promise`<`Transaction`<`TransactionResponse`\>\>
+▸ **claimSwap**(`swapParams`, `initTxHash`, `secret`, `fee`): `Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
+
+Claim the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.evm.%3Cinternal%3E.SwapParams) |
 | `initTxHash` | `string` |
 | `secret` | `string` |
-| `fee` | `FeeType` |
+| `fee` | [`FeeType`](../wiki/@liquality.evm.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`TransactionResponse`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
 
 #### Overrides
 
-Swap.claimSwap
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[claimSwap](../wiki/@liquality.evm.%3Cinternal%3E.default#claimswap)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:50](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L50)
+[evm/lib/swap/EvmBaseSwapProvider.ts:50](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L50)
 
 ___
 
@@ -151,8 +153,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `transaction` | `Transaction`<`InitiateEvent`\> |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.evm.%3Cinternal%3E.SwapParams) |
+| `transaction` | [`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<[`InitiateEvent`](../wiki/@liquality.evm.%3Cinternal%3E#initiateevent)\> |
 
 #### Returns
 
@@ -160,94 +162,102 @@ ___
 
 #### Overrides
 
-Swap.doesTransactionMatchInitiation
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[doesTransactionMatchInitiation](../wiki/@liquality.evm.%3Cinternal%3E.default#doestransactionmatchinitiation)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:93](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L93)
+[evm/lib/swap/EvmBaseSwapProvider.ts:93](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L93)
 
 ___
 
 ### findClaimSwapTransaction
 
-▸ `Abstract` **findClaimSwapTransaction**(`swapParams`, `initTxHash`, `_blockNumber?`): `Promise`<`Transaction`<`ClaimEvent`\>\>
+▸ `Abstract` **findClaimSwapTransaction**(`swapParams`, `initTxHash`, `_blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<[`ClaimEvent`](../wiki/@liquality.evm.%3Cinternal%3E#claimevent)\>\>
+
+Find swap claim transaction from parameters
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.evm.%3Cinternal%3E.SwapParams) |
 | `initTxHash` | `string` |
 | `_blockNumber?` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`ClaimEvent`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<[`ClaimEvent`](../wiki/@liquality.evm.%3Cinternal%3E#claimevent)\>\>
 
 #### Overrides
 
-Swap.findClaimSwapTransaction
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[findClaimSwapTransaction](../wiki/@liquality.evm.%3Cinternal%3E.default#findclaimswaptransaction)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:160](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L160)
+[evm/lib/swap/EvmBaseSwapProvider.ts:160](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L160)
 
 ___
 
 ### findInitiateSwapTransaction
 
-▸ `Abstract` **findInitiateSwapTransaction**(`swapParams`, `_blockNumber?`): `Promise`<`Transaction`<`InitiateEvent`\>\>
+▸ `Abstract` **findInitiateSwapTransaction**(`swapParams`, `_blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<[`InitiateEvent`](../wiki/@liquality.evm.%3Cinternal%3E#initiateevent)\>\>
+
+Find swap transaction from parameters
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.evm.%3Cinternal%3E.SwapParams) |
 | `_blockNumber?` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`InitiateEvent`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<[`InitiateEvent`](../wiki/@liquality.evm.%3Cinternal%3E#initiateevent)\>\>
 
 #### Overrides
 
-Swap.findInitiateSwapTransaction
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[findInitiateSwapTransaction](../wiki/@liquality.evm.%3Cinternal%3E.default#findinitiateswaptransaction)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:156](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L156)
+[evm/lib/swap/EvmBaseSwapProvider.ts:156](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L156)
 
 ___
 
 ### findRefundSwapTransaction
 
-▸ `Abstract` **findRefundSwapTransaction**(`swapParams`, `initTxHash`, `blockNumber?`): `Promise`<`Transaction`<`RefundEvent`\>\>
+▸ `Abstract` **findRefundSwapTransaction**(`swapParams`, `initTxHash`, `blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<[`RefundEvent`](../wiki/@liquality.evm.%3Cinternal%3E#refundevent)\>\>
+
+Refund the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.evm.%3Cinternal%3E.SwapParams) |
 | `initTxHash` | `string` |
 | `blockNumber?` | `number` |
 
 #### Returns
 
-`Promise`<`Transaction`<`RefundEvent`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<[`RefundEvent`](../wiki/@liquality.evm.%3Cinternal%3E#refundevent)\>\>
 
 #### Overrides
 
-Swap.findRefundSwapTransaction
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[findRefundSwapTransaction](../wiki/@liquality.evm.%3Cinternal%3E.default#findrefundswaptransaction)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:158](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L158)
+[evm/lib/swap/EvmBaseSwapProvider.ts:158](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L158)
 
 ___
 
 ### generateSecret
 
 ▸ **generateSecret**(`message`): `Promise`<`string`\>
+
+Generate a secret.
 
 #### Parameters
 
@@ -261,7 +271,7 @@ ___
 
 #### Inherited from
 
-Swap.generateSecret
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[generateSecret](../wiki/@liquality.evm.%3Cinternal%3E.default#generatesecret)
 
 #### Defined in
 
@@ -272,6 +282,8 @@ ___
 ### getSwapSecret
 
 ▸ **getSwapSecret**(`claimTx`): `Promise`<`string`\>
+
+Get secret from claim transaction hash.
 
 #### Parameters
 
@@ -285,11 +297,11 @@ ___
 
 #### Overrides
 
-Swap.getSwapSecret
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getSwapSecret](../wiki/@liquality.evm.%3Cinternal%3E.default#getswapsecret)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:119](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L119)
+[evm/lib/swap/EvmBaseSwapProvider.ts:119](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L119)
 
 ___
 
@@ -303,7 +315,7 @@ ___
 
 #### Inherited from
 
-Swap.getWallet
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[getWallet](../wiki/@liquality.evm.%3Cinternal%3E.default#getwallet)
 
 #### Defined in
 
@@ -313,52 +325,56 @@ ___
 
 ### initiateSwap
 
-▸ **initiateSwap**(`swapParams`, `fee`): `Promise`<`Transaction`<`TransactionResponse`\>\>
+▸ **initiateSwap**(`swapParams`, `fee`): `Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
+
+Initiate a swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `fee` | `FeeType` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.evm.%3Cinternal%3E.SwapParams) |
+| `fee` | [`FeeType`](../wiki/@liquality.evm.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`TransactionResponse`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
 
 #### Overrides
 
-Swap.initiateSwap
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[initiateSwap](../wiki/@liquality.evm.%3Cinternal%3E.default#initiateswap)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:29](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L29)
+[evm/lib/swap/EvmBaseSwapProvider.ts:29](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L29)
 
 ___
 
 ### refundSwap
 
-▸ **refundSwap**(`swapParams`, `initTxHash`, `fee`): `Promise`<`Transaction`<`TransactionResponse`\>\>
+▸ **refundSwap**(`swapParams`, `initTxHash`, `fee`): `Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
+
+Refund the swap
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.evm.%3Cinternal%3E.SwapParams) |
 | `initTxHash` | `string` |
-| `fee` | `FeeType` |
+| `fee` | [`FeeType`](../wiki/@liquality.evm.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`TransactionResponse`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`TransactionResponse`\>\>
 
 #### Overrides
 
-Swap.refundSwap
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[refundSwap](../wiki/@liquality.evm.%3Cinternal%3E.default#refundswap)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:75](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L75)
+[evm/lib/swap/EvmBaseSwapProvider.ts:75](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L75)
 
 ___
 
@@ -378,7 +394,7 @@ ___
 
 #### Inherited from
 
-Swap.setWallet
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[setWallet](../wiki/@liquality.evm.%3Cinternal%3E.default#setwallet)
 
 #### Defined in
 
@@ -402,32 +418,32 @@ ___
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:144](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L144)
+[evm/lib/swap/EvmBaseSwapProvider.ts:144](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L144)
 
 ___
 
 ### updateTransactionFee
 
-▸ **updateTransactionFee**(`_tx`, `_newFee`): `Promise`<`Transaction`<`any`\>\>
+▸ **updateTransactionFee**(`_tx`, `_newFee`): `Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `_tx` | `string` \| `Transaction`<`any`\> |
-| `_newFee` | `FeeType` |
+| `_tx` | `string` \| [`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`any`\> |
+| `_newFee` | [`FeeType`](../wiki/@liquality.evm.%3Cinternal%3E#feetype) |
 
 #### Returns
 
-`Promise`<`Transaction`<`any`\>\>
+`Promise`<[`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`any`\>\>
 
 #### Overrides
 
-Swap.updateTransactionFee
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[updateTransactionFee](../wiki/@liquality.evm.%3Cinternal%3E.default#updatetransactionfee)
 
 #### Defined in
 
-[evm/lib/swap/EvmBaseSwapProvider.ts:140](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L140)
+[evm/lib/swap/EvmBaseSwapProvider.ts:140](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/evm/lib/swap/EvmBaseSwapProvider.ts#L140)
 
 ___
 
@@ -439,7 +455,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.evm.%3Cinternal%3E.SwapParams) |
 
 #### Returns
 
@@ -447,7 +463,7 @@ ___
 
 #### Inherited from
 
-Swap.validateSwapParams
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[validateSwapParams](../wiki/@liquality.evm.%3Cinternal%3E.default#validateswapparams)
 
 #### Defined in
 
@@ -459,12 +475,14 @@ ___
 
 ▸ **verifyInitiateSwapTransaction**(`swapParams`, `initTx`): `Promise`<`boolean`\>
 
+Verifies that the given initiation transaction matches the given swap params
+
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
-| `initTx` | `string` \| `Transaction`<`any`\> |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.evm.%3Cinternal%3E.SwapParams) |
+| `initTx` | `string` \| [`Transaction`](../wiki/@liquality.evm.%3Cinternal%3E.Transaction)<`any`\> |
 
 #### Returns
 
@@ -472,7 +490,7 @@ ___
 
 #### Inherited from
 
-Swap.verifyInitiateSwapTransaction
+[default](../wiki/@liquality.evm.%3Cinternal%3E.default).[verifyInitiateSwapTransaction](../wiki/@liquality.evm.%3Cinternal%3E.default#verifyinitiateswaptransaction)
 
 #### Defined in
 

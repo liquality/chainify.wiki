@@ -22,27 +22,22 @@
 
 ▸ **claimSwap**(`swapParams`, `initiationTxHash`, `secret`, `fee`): `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Claim the swap
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) | The parameters of the swap |
-| `initiationTxHash` | `string` | The transaction hash of the swap initiation. |
-| `secret` | `string` | 32 byte secret for the swap in hex. |
-| `fee` | [`FeeType`](../wiki/@liquality.types#feetype) | - |
+| Name | Type |
+| :------ | :------ |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) |
+| `initiationTxHash` | `string` |
+| `secret` | `string` |
+| `fee` | [`FeeType`](../wiki/@liquality.types#feetype) |
 
 #### Returns
 
 `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Resolves with swap claim transaction.
- Rejects with InvalidProviderResponseError if provider's response is invalid.
-
 #### Defined in
 
-[types/lib/Swap.ts:98](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L98)
+[types/lib/Swap.ts:44](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L44)
 
 ___
 
@@ -50,25 +45,21 @@ ___
 
 ▸ **findClaimSwapTransaction**(`swapParams`, `initiationTxHash`, `blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Find swap claim transaction from parameters
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) | The parameters of the swap |
-| `initiationTxHash` | `string` | Swap initiation transaction hash/identifier |
-| `blockNumber?` | `number` | - |
+| Name | Type |
+| :------ | :------ |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) |
+| `initiationTxHash` | `string` |
+| `blockNumber?` | `number` |
 
 #### Returns
 
 `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Resolves with the claim transaction if found, otherwise null.
-
 #### Defined in
 
-[types/lib/Swap.ts:45](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L45)
+[types/lib/Swap.ts:32](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L32)
 
 ___
 
@@ -76,24 +67,20 @@ ___
 
 ▸ **findInitiateSwapTransaction**(`swapParams`, `blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Find swap transaction from parameters
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) | The parameters of the swap |
-| `blockNumber?` | `number` | - |
+| Name | Type |
+| :------ | :------ |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) |
+| `blockNumber?` | `number` |
 
 #### Returns
 
 `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Resolves with the initiation transaction if found, otherwise null.
-
 #### Defined in
 
-[types/lib/Swap.ts:36](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L36)
+[types/lib/Swap.ts:30](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L30)
 
 ___
 
@@ -101,26 +88,21 @@ ___
 
 ▸ **findRefundSwapTransaction**(`swapParams`, `initiationTxHash`, `blockNumber?`): `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Refund the swap
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) | The parameters of the swap |
-| `initiationTxHash` | `string` | The transaction hash of the swap initiation. |
-| `blockNumber?` | `number` | The block number to find the transaction in |
+| Name | Type |
+| :------ | :------ |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) |
+| `initiationTxHash` | `string` |
+| `blockNumber?` | `number` |
 
 #### Returns
 
 `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Resolves with the refund transaction if found, otherwise null.
- Rejects with InvalidProviderResponseError if provider's response is invalid.
-
 #### Defined in
 
-[types/lib/Swap.ts:55](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L55)
+[types/lib/Swap.ts:34](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L34)
 
 ___
 
@@ -128,31 +110,25 @@ ___
 
 ▸ **generateSecret**(`message`): `Promise`<`string`\>
 
-Generate a secret.
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `message` | `string` | Message to be used for generating secret. |
+| Name | Type |
+| :------ | :------ |
+| `message` | `string` |
 
 #### Returns
 
 `Promise`<`string`\>
 
-Resolves with a 32 byte secret
-
 #### Defined in
 
-[types/lib/Swap.ts:62](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L62)
+[types/lib/Swap.ts:36](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L36)
 
 ___
 
 ### getSwapSecret
 
 ▸ **getSwapSecret**(`claimTxHash`, `initTxHash?`): `Promise`<`string`\>
-
-Get secret from claim transaction hash.
 
 #### Parameters
 
@@ -165,11 +141,9 @@ Get secret from claim transaction hash.
 
 `Promise`<`string`\>
 
-Resolves with secret
-
 #### Defined in
 
-[types/lib/Swap.ts:69](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L69)
+[types/lib/Swap.ts:38](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L38)
 
 ___
 
@@ -177,25 +151,20 @@ ___
 
 ▸ **initiateSwap**(`swapParams`, `fee`): `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Initiate a swap
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) | The parameters of the swap |
-| `fee` | [`FeeType`](../wiki/@liquality.types#feetype) | - |
+| Name | Type |
+| :------ | :------ |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) |
+| `fee` | [`FeeType`](../wiki/@liquality.types#feetype) |
 
 #### Returns
 
 `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Resolves with swap initiation transaction.
-Rejects with InvalidProviderResponseError if provider's response is invalid.
-
 #### Defined in
 
-[types/lib/Swap.ts:78](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L78)
+[types/lib/Swap.ts:40](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L40)
 
 ___
 
@@ -203,26 +172,21 @@ ___
 
 ▸ **refundSwap**(`swapParams`, `initiationTxHash`, `fee`): `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Refund the swap
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) | The parameters of the swap |
-| `initiationTxHash` | `string` | The transaction hash of the swap initiation. |
-| `fee` | [`FeeType`](../wiki/@liquality.types#feetype) | - |
+| Name | Type |
+| :------ | :------ |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) |
+| `initiationTxHash` | `string` |
+| `fee` | [`FeeType`](../wiki/@liquality.types#feetype) |
 
 #### Returns
 
 `Promise`<[`Transaction`](../wiki/@liquality.types.Transaction)<`any`\>\>
 
-Resolves with refund swap transaction hash.
- Rejects with InvalidProviderResponseError if provider's response is invalid.
-
 #### Defined in
 
-[types/lib/Swap.ts:108](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L108)
+[types/lib/Swap.ts:46](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L46)
 
 ___
 
@@ -230,22 +194,17 @@ ___
 
 ▸ **verifyInitiateSwapTransaction**(`swapParams`, `initiationTxHash`): `Promise`<`boolean`\>
 
-Verifies that the given initiation transaction matches the given swap params
-
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) | The parameters of the swap |
-| `initiationTxHash` | `string` \| [`Transaction`](../wiki/@liquality.types.Transaction)<`any`\> | The transaction hash of the swap initiation. |
+| Name | Type |
+| :------ | :------ |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.types.SwapParams) |
+| `initiationTxHash` | `string` \| [`Transaction`](../wiki/@liquality.types.Transaction)<`any`\> |
 
 #### Returns
 
 `Promise`<`boolean`\>
 
-Resolves with true if verification has passed.
- Rejects with InvalidProviderResponseError if provider's response is invalid.
-
 #### Defined in
 
-[types/lib/Swap.ts:87](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Swap.ts#L87)
+[types/lib/Swap.ts:42](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Swap.ts#L42)

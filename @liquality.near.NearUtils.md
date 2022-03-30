@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[near/lib/utils.ts:74](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/utils.ts#L74)
+[near/lib/utils.ts:74](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L74)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `swapParams` | `SwapParams` |
+| `swapParams` | [`SwapParams`](../wiki/@liquality.near.%3Cinternal%3E.SwapParams) |
 
 #### Returns
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[near/lib/utils.ts:65](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/utils.ts#L65)
+[near/lib/utils.ts:65](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L65)
 
 ___
 
@@ -66,34 +66,34 @@ ___
 
 #### Defined in
 
-[near/lib/utils.ts:79](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/utils.ts#L79)
+[near/lib/utils.ts:79](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L79)
 
 ___
 
 ### parseBlockResponse
 
-▸ **parseBlockResponse**(`block`, `transactions?`): `Block`<`BlockResult`\>
+▸ **parseBlockResponse**(`block`, `transactions?`): [`Block`](../wiki/@liquality.near.%3Cinternal%3E.Block)<`BlockResult`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `block` | `BlockResult` |
-| `transactions?` | `Transaction`<`any`\>[] |
+| `transactions?` | [`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<`any`\>[] |
 
 #### Returns
 
-`Block`<`BlockResult`\>
+[`Block`](../wiki/@liquality.near.%3Cinternal%3E.Block)<`BlockResult`\>
 
 #### Defined in
 
-[near/lib/utils.ts:7](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/utils.ts#L7)
+[near/lib/utils.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L7)
 
 ___
 
 ### parseNearBlockTx
 
-▸ **parseNearBlockTx**(`tx`, `currentBlock`, `txBlock`): `Transaction`<[`NearTransaction`](../wiki/@liquality.near.NearTypes.NearTransaction)\>
+▸ **parseNearBlockTx**(`tx`, `currentBlock`, `txBlock`): [`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTransaction`](../wiki/@liquality.near.NearTypes.NearTransaction)\>
 
 #### Parameters
 
@@ -105,11 +105,11 @@ ___
 
 #### Returns
 
-`Transaction`<[`NearTransaction`](../wiki/@liquality.near.NearTypes.NearTransaction)\>
+[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTransaction`](../wiki/@liquality.near.NearTypes.NearTransaction)\>
 
 #### Defined in
 
-[near/lib/utils.ts:19](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/utils.ts#L19)
+[near/lib/utils.ts:19](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L19)
 
 ___
 
@@ -129,13 +129,13 @@ ___
 
 #### Defined in
 
-[near/lib/utils.ts:84](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/utils.ts#L84)
+[near/lib/utils.ts:84](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L84)
 
 ___
 
 ### parseTxResponse
 
-▸ **parseTxResponse**(`response`, `blockNumber?`, `latestBlock?`): `Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>
+▸ **parseTxResponse**(`response`, `blockNumber?`, `latestBlock?`): [`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>
 
 #### Parameters
 
@@ -147,8 +147,8 @@ ___
 
 #### Returns
 
-`Transaction`<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>
+[`Transaction`](../wiki/@liquality.near.%3Cinternal%3E.Transaction)<[`NearTxLog`](../wiki/@liquality.near.NearTypes.NearTxLog)\>
 
 #### Defined in
 
-[near/lib/utils.ts:29](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/near/lib/utils.ts#L29)
+[near/lib/utils.ts:29](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/near/lib/utils.ts#L29)

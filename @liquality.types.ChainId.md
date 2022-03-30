@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[types/lib/Asset.ts:9](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Asset.ts#L9)
+[types/lib/Asset.ts:9](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L9)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:6](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Asset.ts#L6)
+[types/lib/Asset.ts:6](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L6)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:2](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Asset.ts#L2)
+[types/lib/Asset.ts:2](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L2)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:3](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Asset.ts#L3)
+[types/lib/Asset.ts:3](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L3)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:4](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Asset.ts#L4)
+[types/lib/Asset.ts:4](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L4)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:11](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Asset.ts#L11)
+[types/lib/Asset.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L11)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:7](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Asset.ts#L7)
+[types/lib/Asset.ts:7](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L7)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:8](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Asset.ts#L8)
+[types/lib/Asset.ts:8](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L8)
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:5](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Asset.ts#L5)
+[types/lib/Asset.ts:5](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L5)
 
 ___
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:10](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Asset.ts#L10)
+[types/lib/Asset.ts:10](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L10)
 
 ___
 
@@ -126,4 +126,4 @@ ___
 
 #### Defined in
 
-[types/lib/Asset.ts:12](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/types/lib/Asset.ts#L12)
+[types/lib/Asset.ts:12](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/types/lib/Asset.ts#L12)

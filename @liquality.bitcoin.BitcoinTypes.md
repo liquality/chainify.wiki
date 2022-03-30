@@ -48,7 +48,7 @@
 
 #### Defined in
 
-[bitcoin/lib/types.ts:87](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/types.ts#L87)
+[bitcoin/lib/types.ts:87](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/types.ts#L87)
 
 ___
 
@@ -66,13 +66,13 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/types.ts:13](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/types.ts#L13)
+[bitcoin/lib/swap/types.ts:13](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/types.ts#L13)
 
 ___
 
 ### TransactionMatchesFunction
 
-Ƭ **TransactionMatchesFunction**: (`tx`: `Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>) => `boolean`
+Ƭ **TransactionMatchesFunction**: (`tx`: [`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\>) => `boolean`
 
 #### Type declaration
 
@@ -82,7 +82,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `tx` | `Transaction`<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\> |
+| `tx` | [`Transaction`](../wiki/@liquality.bitcoin.%3Cinternal%3E.Transaction)<[`Transaction`](../wiki/@liquality.bitcoin.BitcoinTypes.Transaction)\> |
 
 ##### Returns
 
@@ -90,4 +90,4 @@ ___
 
 #### Defined in
 
-[bitcoin/lib/swap/types.ts:11](https://github.com/liquality/chainabstractionlayer/blob/bf2919e3/packages/bitcoin/lib/swap/types.ts#L11)
+[bitcoin/lib/swap/types.ts:11](https://github.com/liquality/chainabstractionlayer/blob/af34b552/packages/bitcoin/lib/swap/types.ts#L11)
